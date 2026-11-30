@@ -2710,7 +2710,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:04.335Z"
+    "checkedAt": "2026-11-30T12:54:28.072Z"
   },
   {
     "id": "watchmode:11033760",
@@ -4004,7 +4004,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:56.690Z"
+    "checkedAt": "2026-11-30T12:54:21.072Z"
   },
   {
     "id": "watchmode:1972561",
@@ -4653,15 +4653,21 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271413394",
+          "url": "https://www.hotstar.com/in/movies/the-godfather/1271413394",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "Netflix",
           "url": "https://www.netflix.com/title/60011152",
           "price": null,
           "format": "4K"
+        },
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.468f8466-d958-4e43-82bd-4375149d48a8",
+          "price": null,
+          "format": "HD"
         }
       ],
       "rent": [
@@ -4771,7 +4777,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:08.709Z"
+    "checkedAt": "2026-11-30T12:54:32.470Z"
   },
   {
     "id": "watchmode:1830382",
@@ -6516,7 +6522,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:01.049Z"
+    "checkedAt": "2026-11-30T12:54:24.924Z"
   },
   {
     "id": "watchmode:1159480",
@@ -6539,23 +6545,23 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000398",
+          "url": "https://www.hotstar.com/in/movies/harry-potter-and-the-sorcerers-stone/1971000398",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/harry-potter-and-the-philosophers-stone/umc.cmc.55wxtmrughu40phd8lgr6qejr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A271469503",
+          "url": "https://tv.apple.com/in/movie/harry-potter-and-the-philosophers-stone/umc.cmc.55wxtmrughu40phd8lgr6qejr?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A271469503",
           "price": 129,
-          "format": "4K"
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/harry-potter-and-the-philosophers-stone/umc.cmc.55wxtmrughu40phd8lgr6qejr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A271469503",
+          "url": "https://tv.apple.com/in/movie/harry-potter-and-the-philosophers-stone/umc.cmc.55wxtmrughu40phd8lgr6qejr?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A271469503",
           "price": 499,
           "format": "SD"
         }
@@ -6645,7 +6651,7 @@
         "role": "Assistant Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:58.016Z"
+    "checkedAt": "2026-11-30T12:54:22.291Z"
   },
   {
     "id": "watchmode:11098919",
@@ -7981,7 +7987,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:55.941Z"
+    "checkedAt": "2026-11-30T12:54:20.307Z"
   },
   {
     "id": "watchmode:1357311",
@@ -8147,7 +8153,7 @@
         "role": "Screenplay, Screenstory"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:52.419Z"
+    "checkedAt": "2026-11-30T12:54:16.781Z"
   },
   {
     "id": "watchmode:138018",
@@ -9145,7 +9151,7 @@
         "role": "Director, Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:51.223Z"
+    "checkedAt": "2026-11-30T12:54:15.613Z"
   },
   {
     "id": "watchmode:1184167",
@@ -9316,9 +9322,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000578",
+          "url": "https://www.hotstar.com/in/movies/the-lord-of-the-rings-the-fellowship-of-the-ring/1971000578",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "Netflix",
@@ -9440,7 +9446,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:31:58.825Z"
+    "checkedAt": "2026-11-30T12:54:22.699Z"
   },
   {
     "id": "watchmode:1184168",
@@ -10261,9 +10267,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1660010197",
+          "url": "https://www.hotstar.com/in/movies/toy-story/1660010197",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "VI movies and tv",
@@ -10359,7 +10365,7 @@
         "role": "Visual Effects Technical Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:03.491Z"
+    "checkedAt": "2026-11-30T12:54:27.254Z"
   },
   {
     "id": "watchmode:1310542",
@@ -10501,7 +10507,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:04.779Z"
+    "checkedAt": "2026-11-30T12:54:28.474Z"
   },
   {
     "id": "watchmode:1374079",
@@ -10535,7 +10541,7 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4a560bbd-84e3-410f-8d7b-de4617258f4d",
           "price": 99,
-          "format": "SD"
+          "format": "4K"
         }
       ],
       "buy": []
@@ -10624,7 +10630,7 @@
         "role": "Assistant Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:06.707Z"
+    "checkedAt": "2026-11-30T12:54:30.475Z"
   },
   {
     "id": "watchmode:1868996",
@@ -11553,7 +11559,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:55.094Z"
+    "checkedAt": "2026-11-30T12:54:19.505Z"
   },
   {
     "id": "watchmode:1398669",
@@ -11577,9 +11583,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1000046231",
+          "url": "https://www.hotstar.com/in/movies/the-incredible-hulk/1000046231",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "VI movies and tv",
@@ -11675,7 +11681,7 @@
         "role": "Associate Producer, First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:51.618Z"
+    "checkedAt": "2026-11-30T12:54:15.992Z"
   },
   {
     "id": "watchmode:1184166",
@@ -11839,9 +11845,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000409",
+          "url": "https://www.hotstar.com/in/movies/harry-potter-and-the-chamber-of-secrets/1971000409",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [
@@ -11951,7 +11957,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:57.160Z"
+    "checkedAt": "2026-11-30T12:54:21.475Z"
   },
   {
     "id": "watchmode:1434738",
@@ -12066,7 +12072,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:03.116Z"
+    "checkedAt": "2026-11-30T12:54:26.897Z"
   },
   {
     "id": "watchmode:1335706",
@@ -12090,13 +12096,13 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271413509",
+          "url": "https://www.hotstar.com/in/movies/schindlers-list/1271413509",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e62610ba-f9e9-4635-b0f6-6e0b0b8a9624",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f71f-f0bd-7bc6-0201-334a2157c92b",
           "price": null,
           "format": "HD"
         }
@@ -12105,12 +12111,12 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/schindler-s-list/0-0-1z5493253",
-          "price": null,
+          "price": 99,
           "format": "SD"
         },
         {
           "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e62610ba-f9e9-4635-b0f6-6e0b0b8a9624",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f71f-f0bd-7bc6-0201-334a2157c92b",
           "price": 99,
           "format": "SD"
         }
@@ -12201,7 +12207,7 @@
         "role": "Director, Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:05.943Z"
+    "checkedAt": "2026-11-30T12:54:29.662Z"
   },
   {
     "id": "watchmode:1132806",
@@ -12316,7 +12322,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:01.393Z"
+    "checkedAt": "2026-11-30T12:54:25.298Z"
   },
   {
     "id": "watchmode:1422901",
@@ -12439,7 +12445,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:07.119Z"
+    "checkedAt": "2026-11-30T12:54:30.884Z"
   },
   {
     "id": "watchmode:1584304",
@@ -13212,7 +13218,7 @@
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-green-mile/umc.cmc.7hcm0jk7o0ko95ghs171h7v41?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1598232840",
+          "url": "https://tv.apple.com/in/movie/the-green-mile/umc.cmc.7hcm0jk7o0ko95ghs171h7v41?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1598232840",
           "price": 129,
           "format": "SD"
         },
@@ -13226,7 +13232,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-green-mile/umc.cmc.7hcm0jk7o0ko95ghs171h7v41?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1598232840",
+          "url": "https://tv.apple.com/in/movie/the-green-mile/umc.cmc.7hcm0jk7o0ko95ghs171h7v41?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1598232840",
           "price": 499,
           "format": "SD"
         }
@@ -13316,7 +13322,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:01.823Z"
+    "checkedAt": "2026-11-30T12:54:25.690Z"
   },
   {
     "id": "watchmode:1148809",
@@ -13458,7 +13464,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:00.334Z"
+    "checkedAt": "2026-11-30T12:54:24.162Z"
   },
   {
     "id": "watchmode:1138145",
@@ -13482,21 +13488,27 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271416362",
+          "url": "https://www.hotstar.com/in/movies/forrest-gump/1271416362",
           "price": null,
-          "format": "4K"
+          "format": "HD"
+        },
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
+          "price": null,
+          "format": "HD"
         }
       ],
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A314029341",
+          "url": "https://tv.apple.com/in/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A314029341",
           "price": 129,
           "format": "SD"
         },
         {
           "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f65f-019a-dc2a-9f03-e9b342352bac",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
           "price": 99,
           "format": "SD"
         }
@@ -13504,7 +13516,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A314029341",
+          "url": "https://tv.apple.com/in/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A314029341",
           "price": 499,
           "format": "SD"
         }
@@ -13594,7 +13606,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:05.192Z"
+    "checkedAt": "2026-11-30T12:54:28.905Z"
   },
   {
     "id": "watchmode:1847379",
@@ -14624,7 +14636,7 @@
         "role": "Novel, Screenplay"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:08.296Z"
+    "checkedAt": "2026-11-30T12:54:32.085Z"
   },
   {
     "id": "watchmode:1687959",
@@ -14790,9 +14802,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000405",
+          "url": "https://www.hotstar.com/in/movies/harry-potter-and-the-prisoner-of-azkaban/1971000405",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [
@@ -14902,7 +14914,7 @@
         "role": "Digital Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:55.508Z"
+    "checkedAt": "2026-11-30T12:54:19.911Z"
   },
   {
     "id": "watchmode:1159476",
@@ -14925,9 +14937,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000404",
+          "url": "https://www.hotstar.com/in/movies/harry-potter-and-the-goblet-of-fire/1971000404",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "VI movies and tv",
@@ -14950,7 +14962,14 @@
           "format": "SD"
         }
       ],
-      "buy": []
+      "buy": [
+        {
+          "name": "AppleTV",
+          "url": "https://tv.apple.com/in/movie/harry-potter-and-the-goblet-of-fire/umc.cmc.24y16k16f8dxl4o2e8ho0lc1t?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A285832716",
+          "price": 499,
+          "format": "SD"
+        }
+      ]
     },
     "updatedAt": "2026-08-30T13:46:57.562Z",
     "titleType": "movie",
@@ -15036,7 +15055,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:54.389Z"
+    "checkedAt": "2026-11-30T12:54:18.731Z"
   },
   {
     "id": "watchmode:1403455",
@@ -15152,7 +15171,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:05.523Z"
+    "checkedAt": "2026-11-30T12:54:29.263Z"
   },
   {
     "id": "watchmode:1176752",
@@ -15847,14 +15866,14 @@
           "name": "Netflix",
           "url": "https://www.netflix.com/title/60020686",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
       "rent": [
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/shrek/0-0-1z5485602",
-          "price": null,
+          "price": 99,
           "format": "SD"
         },
         {
@@ -15963,7 +15982,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-02T10:31:59.240Z"
+    "checkedAt": "2026-11-30T12:54:23.077Z"
   },
   {
     "id": "watchmode:1787904",
@@ -16524,9 +16543,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1660010169",
+          "url": "https://www.hotstar.com/in/movies/wall-e/1660010169",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -16616,7 +16635,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:51.996Z"
+    "checkedAt": "2026-11-30T12:54:16.338Z"
   },
   {
     "id": "watchmode:1404364",
@@ -16640,9 +16659,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000579",
+          "url": "https://www.hotstar.com/in/movies/the-lord-of-the-rings-the-two-towers/1971000579",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         },
         {
           "name": "Netflix",
@@ -16655,6 +16674,12 @@
           "url": "https://moviesandtv.myvi.in/movie/the-lord-of-the-rings-the-two-towers",
           "price": null,
           "format": "SD"
+        },
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a2a9f6ce-d700-f70b-88bf-54f0968a48d5",
+          "price": null,
+          "format": "HD"
         }
       ],
       "rent": [
@@ -16764,7 +16789,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:57.577Z"
+    "checkedAt": "2026-11-30T12:54:21.881Z"
   },
   {
     "id": "watchmode:1387349",
@@ -16885,7 +16910,7 @@
         "role": "Additional Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:53.951Z"
+    "checkedAt": "2026-11-30T12:54:18.328Z"
   },
   {
     "id": "watchmode:1357583",
@@ -17001,7 +17026,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:31:59.554Z"
+    "checkedAt": "2026-11-30T12:54:23.402Z"
   },
   {
     "id": "watchmode:1336708",
@@ -17130,7 +17155,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:03.915Z"
+    "checkedAt": "2026-11-30T12:54:27.667Z"
   },
   {
     "id": "watchmode:1259801",
@@ -17155,9 +17180,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1260016863",
+          "url": "https://www.hotstar.com/in/movies/monsters-inc/1260016863",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -17247,7 +17272,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:31:59.934Z"
+    "checkedAt": "2026-11-30T12:54:23.748Z"
   },
   {
     "id": "watchmode:11014446",
@@ -19195,7 +19220,7 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1660010114",
+          "url": "https://www.hotstar.com/in/movies/finding-nemo/1660010114",
           "price": null,
           "format": "HD"
         }
@@ -19287,7 +19312,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:56.274Z"
+    "checkedAt": "2026-11-30T12:54:20.662Z"
   },
   {
     "id": "watchmode:1543519",
@@ -19544,7 +19569,7 @@
         "role": "Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:07.877Z"
+    "checkedAt": "2026-11-30T12:54:31.685Z"
   },
   {
     "id": "watchmode:11087609",
@@ -21037,7 +21062,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:06.297Z"
+    "checkedAt": "2026-11-30T12:54:30.056Z"
   },
   {
     "id": "watchmode:1804308",
@@ -21520,9 +21545,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271671414",
+          "url": "https://www.hotstar.com/in/movies/good-luck-have-fun-dont-die/1271671414",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [
@@ -21544,7 +21569,7 @@
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/good-luck-have-fun-dont-die/umc.cmc.7jtkucfs19f2zz383s5n0katk?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1896832104",
           "price": 149,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "buy": [
@@ -21640,7 +21665,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:21.109Z"
+    "checkedAt": "2026-11-30T12:54:45.257Z"
   },
   {
     "id": "watchmode:1583831",
@@ -22287,9 +22312,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1260016855",
+          "url": "https://www.hotstar.com/in/movies/ratatouille/1260016855",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -22379,7 +22404,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:52.759Z"
+    "checkedAt": "2026-11-30T12:54:17.135Z"
   },
   {
     "id": "watchmode:1383529",
@@ -22403,7 +22428,7 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1260018747",
+          "url": "https://www.hotstar.com/in/movies/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/1260018747",
           "price": null,
           "format": "HD"
         },
@@ -22501,7 +22526,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:54.726Z"
+    "checkedAt": "2026-11-30T12:54:19.124Z"
   },
   {
     "id": "watchmode:168105",
@@ -22766,7 +22791,7 @@
         "role": "Standby Art Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:02.702Z"
+    "checkedAt": "2026-11-30T12:54:26.482Z"
   },
   {
     "id": "watchmode:1438467",
@@ -22790,9 +22815,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1660000051",
+          "url": "https://www.hotstar.com/in/movies/toy-story-2/1660000051",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -22882,7 +22907,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:02.254Z"
+    "checkedAt": "2026-11-30T12:54:26.062Z"
   },
   {
     "id": "watchmode:1885274",
@@ -23126,7 +23151,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:08.995Z"
+    "checkedAt": "2026-11-30T12:54:32.793Z"
   },
   {
     "id": "watchmode:11011304",
@@ -23905,7 +23930,7 @@
         },
         {
           "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6eb9145f-9d71-a032-d158-b427b417ddf9",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b884a049-b653-4af8-9b0f-4077277d4a2b",
           "price": 99,
           "format": "SD"
         }
@@ -24003,7 +24028,7 @@
         "role": "Director, Editor, Producer, Writer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:53.164Z"
+    "checkedAt": "2026-11-30T12:54:17.536Z"
   },
   {
     "id": "watchmode:1159478",
@@ -24026,9 +24051,9 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971000408",
+          "url": "https://www.hotstar.com/in/movies/harry-potter-and-the-order-of-the-phoenix/1971000408",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [
@@ -24138,7 +24163,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:30:53.602Z"
+    "checkedAt": "2026-11-30T12:54:17.945Z"
   },
   {
     "id": "watchmode:1688039",
@@ -24550,7 +24575,7 @@
         "role": "Executive Producer, Story"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:07.555Z"
+    "checkedAt": "2026-11-30T12:54:31.290Z"
   },
   {
     "id": "watchmode:1243804",
@@ -24573,21 +24598,21 @@
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/malena/umc.cmc.76t1pno1hxs76rvgx3pxsflfv?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1520276254",
+          "url": "https://tv.apple.com/in/movie/malena/umc.cmc.76t1pno1hxs76rvgx3pxsflfv?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1520276254",
           "price": 129,
-          "format": "HD"
+          "format": "SD"
         },
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6fa9678e-3830-47ff-aabb-645e8c22a862",
           "price": 99,
-          "format": "HD"
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/malena/umc.cmc.76t1pno1hxs76rvgx3pxsflfv?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1520276254",
+          "url": "https://tv.apple.com/in/movie/malena/umc.cmc.76t1pno1hxs76rvgx3pxsflfv?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1520276254",
           "price": 499,
           "format": "SD"
         }
@@ -24677,7 +24702,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:00.640Z"
+    "checkedAt": "2026-11-30T12:54:24.518Z"
   },
   {
     "id": "watchmode:1931010",
@@ -26662,7 +26687,7 @@
         "role": "Co-Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:09.279Z"
+    "checkedAt": "2026-11-30T12:54:33.102Z"
   },
   {
     "id": "watchmode:1438996",
@@ -26833,9 +26858,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271647630",
+          "url": "https://www.hotstar.com/in/movies/return-to-silent-hill/1271647630",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [],
@@ -26926,7 +26951,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:09.661Z"
+    "checkedAt": "2026-11-30T12:54:33.475Z"
   },
   {
     "id": "watchmode:1791953",
@@ -27056,7 +27081,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:21.495Z"
+    "checkedAt": "2026-11-30T12:54:45.644Z"
   },
   {
     "id": "watchmode:1633813",
@@ -28109,7 +28134,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:21.868Z"
+    "checkedAt": "2026-11-30T12:54:46.002Z"
   },
   {
     "id": "watchmode:1156267",
@@ -28489,7 +28514,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:22.215Z"
+    "checkedAt": "2026-11-30T12:54:46.372Z"
   },
   {
     "id": "watchmode:1328101",
@@ -31179,7 +31204,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:34.605Z",
-    "heldAt": "2026-11-02T10:32:22.505Z"
+    "heldAt": "2026-11-30T12:54:46.700Z"
   },
   {
     "id": "watchmode:1204150",
@@ -32328,7 +32353,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:35.335Z",
-    "heldAt": "2026-11-02T10:32:22.849Z"
+    "heldAt": "2026-11-30T12:54:47.037Z"
   },
   {
     "id": "watchmode:1107841",
@@ -33916,36 +33941,36 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271548731",
+          "url": "https://www.hotstar.com/in/movies/legends-of-the-condor-heroes-the-gallants/1271548731",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [],
       "rent": [
         {
-          "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44ec30b1-5828-4ff0-ab4e-ed1f5e9713cc",
-          "price": 100,
-          "format": "SD"
-        },
-        {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/legends-of-the-condor-heroes-the-gallants/umc.cmc.6medbn8jz8tlmuhcibrkeggd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1818470441",
+          "url": "https://tv.apple.com/in/movie/legends-of-the-condor-heroes-the-gallants/umc.cmc.6medbn8jz8tlmuhcibrkeggd2?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1818470441",
           "price": 149,
           "format": "SD"
         },
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/legends-of-the-condor-heroes-the-gallants/0-0-1z5778295",
-          "price": null,
+          "price": 49,
+          "format": "SD"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44ec30b1-5828-4ff0-ab4e-ed1f5e9713cc",
+          "price": 100,
           "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/legends-of-the-condor-heroes-the-gallants/umc.cmc.6medbn8jz8tlmuhcibrkeggd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1818470441",
+          "url": "https://tv.apple.com/in/movie/legends-of-the-condor-heroes-the-gallants/umc.cmc.6medbn8jz8tlmuhcibrkeggd2?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1818470441",
           "price": 199,
           "format": "SD"
         }
@@ -34023,8 +34048,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-10-12T12:40:36.018Z",
-    "heldAt": "2026-11-02T10:32:23.141Z"
+    "checkedAt": "2026-11-30T12:54:47.410Z"
   },
   {
     "id": "watchmode:1648150",
@@ -34148,7 +34172,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:03.153Z",
-    "heldAt": "2026-11-02T10:32:23.493Z"
+    "heldAt": "2026-11-30T12:54:47.746Z"
   },
   {
     "id": "watchmode:1316713",
@@ -34633,7 +34657,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:37.045Z",
-    "heldAt": "2026-11-02T10:32:23.787Z"
+    "heldAt": "2026-11-30T12:55:48.578Z"
   },
   {
     "id": "watchmode:1860191",
@@ -34763,7 +34787,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:03.865Z",
-    "heldAt": "2026-11-02T10:32:24.140Z"
+    "heldAt": "2026-11-30T12:55:48.987Z"
   },
   {
     "id": "watchmode:11023657",
@@ -34886,7 +34910,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:04.207Z",
-    "heldAt": "2026-11-02T10:32:24.431Z"
+    "heldAt": "2026-11-30T12:55:49.522Z"
   },
   {
     "id": "watchmode:1956009",
@@ -34998,7 +35022,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:24.785Z"
+    "checkedAt": "2026-11-30T12:55:50.037Z"
   },
   {
     "id": "watchmode:1829312",
@@ -35245,7 +35269,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:39.943Z",
-    "heldAt": "2026-11-02T10:32:25.147Z"
+    "heldAt": "2026-11-30T12:55:50.379Z"
   },
   {
     "id": "watchmode:1854016",
@@ -35267,9 +35291,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271647632",
+          "url": "https://www.hotstar.com/in/movies/splitsville/1271647632",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [
@@ -35367,7 +35391,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:25.538Z"
+    "checkedAt": "2026-11-30T12:55:50.966Z"
   },
   {
     "id": "watchmode:189060",
@@ -35735,7 +35759,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:05.681Z",
-    "heldAt": "2026-11-02T10:32:25.915Z"
+    "heldAt": "2026-11-30T12:55:51.623Z"
   },
   {
     "id": "watchmode:1515086",
@@ -37103,20 +37127,20 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271630112",
+          "url": "https://www.hotstar.com/in/movies/silent-night-deadly-night/1271630112",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
-      "stream": [],
-      "rent": [
+      "stream": [
         {
-          "name": "Amazon",
+          "name": "Prime Video",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9207bb6c-a729-4778-8b37-66ae0df855aa",
-          "price": 119,
-          "format": "SD"
+          "price": null,
+          "format": "HD"
         }
       ],
+      "rent": [],
       "buy": []
     },
     "updatedAt": "2026-08-30T12:18:40.975Z",
@@ -37203,8 +37227,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-08-31T09:15:06.281Z",
-    "heldAt": "2026-11-02T10:32:26.256Z"
+    "checkedAt": "2026-11-30T12:55:52.042Z"
   },
   {
     "id": "watchmode:1764288",
@@ -38086,7 +38109,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:06.650Z",
-    "heldAt": "2026-11-02T10:32:26.545Z"
+    "heldAt": "2026-11-30T12:55:52.401Z"
   },
   {
     "id": "watchmode:1698144",
@@ -38189,7 +38212,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:07.025Z",
-    "heldAt": "2026-11-02T10:32:26.894Z"
+    "heldAt": "2026-11-30T12:55:52.778Z"
   },
   {
     "id": "watchmode:1866961",
@@ -39081,7 +39104,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:07.375Z",
-    "heldAt": "2026-11-02T10:32:27.183Z"
+    "heldAt": "2026-11-30T12:55:53.138Z"
   },
   {
     "id": "watchmode:1367720",
@@ -39450,7 +39473,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:27.471Z"
+    "checkedAt": "2026-11-30T12:55:53.517Z"
   },
   {
     "id": "watchmode:1699795",
@@ -39686,7 +39709,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:45.472Z",
-    "heldAt": "2026-11-02T10:32:27.761Z"
+    "heldAt": "2026-11-30T12:55:53.865Z"
   },
   {
     "id": "watchmode:11021970",
@@ -39793,7 +39816,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:08.358Z",
-    "heldAt": "2026-11-02T10:32:28.104Z"
+    "heldAt": "2026-11-30T12:55:54.217Z"
   },
   {
     "id": "watchmode:1886067",
@@ -40169,7 +40192,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:08.716Z",
-    "heldAt": "2026-11-02T10:32:28.447Z"
+    "heldAt": "2026-11-30T12:55:54.566Z"
   },
   {
     "id": "watchmode:1984926",
@@ -40268,7 +40291,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:28.742Z"
+    "checkedAt": "2026-11-30T12:55:54.954Z"
   },
   {
     "id": "watchmode:1850085",
@@ -40632,7 +40655,7 @@
       }
     ],
     "checkedAt": "2026-08-30T16:56:28.465Z",
-    "heldAt": "2026-11-02T10:32:09.964Z"
+    "heldAt": "2026-11-30T12:54:33.790Z"
   },
   {
     "id": "watchmode:1508104",
@@ -41471,7 +41494,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:11.209Z",
-    "heldAt": "2026-11-02T10:32:10.310Z"
+    "heldAt": "2026-11-30T12:54:34.116Z"
   },
   {
     "id": "watchmode:1244254",
@@ -45807,7 +45830,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:10.587Z"
+    "checkedAt": "2026-11-30T12:54:34.440Z"
   },
   {
     "id": "watchmode:1822116",
@@ -45936,7 +45959,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:29.088Z"
+    "checkedAt": "2026-11-30T12:55:55.325Z"
   },
   {
     "id": "watchmode:1988813",
@@ -46047,7 +46070,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:12.334Z",
-    "heldAt": "2026-11-02T10:32:10.877Z"
+    "heldAt": "2026-11-30T12:54:34.768Z"
   },
   {
     "id": "watchmode:1705224",
@@ -46141,16 +46164,23 @@
     "provider": "watchmode",
     "sourceId": "1803615",
     "options": {
-      "free": [
+      "free": [],
+      "stream": [
         {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/",
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f5793f0-9728-4d2e-9f9f-1a6b828c1a40",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
-      "stream": [],
-      "rent": [],
+      "rent": [
+        {
+          "name": "Amazon",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f5793f0-9728-4d2e-9f9f-1a6b828c1a40",
+          "price": 149,
+          "format": "SD"
+        }
+      ],
       "buy": []
     },
     "updatedAt": "2026-08-30T12:17:32.767Z",
@@ -46237,7 +46267,9 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:11.162Z"
+    "checkedAt": "2026-11-30T12:54:35.088Z",
+    "leftFreeAt": "2026-11-30T12:54:35.088Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1833434",
@@ -46392,7 +46424,7 @@
     "cast": [],
     "crew": [],
     "checkedAt": "2026-08-30T16:56:29.916Z",
-    "heldAt": "2026-11-02T10:32:11.440Z"
+    "heldAt": "2026-11-30T12:54:35.402Z"
   },
   {
     "id": "watchmode:1832578",
@@ -46499,7 +46531,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:11.731Z"
+    "checkedAt": "2026-11-30T12:54:35.722Z"
   },
   {
     "id": "watchmode:11113791",
@@ -46565,7 +46597,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-02T10:32:12.014Z"
+    "checkedAt": "2026-11-30T12:54:36.036Z"
   },
   {
     "id": "watchmode:11066922",
@@ -46644,7 +46676,7 @@
       }
     ],
     "checkedAt": "2026-08-30T16:56:30.775Z",
-    "heldAt": "2026-11-02T10:32:12.290Z"
+    "heldAt": "2026-11-30T12:54:36.332Z"
   },
   {
     "id": "watchmode:1956446",
@@ -46749,7 +46781,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:12.564Z"
+    "checkedAt": "2026-11-30T12:54:36.642Z"
   },
   {
     "id": "watchmode:11022202",
@@ -46832,7 +46864,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:12.850Z"
+    "checkedAt": "2026-11-30T12:54:36.971Z"
   },
   {
     "id": "watchmode:11040865",
@@ -46932,7 +46964,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:09.669Z",
-    "heldAt": "2026-11-02T10:32:29.373Z"
+    "heldAt": "2026-11-30T12:55:55.663Z"
   },
   {
     "id": "watchmode:11133449",
@@ -47021,7 +47053,7 @@
       }
     ],
     "checkedAt": "2026-08-30T16:56:31.619Z",
-    "heldAt": "2026-11-02T10:32:13.128Z"
+    "heldAt": "2026-11-30T12:54:37.277Z"
   },
   {
     "id": "watchmode:11090468",
@@ -47075,7 +47107,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:29.658Z"
+    "checkedAt": "2026-11-30T12:55:56.051Z"
   },
   {
     "id": "watchmode:11048299",
@@ -47129,7 +47161,8 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:13.412Z"
+    "checkedAt": "2026-11-02T10:32:13.412Z",
+    "heldAt": "2026-11-30T12:54:37.579Z"
   },
   {
     "id": "watchmode:11080606",
@@ -47175,7 +47208,7 @@
       }
     ],
     "checkedAt": "2026-08-30T16:56:32.178Z",
-    "heldAt": "2026-11-02T10:32:13.688Z"
+    "heldAt": "2026-11-30T12:54:37.887Z"
   },
   {
     "id": "watchmode:11094363",
@@ -47277,7 +47310,7 @@
         "role": "Writer, Editor"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:29.947Z"
+    "checkedAt": "2026-11-30T12:55:56.386Z"
   },
   {
     "id": "watchmode:11085290",
@@ -47344,7 +47377,7 @@
       }
     ],
     "checkedAt": "2026-08-30T16:56:32.471Z",
-    "heldAt": "2026-11-02T10:32:13.973Z"
+    "heldAt": "2026-11-30T12:54:38.202Z"
   },
   {
     "id": "watchmode:11159657",
@@ -47394,7 +47427,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:51.446Z"
+    "checkedAt": "2026-11-30T12:55:56.739Z"
   },
   {
     "id": "watchmode:11094637",
@@ -47447,7 +47480,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:10.940Z",
-    "heldAt": "2026-11-09T10:49:51.739Z"
+    "heldAt": "2026-11-30T12:55:57.065Z"
   },
   {
     "id": "watchmode:11078397",
@@ -47499,7 +47532,8 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:52.028Z"
+    "checkedAt": "2026-11-09T10:49:52.028Z",
+    "heldAt": "2026-11-30T12:55:57.375Z"
   },
   {
     "id": "watchmode:11040162",
@@ -47555,7 +47589,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:11.562Z",
-    "heldAt": "2026-11-09T10:49:52.320Z"
+    "heldAt": "2026-11-30T12:55:57.777Z"
   },
   {
     "id": "watchmode:11023405",
@@ -47646,7 +47680,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:11.881Z",
-    "heldAt": "2026-11-09T10:49:52.609Z"
+    "heldAt": "2026-11-30T12:55:58.116Z"
   },
   {
     "id": "watchmode:1834897",
@@ -47729,7 +47763,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:52.910Z"
+    "checkedAt": "2026-11-30T12:55:58.647Z"
   },
   {
     "id": "watchmode:11071538",
@@ -47791,7 +47825,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:53.264Z"
+    "checkedAt": "2026-11-30T12:55:59.266Z"
   },
   {
     "id": "watchmode:11033380",
@@ -47832,7 +47866,7 @@
     "cast": [],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:12.813Z",
-    "heldAt": "2026-11-09T10:49:53.554Z"
+    "heldAt": "2026-11-30T12:55:59.669Z"
   },
   {
     "id": "watchmode:11088065",
@@ -47892,7 +47926,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:53.844Z"
+    "checkedAt": "2026-11-30T12:55:59.992Z"
   },
   {
     "id": "watchmode:11076313",
@@ -47930,7 +47964,8 @@
     "trailerId": null,
     "cast": [],
     "crew": [],
-    "checkedAt": "2026-11-09T10:49:54.139Z"
+    "checkedAt": "2026-11-09T10:49:54.139Z",
+    "heldAt": "2026-11-30T12:56:00.564Z"
   },
   {
     "id": "watchmode:1988029",
@@ -48019,7 +48054,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:13.755Z",
-    "heldAt": "2026-11-09T10:49:54.497Z"
+    "heldAt": "2026-11-30T12:56:01.219Z"
   },
   {
     "id": "watchmode:1797742",
@@ -48110,7 +48145,7 @@
         "role": "Deputy Director Winters"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:54.857Z"
+    "checkedAt": "2026-11-30T12:56:02.046Z"
   },
   {
     "id": "watchmode:1863201",
@@ -48264,7 +48299,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:14.381Z",
-    "heldAt": "2026-11-09T10:49:55.154Z"
+    "heldAt": "2026-11-30T12:56:02.422Z"
   },
   {
     "id": "watchmode:11124570",
@@ -48362,7 +48397,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:55.444Z"
+    "checkedAt": "2026-11-30T12:56:02.746Z"
   },
   {
     "id": "watchmode:11054236",
@@ -48454,7 +48489,8 @@
         "role": "Producer, Editor"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:55.736Z"
+    "checkedAt": "2026-11-09T10:49:55.736Z",
+    "heldAt": "2026-11-30T12:56:03.091Z"
   },
   {
     "id": "watchmode:11052725",
@@ -48580,7 +48616,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:15.335Z",
-    "heldAt": "2026-11-09T10:49:56.036Z"
+    "heldAt": "2026-11-30T12:56:03.895Z"
   },
   {
     "id": "watchmode:1752293",
@@ -48746,7 +48782,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:56.498Z"
+    "checkedAt": "2026-11-30T12:56:04.575Z"
   },
   {
     "id": "watchmode:1920142",
@@ -48899,7 +48935,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-09T10:49:56.790Z"
+    "checkedAt": "2026-11-30T12:56:04.922Z"
   },
   {
     "id": "watchmode:11058726",
@@ -48970,7 +49006,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:16.288Z",
-    "heldAt": "2026-11-09T10:49:57.080Z"
+    "heldAt": "2026-11-30T12:56:05.271Z"
   },
   {
     "id": "watchmode:1883892",
@@ -49093,7 +49129,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:16.614Z",
-    "heldAt": "2026-11-09T10:49:57.376Z"
+    "heldAt": "2026-11-30T12:56:05.622Z"
   },
   {
     "id": "watchmode:11045451",
@@ -49132,7 +49168,7 @@
     "cast": [],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:16.931Z",
-    "heldAt": "2026-11-09T10:49:57.663Z"
+    "heldAt": "2026-11-30T12:56:06.062Z"
   },
   {
     "id": "watchmode:1835843",
@@ -49196,7 +49232,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:17.246Z",
-    "heldAt": "2026-11-09T10:49:57.951Z"
+    "heldAt": "2026-11-30T12:56:06.379Z"
   },
   {
     "id": "watchmode:11019892",
@@ -49259,7 +49295,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:17.558Z",
-    "heldAt": "2026-11-09T10:49:58.242Z"
+    "heldAt": "2026-11-30T12:56:06.763Z"
   },
   {
     "id": "watchmode:1873139",
@@ -49355,7 +49391,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:17.874Z",
-    "heldAt": "2026-11-09T10:49:58.754Z"
+    "heldAt": "2026-11-30T12:56:07.165Z"
   },
   {
     "id": "watchmode:11062477",
@@ -49502,7 +49538,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:18.192Z",
-    "heldAt": "2026-11-09T10:49:59.041Z"
+    "heldAt": "2026-11-30T12:56:07.553Z"
   },
   {
     "id": "watchmode:11015996",
@@ -49604,7 +49640,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:18.523Z",
-    "heldAt": "2026-11-09T10:49:59.411Z"
+    "heldAt": "2026-11-30T12:56:07.914Z"
   },
   {
     "id": "watchmode:1652893",
@@ -49735,7 +49771,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:06.330Z",
-    "heldAt": "2026-11-09T10:49:59.791Z"
+    "heldAt": "2026-11-30T12:56:08.277Z"
   },
   {
     "id": "watchmode:1934883",
@@ -49845,7 +49881,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:19.185Z",
-    "heldAt": "2026-11-09T10:50:00.090Z"
+    "heldAt": "2026-11-30T12:56:08.611Z"
   },
   {
     "id": "watchmode:1893704",
@@ -49941,7 +49977,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:19.493Z",
-    "heldAt": "2026-11-09T10:50:00.378Z"
+    "heldAt": "2026-11-30T12:56:08.996Z"
   },
   {
     "id": "watchmode:1898617",
@@ -49963,7 +49999,7 @@
       "free": [
         {
           "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/aankhon-ki-gustaakhiyan-2025-watch-full-movie-online-ott-release-and-cast-on-zee5/0-0-1z5804326",
+          "url": "https://www.zee5.com/movies/details/aankhon-ki-gustaakhiyan/0-0-1z5804326",
           "price": null,
           "format": "4K"
         }
@@ -50039,8 +50075,7 @@
         "role": "Producer, Writer"
       }
     ],
-    "checkedAt": "2026-08-31T09:15:19.812Z",
-    "heldAt": "2026-11-09T10:50:00.673Z"
+    "checkedAt": "2026-11-30T12:56:09.334Z"
   },
   {
     "id": "watchmode:1706821",
@@ -50220,7 +50255,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:01.059Z"
+    "checkedAt": "2026-11-30T12:56:09.732Z"
   },
   {
     "id": "watchmode:11051705",
@@ -50292,7 +50327,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:20.452Z",
-    "heldAt": "2026-11-09T10:50:01.343Z"
+    "heldAt": "2026-11-30T12:56:10.174Z"
   },
   {
     "id": "watchmode:1825226",
@@ -50422,7 +50457,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:10.048Z",
-    "heldAt": "2026-11-09T10:50:01.635Z"
+    "heldAt": "2026-11-30T12:56:10.530Z"
   },
   {
     "id": "watchmode:1759794",
@@ -50528,7 +50563,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:21.084Z",
-    "heldAt": "2026-11-09T10:50:02.023Z"
+    "heldAt": "2026-11-30T12:56:10.880Z"
   },
   {
     "id": "watchmode:1940597",
@@ -50658,7 +50693,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:21.398Z",
-    "heldAt": "2026-11-09T10:50:02.336Z"
+    "heldAt": "2026-11-30T12:56:11.368Z"
   },
   {
     "id": "watchmode:11008556",
@@ -50703,7 +50738,8 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:02.644Z"
+    "checkedAt": "2026-11-09T10:50:02.644Z",
+    "heldAt": "2026-11-30T12:56:11.751Z"
   },
   {
     "id": "watchmode:11004779",
@@ -50767,7 +50803,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:02.957Z"
+    "checkedAt": "2026-11-30T12:56:12.261Z"
   },
   {
     "id": "watchmode:1781132",
@@ -50883,7 +50919,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:22.484Z",
-    "heldAt": "2026-11-09T10:50:03.257Z"
+    "heldAt": "2026-11-30T12:56:12.615Z"
   },
   {
     "id": "watchmode:1805203",
@@ -50998,7 +51034,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:22.797Z",
-    "heldAt": "2026-11-09T10:50:03.618Z"
+    "heldAt": "2026-11-30T12:56:12.989Z"
   },
   {
     "id": "watchmode:11013287",
@@ -51065,7 +51101,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:23.111Z",
-    "heldAt": "2026-11-09T10:50:03.913Z"
+    "heldAt": "2026-11-30T12:56:13.327Z"
   },
   {
     "id": "watchmode:11001292",
@@ -51143,7 +51179,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:14.319Z"
+    "checkedAt": "2026-11-30T12:54:38.520Z"
   },
   {
     "id": "watchmode:1874753",
@@ -51212,7 +51248,8 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:04.228Z"
+    "checkedAt": "2026-11-09T10:50:04.228Z",
+    "heldAt": "2026-11-30T12:56:13.686Z"
   },
   {
     "id": "watchmode:11001744",
@@ -51310,7 +51347,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:04.531Z"
+    "checkedAt": "2026-11-30T12:56:14.166Z"
   },
   {
     "id": "watchmode:1856115",
@@ -51373,7 +51410,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:24.049Z",
-    "heldAt": "2026-11-09T10:50:04.856Z"
+    "heldAt": "2026-11-30T12:56:14.540Z"
   },
   {
     "id": "watchmode:1823019",
@@ -51565,7 +51602,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:24.371Z",
-    "heldAt": "2026-11-09T10:50:05.163Z"
+    "heldAt": "2026-11-30T12:56:14.909Z"
   },
   {
     "id": "watchmode:1977082",
@@ -51653,7 +51690,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:24.741Z",
-    "heldAt": "2026-11-09T10:50:05.469Z"
+    "heldAt": "2026-11-30T12:56:15.302Z"
   },
   {
     "id": "watchmode:1995708",
@@ -51698,7 +51735,8 @@
         "role": "Director, Producer, Editor"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:05.758Z"
+    "checkedAt": "2026-11-09T10:50:05.758Z",
+    "heldAt": "2026-11-30T12:56:15.647Z"
   },
   {
     "id": "watchmode:1836195",
@@ -51804,7 +51842,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:25.365Z",
-    "heldAt": "2026-11-09T10:50:06.051Z"
+    "heldAt": "2026-11-30T12:56:16.011Z"
   },
   {
     "id": "watchmode:1787109",
@@ -51904,7 +51942,7 @@
         "role": "Director, Writer, Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:06.359Z"
+    "checkedAt": "2026-11-30T12:56:17.080Z"
   },
   {
     "id": "watchmode:1998054",
@@ -51955,7 +51993,7 @@
         "role": "Director, Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:06.655Z"
+    "checkedAt": "2026-11-30T12:56:17.398Z"
   },
   {
     "id": "watchmode:11092923",
@@ -52038,7 +52076,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:06.970Z"
+    "checkedAt": "2026-11-30T12:56:17.719Z"
   },
   {
     "id": "watchmode:11067860",
@@ -52088,7 +52126,8 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:07.268Z"
+    "checkedAt": "2026-11-09T10:50:07.268Z",
+    "heldAt": "2026-11-30T12:56:18.025Z"
   },
   {
     "id": "watchmode:1984311",
@@ -52174,7 +52213,8 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:07.553Z"
+    "checkedAt": "2026-11-09T10:50:07.553Z",
+    "heldAt": "2026-11-30T12:56:18.329Z"
   },
   {
     "id": "watchmode:1971966",
@@ -52276,7 +52316,8 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:07.849Z"
+    "checkedAt": "2026-11-09T10:50:07.849Z",
+    "heldAt": "2026-11-30T12:56:18.639Z"
   },
   {
     "id": "watchmode:1863637",
@@ -52375,7 +52416,8 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:08.151Z"
+    "checkedAt": "2026-11-09T10:50:08.151Z",
+    "heldAt": "2026-11-30T12:56:18.963Z"
   },
   {
     "id": "watchmode:1859689",
@@ -52493,7 +52535,8 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:08.444Z"
+    "checkedAt": "2026-11-09T10:50:08.444Z",
+    "heldAt": "2026-11-30T12:56:19.280Z"
   },
   {
     "id": "watchmode:1765892",
@@ -52622,7 +52665,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:08.845Z"
+    "checkedAt": "2026-11-30T12:56:19.875Z"
   },
   {
     "id": "watchmode:1984759",
@@ -52688,7 +52731,8 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:09.219Z"
+    "checkedAt": "2026-11-09T10:50:09.219Z",
+    "heldAt": "2026-11-30T12:56:20.195Z"
   },
   {
     "id": "watchmode:1970873",
@@ -52746,7 +52790,7 @@
         "role": "Director, Writer, Editor"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:09.638Z"
+    "checkedAt": "2026-11-30T12:56:20.511Z"
   },
   {
     "id": "watchmode:1969563",
@@ -52850,7 +52894,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:29.177Z",
-    "heldAt": "2026-11-09T10:50:10.107Z"
+    "heldAt": "2026-11-30T12:56:20.827Z"
   },
   {
     "id": "watchmode:1883374",
@@ -52954,9 +52998,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271519848",
+          "url": "https://www.hotstar.com/in/movies/it-feeds/1271519848",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [],
@@ -53047,8 +53091,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-08-31T09:15:29.514Z",
-    "heldAt": "2026-11-09T10:50:10.752Z"
+    "checkedAt": "2026-11-30T12:56:21.224Z"
   },
   {
     "id": "watchmode:1842550",
@@ -53098,7 +53141,8 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:11.071Z"
+    "checkedAt": "2026-11-09T10:50:11.071Z",
+    "heldAt": "2026-11-30T12:56:21.555Z"
   },
   {
     "id": "watchmode:1993520",
@@ -53213,7 +53257,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:11.627Z"
+    "checkedAt": "2026-11-30T12:56:21.959Z"
   },
   {
     "id": "watchmode:1976106",
@@ -53258,7 +53302,8 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:11.971Z"
+    "checkedAt": "2026-11-09T10:50:11.971Z",
+    "heldAt": "2026-11-30T12:56:22.261Z"
   },
   {
     "id": "watchmode:1979788",
@@ -53329,7 +53374,8 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:12.337Z"
+    "checkedAt": "2026-11-09T10:50:12.337Z",
+    "heldAt": "2026-11-30T12:56:22.570Z"
   },
   {
     "id": "watchmode:1886802",
@@ -53449,7 +53495,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:31.078Z",
-    "heldAt": "2026-11-09T10:50:13.135Z"
+    "heldAt": "2026-11-30T12:56:22.926Z"
   },
   {
     "id": "watchmode:11053799",
@@ -53498,7 +53544,8 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:13.554Z"
+    "checkedAt": "2026-11-09T10:50:13.554Z",
+    "heldAt": "2026-11-30T12:56:23.229Z"
   },
   {
     "id": "watchmode:1975638",
@@ -53622,7 +53669,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:31.707Z",
-    "heldAt": "2026-11-09T10:50:13.951Z"
+    "heldAt": "2026-11-30T12:56:23.554Z"
   },
   {
     "id": "watchmode:1745236",
@@ -58614,7 +58661,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:14.467Z"
+    "checkedAt": "2026-11-30T12:56:23.914Z"
   },
   {
     "id": "watchmode:11054162",
@@ -58689,7 +58736,8 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:14.766Z"
+    "checkedAt": "2026-11-09T10:50:14.766Z",
+    "heldAt": "2026-11-30T12:56:24.227Z"
   },
   {
     "id": "watchmode:11006518",
@@ -58711,9 +58759,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271522276",
+          "url": "https://www.hotstar.com/in/movies/bomb/1271522276",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [
@@ -58787,8 +58835,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-08-31T09:15:32.658Z",
-    "heldAt": "2026-11-09T10:50:15.075Z"
+    "checkedAt": "2026-11-30T12:56:24.561Z"
   },
   {
     "id": "watchmode:1894120",
@@ -58884,7 +58931,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:33.086Z",
-    "heldAt": "2026-11-09T10:50:15.547Z"
+    "heldAt": "2026-11-30T12:56:24.906Z"
   },
   {
     "id": "watchmode:1704632",
@@ -59004,7 +59051,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:35.785Z",
-    "heldAt": "2026-11-09T10:50:15.837Z"
+    "heldAt": "2026-11-30T12:56:25.240Z"
   },
   {
     "id": "watchmode:1700742",
@@ -59160,7 +59207,8 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:16.134Z"
+    "checkedAt": "2026-11-09T10:50:16.134Z",
+    "heldAt": "2026-11-30T12:56:25.603Z"
   },
   {
     "id": "watchmode:1733454",
@@ -59262,7 +59310,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:16.437Z"
+    "checkedAt": "2026-11-30T12:56:26.035Z"
   },
   {
     "id": "watchmode:1950157",
@@ -59346,7 +59394,8 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:16.756Z"
+    "checkedAt": "2026-11-09T10:50:16.756Z",
+    "heldAt": "2026-11-30T12:56:26.369Z"
   },
   {
     "id": "watchmode:1888413",
@@ -59409,7 +59458,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:34.651Z",
-    "heldAt": "2026-11-09T10:50:17.146Z"
+    "heldAt": "2026-11-30T12:56:26.704Z"
   },
   {
     "id": "watchmode:1835105",
@@ -59509,7 +59558,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:34.957Z",
-    "heldAt": "2026-11-09T10:50:17.618Z"
+    "heldAt": "2026-11-30T12:56:27.011Z"
   },
   {
     "id": "watchmode:1830333",
@@ -59581,7 +59630,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:39.230Z",
-    "heldAt": "2026-11-09T10:50:18.139Z"
+    "heldAt": "2026-11-30T12:56:27.384Z"
   },
   {
     "id": "watchmode:1890710",
@@ -59652,7 +59701,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:18.428Z"
+    "checkedAt": "2026-11-30T12:56:27.700Z"
   },
   {
     "id": "watchmode:1777231",
@@ -59790,7 +59839,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:35.918Z",
-    "heldAt": "2026-11-09T10:50:18.733Z"
+    "heldAt": "2026-11-30T12:56:28.050Z"
   },
   {
     "id": "watchmode:1855622",
@@ -59878,7 +59927,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:36.230Z",
-    "heldAt": "2026-11-09T10:50:19.023Z"
+    "heldAt": "2026-11-30T12:56:28.382Z"
   },
   {
     "id": "watchmode:1794182",
@@ -59995,7 +60044,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:41.997Z",
-    "heldAt": "2026-11-09T10:50:19.385Z"
+    "heldAt": "2026-11-30T12:56:28.722Z"
   },
   {
     "id": "watchmode:1692313",
@@ -60126,7 +60175,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:36.930Z",
-    "heldAt": "2026-11-09T10:50:19.695Z"
+    "heldAt": "2026-11-30T12:56:29.104Z"
   },
   {
     "id": "watchmode:1931265",
@@ -60179,7 +60228,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:37.242Z",
-    "heldAt": "2026-11-09T10:50:19.988Z"
+    "heldAt": "2026-11-30T12:56:29.411Z"
   },
   {
     "id": "watchmode:11110142",
@@ -60247,7 +60296,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:37.553Z",
-    "heldAt": "2026-11-09T10:50:20.278Z"
+    "heldAt": "2026-11-30T12:56:29.719Z"
   },
   {
     "id": "watchmode:1909608",
@@ -60341,7 +60390,8 @@
         "role": "Director, Writer, Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:20.580Z"
+    "checkedAt": "2026-11-09T10:50:20.580Z",
+    "heldAt": "2026-11-30T12:56:30.023Z"
   },
   {
     "id": "watchmode:11004830",
@@ -60381,7 +60431,8 @@
     "trailerId": null,
     "cast": [],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:20.881Z"
+    "checkedAt": "2026-11-09T10:50:20.881Z",
+    "heldAt": "2026-11-30T12:56:30.329Z"
   },
   {
     "id": "watchmode:1927964",
@@ -60445,7 +60496,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:38.524Z",
-    "heldAt": "2026-11-09T10:50:21.201Z"
+    "heldAt": "2026-11-30T12:56:30.663Z"
   },
   {
     "id": "watchmode:11028237",
@@ -60490,7 +60541,8 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:21.487Z"
+    "checkedAt": "2026-11-09T10:50:21.487Z",
+    "heldAt": "2026-11-30T12:56:30.962Z"
   },
   {
     "id": "watchmode:1886442",
@@ -61273,7 +61325,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:21.799Z"
+    "checkedAt": "2026-11-30T12:56:31.276Z"
   },
   {
     "id": "watchmode:1931306",
@@ -78527,7 +78579,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-02T10:32:14.600Z"
+    "checkedAt": "2026-11-30T12:54:38.825Z"
   },
   {
     "id": "watchmode:3291596",
@@ -78648,7 +78700,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:14.930Z"
+    "checkedAt": "2026-11-30T12:54:39.213Z"
   },
   {
     "id": "watchmode:3274329",
@@ -78773,7 +78825,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:15.258Z"
+    "checkedAt": "2026-11-30T12:54:39.561Z"
   },
   {
     "id": "watchmode:3310500",
@@ -78866,7 +78918,7 @@
         "role": "Series Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:15.543Z"
+    "checkedAt": "2026-11-30T12:54:39.873Z"
   },
   {
     "id": "watchmode:3279137",
@@ -78990,7 +79042,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:15.882Z"
+    "checkedAt": "2026-11-30T12:54:40.229Z"
   },
   {
     "id": "watchmode:3262458",
@@ -79018,14 +79070,7 @@
     "provider": "watchmode",
     "sourceId": "3262458",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.478b3de8-29df-431a-9ed6-7a70ccd85db6",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [
         {
           "name": "Crunchyroll Premium",
@@ -79041,7 +79086,7 @@
         },
         {
           "name": "Anime Times Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.478b3de8-29df-431a-9ed6-7a70ccd85db6",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fc53cd7e-bffc-4e87-979e-b224aa6a280a",
           "price": null,
           "format": "HD"
         }
@@ -79123,7 +79168,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:16.228Z"
+    "checkedAt": "2026-11-30T12:54:40.617Z",
+    "leftFreeAt": "2026-11-30T12:54:40.617Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3236002",
@@ -79235,7 +79282,7 @@
         "role": "Sound Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:16.584Z"
+    "checkedAt": "2026-11-30T12:54:41.015Z"
   },
   {
     "id": "watchmode:3310939",
@@ -79339,7 +79386,7 @@
         "role": "Casting Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:16.867Z"
+    "checkedAt": "2026-11-30T12:54:41.319Z"
   },
   {
     "id": "watchmode:3275092",
@@ -79367,6 +79414,12 @@
       "free": [
         {
           "name": "Amazon MX Player",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8a70a69d-14f3-4c64-9d74-21da3fb96073",
+          "price": null,
+          "format": "4K"
+        },
+        {
+          "name": "Amazon Freevee",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8a70a69d-14f3-4c64-9d74-21da3fb96073",
           "price": null,
           "format": "4K"
@@ -79450,7 +79503,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:17.737Z"
+    "checkedAt": "2026-11-30T12:54:41.656Z"
   },
   {
     "id": "watchmode:3299441",
@@ -79542,7 +79595,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:14:57.334Z",
-    "heldAt": "2026-11-02T10:32:18.020Z"
+    "heldAt": "2026-11-30T12:54:41.971Z"
   },
   {
     "id": "watchmode:3296060",
@@ -79638,7 +79691,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:18.318Z"
+    "checkedAt": "2026-11-30T12:54:42.287Z"
   },
   {
     "id": "watchmode:3269274",
@@ -79741,7 +79794,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:14:57.977Z",
-    "heldAt": "2026-11-02T10:32:18.606Z"
+    "heldAt": "2026-11-30T12:54:42.603Z"
   },
   {
     "id": "watchmode:3296586",
@@ -79857,7 +79910,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:26.423Z",
-    "heldAt": "2026-11-02T10:32:18.915Z"
+    "heldAt": "2026-11-30T12:54:42.922Z"
   },
   {
     "id": "watchmode:3297143",
@@ -79930,7 +79983,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:14:58.610Z",
-    "heldAt": "2026-11-02T10:32:19.197Z"
+    "heldAt": "2026-11-30T12:54:43.225Z"
   },
   {
     "id": "watchmode:3295575",
@@ -80004,7 +80057,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-02T10:32:19.480Z"
+    "checkedAt": "2026-11-30T12:54:43.530Z"
   },
   {
     "id": "watchmode:3295435",
@@ -80126,7 +80179,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:19.763Z"
+    "checkedAt": "2026-11-30T12:54:43.857Z"
   },
   {
     "id": "watchmode:3286780",
@@ -80227,7 +80280,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:20.059Z"
+    "checkedAt": "2026-11-30T12:54:44.179Z"
   },
   {
     "id": "watchmode:3291573",
@@ -80344,7 +80397,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:40:29.115Z",
-    "heldAt": "2026-11-02T10:32:20.344Z"
+    "heldAt": "2026-11-30T12:54:44.494Z"
   },
   {
     "id": "watchmode:3258581",
@@ -80444,7 +80497,7 @@
         "role": "Sound Director"
       }
     ],
-    "checkedAt": "2026-11-02T10:32:20.729Z"
+    "checkedAt": "2026-11-30T12:54:44.891Z"
   },
   {
     "id": "watchmode:3260352",
@@ -80558,7 +80611,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:39.502Z",
-    "heldAt": "2026-11-09T10:50:22.136Z"
+    "heldAt": "2026-11-30T12:56:31.664Z"
   },
   {
     "id": "watchmode:3260819",
@@ -80657,7 +80710,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:22.481Z",
+    "checkedAt": "2026-11-30T12:56:32.038Z",
     "leftFreeAt": "2026-11-09T10:50:22.481Z",
     "freeSince": null
   },
@@ -80721,7 +80774,8 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:22.774Z"
+    "checkedAt": "2026-11-09T10:50:22.774Z",
+    "heldAt": "2026-11-30T12:56:32.339Z"
   },
   {
     "id": "watchmode:3287325",
@@ -80834,7 +80888,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:23.067Z"
+    "checkedAt": "2026-11-30T12:56:32.645Z"
   },
   {
     "id": "watchmode:3286569",
@@ -80889,7 +80943,7 @@
     ],
     "crew": [],
     "checkedAt": "2026-08-31T09:15:40.784Z",
-    "heldAt": "2026-11-09T10:50:23.365Z"
+    "heldAt": "2026-11-30T12:56:32.949Z"
   },
   {
     "id": "watchmode:3285554",
@@ -81007,7 +81061,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:49.984Z",
-    "heldAt": "2026-11-09T10:50:23.711Z"
+    "heldAt": "2026-11-30T12:56:33.321Z"
   },
   {
     "id": "watchmode:3285322",
@@ -81105,7 +81159,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-09T10:50:24.041Z"
+    "checkedAt": "2026-11-30T12:56:33.665Z"
   },
   {
     "id": "watchmode:3237851",
@@ -81222,7 +81276,8 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:24.389Z"
+    "checkedAt": "2026-11-09T10:50:24.389Z",
+    "heldAt": "2026-11-30T12:56:34.042Z"
   },
   {
     "id": "watchmode:3217383",
@@ -81339,7 +81394,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:51.700Z",
-    "heldAt": "2026-11-09T10:50:24.715Z"
+    "heldAt": "2026-11-30T12:56:34.384Z"
   },
   {
     "id": "watchmode:3280555",
@@ -81444,7 +81499,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:52.419Z",
-    "heldAt": "2026-11-09T10:50:25.003Z"
+    "heldAt": "2026-11-30T12:56:34.692Z"
   },
   {
     "id": "watchmode:552822",
@@ -81502,7 +81557,7 @@
         "role": "Supervising Animation Director"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:25.288Z"
+    "checkedAt": "2026-11-30T12:56:34.994Z"
   },
   {
     "id": "watchmode:3240214",
@@ -81593,7 +81648,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:53.672Z",
-    "heldAt": "2026-11-09T10:50:25.609Z"
+    "heldAt": "2026-11-30T12:56:35.350Z"
   },
   {
     "id": "watchmode:551861",
@@ -81710,7 +81765,7 @@
       }
     ],
     "checkedAt": "2026-10-12T12:41:54.122Z",
-    "heldAt": "2026-11-09T10:50:25.915Z"
+    "heldAt": "2026-11-30T12:56:35.695Z"
   },
   {
     "id": "watchmode:3237698",
@@ -81816,7 +81871,7 @@
       }
     ],
     "checkedAt": "2026-08-31T09:15:43.730Z",
-    "heldAt": "2026-11-09T10:50:26.214Z"
+    "heldAt": "2026-11-30T12:56:36.020Z"
   },
   {
     "id": "watchmode:3228577",
@@ -81917,7 +81972,7 @@
         "role": "Executive Producer, Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-09T10:50:26.568Z",
+    "checkedAt": "2026-11-30T12:56:36.468Z",
     "leftFreeAt": "2026-11-09T10:50:26.568Z",
     "freeSince": null
   },
@@ -139752,19 +139807,13 @@
           "name": "Netflix",
           "url": "https://www.netflix.com/title/83077843",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
       "rent": [
         {
-          "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5c93c08b-ac46-4446-84df-d03c3fa4ea46",
-          "price": 119,
-          "format": "SD"
-        },
-        {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/caught-stealing/umc.cmc.2nmctya7jq3p8od9sawxdpr8b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1833584132",
+          "url": "https://tv.apple.com/in/movie/caught-stealing/umc.cmc.2nmctya7jq3p8od9sawxdpr8b?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1833584132",
           "price": 149,
           "format": "SD"
         },
@@ -139773,12 +139822,18 @@
           "url": "https://www.zee5.com/movies/details/caught-stealing/0-0-1z5861336",
           "price": null,
           "format": "SD"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5c93c08b-ac46-4446-84df-d03c3fa4ea46",
+          "price": 119,
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/caught-stealing/umc.cmc.2nmctya7jq3p8od9sawxdpr8b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1833584132",
+          "url": "https://tv.apple.com/in/movie/caught-stealing/umc.cmc.2nmctya7jq3p8od9sawxdpr8b?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1833584132",
           "price": 299,
           "format": "SD"
         }
@@ -139786,7 +139841,7 @@
     },
     "updatedAt": "2026-10-02T07:41:30.792Z",
     "trailerId": "6mIvD-GN-p4",
-    "heldAt": "2026-11-02T10:28:09.050Z"
+    "checkedAt": "2026-11-30T12:51:36.479Z"
   },
   {
     "id": "watchmode:3212298",
@@ -139821,7 +139876,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271443262",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -139829,7 +139884,7 @@
     },
     "updatedAt": "2026-10-02T07:41:31.426Z",
     "trailerId": "Gu2zQUPSBgk",
-    "heldAt": "2026-11-02T10:28:09.357Z"
+    "checkedAt": "2026-11-30T12:51:36.840Z"
   },
   {
     "id": "watchmode:3234121",
@@ -139869,7 +139924,7 @@
     },
     "updatedAt": "2026-10-02T07:41:32.516Z",
     "trailerId": "wWziW_vQ_L4",
-    "checkedAt": "2026-11-02T10:28:09.685Z"
+    "checkedAt": "2026-11-30T12:51:37.205Z"
   },
   {
     "id": "watchmode:11007062",
@@ -139908,7 +139963,7 @@
     },
     "updatedAt": "2026-10-02T07:41:33.116Z",
     "trailerId": "1ssNi5j32cU",
-    "heldAt": "2026-11-02T10:28:09.968Z"
+    "heldAt": "2026-11-30T12:51:37.525Z"
   },
   {
     "id": "watchmode:1909767",
@@ -139955,7 +140010,7 @@
     },
     "updatedAt": "2026-10-02T07:41:33.745Z",
     "trailerId": "Gbdv4AEqn9E",
-    "heldAt": "2026-11-02T10:28:10.313Z"
+    "heldAt": "2026-11-30T12:51:37.855Z"
   },
   {
     "id": "watchmode:1700766",
@@ -139996,7 +140051,7 @@
     },
     "updatedAt": "2026-10-02T07:41:34.260Z",
     "trailerId": "Ue_QJDkoTyw",
-    "checkedAt": "2026-11-02T10:28:10.616Z"
+    "checkedAt": "2026-11-30T12:51:38.195Z"
   },
   {
     "id": "watchmode:3220884",
@@ -140036,7 +140091,7 @@
     },
     "updatedAt": "2026-10-02T07:41:34.785Z",
     "trailerId": "q20_wbeiVG8",
-    "checkedAt": "2026-11-02T10:28:10.928Z"
+    "checkedAt": "2026-11-30T12:51:38.537Z"
   },
   {
     "id": "watchmode:1858949",
@@ -140077,7 +140132,7 @@
     },
     "updatedAt": "2026-10-02T07:41:35.741Z",
     "trailerId": "ywC__z5VgZM",
-    "checkedAt": "2026-11-02T10:28:11.318Z"
+    "checkedAt": "2026-11-30T12:51:38.936Z"
   },
   {
     "id": "watchmode:3220352",
@@ -140117,7 +140172,7 @@
     },
     "updatedAt": "2026-10-02T07:41:36.272Z",
     "trailerId": "TmSs3mG8JVw",
-    "checkedAt": "2026-11-02T10:28:11.637Z"
+    "checkedAt": "2026-11-30T12:51:39.292Z"
   },
   {
     "id": "watchmode:1514233",
@@ -140171,7 +140226,7 @@
     },
     "updatedAt": "2026-10-02T07:41:38.037Z",
     "trailerId": "-44nQPX34D0",
-    "checkedAt": "2026-11-02T10:28:12.023Z"
+    "checkedAt": "2026-11-30T12:51:39.647Z"
   },
   {
     "id": "watchmode:3250904",
@@ -140211,7 +140266,7 @@
     },
     "updatedAt": "2026-10-02T07:41:38.664Z",
     "trailerId": "fPV0JsAnA6s",
-    "heldAt": "2026-11-02T10:28:12.320Z"
+    "checkedAt": "2026-11-30T12:51:39.981Z"
   },
   {
     "id": "watchmode:1838489",
@@ -140251,7 +140306,7 @@
     },
     "updatedAt": "2026-10-02T07:41:39.423Z",
     "trailerId": "FK9BQm471c0",
-    "checkedAt": "2026-11-02T10:28:12.617Z"
+    "checkedAt": "2026-11-30T12:51:40.304Z"
   },
   {
     "id": "watchmode:3274405",
@@ -140291,7 +140346,7 @@
     },
     "updatedAt": "2026-10-02T07:41:39.940Z",
     "trailerId": "51E2C84kAgk",
-    "heldAt": "2026-11-02T10:28:12.901Z"
+    "heldAt": "2026-11-30T12:51:40.612Z"
   },
   {
     "id": "watchmode:1929853",
@@ -140330,7 +140385,8 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:41:40.653Z",
-    "checkedAt": "2026-11-02T10:28:13.201Z"
+    "checkedAt": "2026-11-02T10:28:13.201Z",
+    "heldAt": "2026-11-30T12:51:40.972Z"
   },
   {
     "id": "watchmode:1912277",
@@ -140389,7 +140445,7 @@
     },
     "updatedAt": "2026-10-02T07:41:41.484Z",
     "trailerId": "NwGEF8B6Bcw",
-    "heldAt": "2026-11-02T10:28:13.547Z"
+    "heldAt": "2026-11-30T12:51:41.290Z"
   },
   {
     "id": "watchmode:1847558",
@@ -140428,7 +140484,7 @@
     },
     "updatedAt": "2026-10-02T07:41:41.983Z",
     "trailerId": "rCyxXOSiRyY",
-    "heldAt": "2026-11-02T10:28:13.833Z"
+    "heldAt": "2026-11-30T12:51:41.638Z"
   },
   {
     "id": "watchmode:1677987",
@@ -140489,7 +140545,7 @@
     },
     "updatedAt": "2026-10-02T07:41:42.957Z",
     "trailerId": "ulZoLec80fs",
-    "heldAt": "2026-11-02T10:28:14.190Z"
+    "heldAt": "2026-11-30T12:51:41.975Z"
   },
   {
     "id": "watchmode:1789402",
@@ -140536,7 +140592,7 @@
     },
     "updatedAt": "2026-10-02T07:41:43.768Z",
     "trailerId": "Sh8yqcozfn8",
-    "checkedAt": "2026-11-02T10:28:14.499Z"
+    "checkedAt": "2026-11-30T12:51:42.315Z"
   },
   {
     "id": "watchmode:3197770",
@@ -140577,7 +140633,7 @@
     },
     "updatedAt": "2026-10-02T07:41:44.341Z",
     "trailerId": "RBmyiyZba3s",
-    "checkedAt": "2026-11-02T10:28:14.820Z"
+    "checkedAt": "2026-11-30T12:51:42.661Z"
   },
   {
     "id": "watchmode:1891402",
@@ -140605,25 +140661,38 @@
     "sourceId": "1891402",
     "options": {
       "free": [],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/nobody-2/1271512557",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b0ffcfa0-e07a-475f-acce-0f66a15eae02",
-          "price": 119,
+          "price": 99,
           "format": "SD"
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/nobody-2/umc.cmc.70ynjs10thb3tk5tg78g9rnp6?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1840834439",
+          "url": "https://tv.apple.com/in/movie/nobody-2/umc.cmc.70ynjs10thb3tk5tg78g9rnp6?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1840834439",
           "price": 129,
-          "format": "HD"
+          "format": "SD"
+        },
+        {
+          "name": "Zee5",
+          "url": "https://www.zee5.com/movies/details/nobody-2/0-0-1z5833441",
+          "price": 99,
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/nobody-2/umc.cmc.70ynjs10thb3tk5tg78g9rnp6?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1840834439",
+          "url": "https://tv.apple.com/in/movie/nobody-2/umc.cmc.70ynjs10thb3tk5tg78g9rnp6?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1840834439",
           "price": 449,
           "format": "SD"
         }
@@ -140631,7 +140700,7 @@
     },
     "updatedAt": "2026-10-02T07:41:45.264Z",
     "trailerId": "-5X2pt95cIo",
-    "checkedAt": "2026-11-02T10:28:15.221Z"
+    "checkedAt": "2026-11-30T12:51:43.048Z"
   },
   {
     "id": "watchmode:1812152",
@@ -140672,7 +140741,7 @@
     },
     "updatedAt": "2026-10-02T07:41:46.047Z",
     "trailerId": "6Wy-Du0iHHU",
-    "heldAt": "2026-11-02T10:28:15.512Z"
+    "heldAt": "2026-11-30T12:51:43.364Z"
   },
   {
     "id": "watchmode:1688230",
@@ -140712,7 +140781,7 @@
     },
     "updatedAt": "2026-10-02T07:41:46.803Z",
     "trailerId": "Gucw6ZNYPIA",
-    "heldAt": "2026-11-02T10:28:15.802Z"
+    "heldAt": "2026-11-30T12:51:43.683Z"
   },
   {
     "id": "watchmode:3182322",
@@ -140754,7 +140823,7 @@
     },
     "updatedAt": "2026-10-02T07:41:47.724Z",
     "trailerId": "ZbsiKjVAV28",
-    "checkedAt": "2026-11-02T10:28:16.126Z"
+    "checkedAt": "2026-11-30T12:51:44.037Z"
   },
   {
     "id": "watchmode:3239778",
@@ -140789,7 +140858,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271427439",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -140797,7 +140866,7 @@
     },
     "updatedAt": "2026-10-02T07:41:48.541Z",
     "trailerId": "JYLQcnHxBBs",
-    "heldAt": "2026-11-02T10:28:16.439Z"
+    "checkedAt": "2026-11-30T12:51:44.398Z"
   },
   {
     "id": "watchmode:11027202",
@@ -140844,7 +140913,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:41:49.116Z",
-    "heldAt": "2026-11-02T10:28:16.720Z"
+    "heldAt": "2026-11-30T12:51:44.713Z"
   },
   {
     "id": "watchmode:1850692",
@@ -140892,7 +140961,7 @@
     },
     "updatedAt": "2026-10-02T07:42:08.928Z",
     "trailerId": "tYyTpuk8Zuk",
-    "checkedAt": "2026-11-02T10:28:17.076Z"
+    "checkedAt": "2026-11-30T12:51:45.049Z"
   },
   {
     "id": "watchmode:11017585",
@@ -140932,7 +141001,7 @@
     },
     "updatedAt": "2026-10-02T07:42:09.432Z",
     "trailerId": "2PKzPJ0eoi0",
-    "heldAt": "2026-11-02T10:28:17.362Z"
+    "heldAt": "2026-11-30T12:51:45.355Z"
   },
   {
     "id": "watchmode:1795942",
@@ -140972,7 +141041,7 @@
     },
     "updatedAt": "2026-10-02T07:42:10.157Z",
     "trailerId": "tSx8ubSBFN8",
-    "heldAt": "2026-11-02T10:28:17.704Z"
+    "heldAt": "2026-11-30T12:51:45.676Z"
   },
   {
     "id": "watchmode:3275126",
@@ -141012,7 +141081,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:42:11.474Z",
-    "checkedAt": "2026-11-02T10:28:17.987Z"
+    "checkedAt": "2026-11-30T12:51:45.984Z"
   },
   {
     "id": "watchmode:3213173",
@@ -141046,7 +141115,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271341047",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -141054,7 +141123,7 @@
     },
     "updatedAt": "2026-10-02T07:42:12.184Z",
     "trailerId": "ODHh6oe4MlE",
-    "heldAt": "2026-11-02T10:28:18.282Z"
+    "checkedAt": "2026-11-30T12:51:46.318Z"
   },
   {
     "id": "watchmode:3224711",
@@ -141093,7 +141162,7 @@
     },
     "updatedAt": "2026-10-02T07:42:13.144Z",
     "trailerId": "XHFFXU8-q7g",
-    "checkedAt": "2026-11-02T10:28:18.667Z"
+    "checkedAt": "2026-11-30T12:51:46.739Z"
   },
   {
     "id": "watchmode:3184152",
@@ -141140,7 +141209,7 @@
     },
     "updatedAt": "2026-10-02T07:42:13.842Z",
     "trailerId": "owdGcwufWK8",
-    "checkedAt": "2026-11-02T10:28:19.030Z"
+    "checkedAt": "2026-11-30T12:51:47.129Z"
   },
   {
     "id": "watchmode:1834355",
@@ -141181,7 +141250,7 @@
     },
     "updatedAt": "2026-10-02T07:42:14.540Z",
     "trailerId": "EKQPCiUSRAo",
-    "checkedAt": "2026-11-02T10:28:19.323Z"
+    "checkedAt": "2026-11-30T12:51:47.462Z"
   },
   {
     "id": "watchmode:1757577",
@@ -141222,7 +141291,7 @@
     },
     "updatedAt": "2026-10-02T07:42:15.382Z",
     "trailerId": "U9OkHjOnQPg",
-    "checkedAt": "2026-11-02T10:28:19.664Z"
+    "checkedAt": "2026-11-30T12:51:47.782Z"
   },
   {
     "id": "watchmode:1536764",
@@ -141270,7 +141339,7 @@
     },
     "updatedAt": "2026-10-02T07:42:15.929Z",
     "trailerId": "-Oqql6RErHc",
-    "heldAt": "2026-11-02T10:28:20.019Z"
+    "heldAt": "2026-11-30T12:51:48.111Z"
   },
   {
     "id": "watchmode:554542",
@@ -141310,7 +141379,7 @@
     },
     "updatedAt": "2026-10-02T07:42:16.443Z",
     "trailerId": "mLENEDZK3h4",
-    "checkedAt": "2026-11-02T10:28:20.314Z"
+    "checkedAt": "2026-11-30T12:51:48.432Z"
   },
   {
     "id": "watchmode:1695539",
@@ -141350,34 +141419,34 @@
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d309dec2-16c5-4ea0-bce4-5a516f01d291",
-          "price": 119,
+          "price": 99,
           "format": "SD"
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-naked-gun/umc.cmc.1xxdc6iqsngcnaihkrh9le0gw?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1828424315",
+          "url": "https://tv.apple.com/in/movie/the-naked-gun/umc.cmc.1xxdc6iqsngcnaihkrh9le0gw?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1828424315",
           "price": 149,
           "format": "SD"
         },
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/the-naked-gun/0-0-1z5822173",
-          "price": null,
+          "price": 119,
           "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-naked-gun/umc.cmc.1xxdc6iqsngcnaihkrh9le0gw?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1828424315",
-          "price": 499,
+          "url": "https://tv.apple.com/in/movie/the-naked-gun/umc.cmc.1xxdc6iqsngcnaihkrh9le0gw?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1828424315",
+          "price": 399,
           "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:42:18.264Z",
     "trailerId": "uLguU7WLreA",
-    "checkedAt": "2026-11-02T10:28:20.736Z"
+    "checkedAt": "2026-11-30T12:51:48.849Z"
   },
   {
     "id": "watchmode:3266376",
@@ -141418,7 +141487,7 @@
     },
     "updatedAt": "2026-10-02T07:42:18.807Z",
     "trailerId": "FfE8LC_FVLA",
-    "checkedAt": "2026-11-02T10:28:21.074Z"
+    "checkedAt": "2026-11-30T12:51:49.215Z"
   },
   {
     "id": "watchmode:1855542",
@@ -141472,7 +141541,7 @@
     },
     "updatedAt": "2026-10-02T07:42:20.835Z",
     "trailerId": "s_IEVF0GQPk",
-    "heldAt": "2026-11-02T10:28:21.424Z"
+    "heldAt": "2026-11-30T12:51:49.549Z"
   },
   {
     "id": "watchmode:1804101",
@@ -141511,7 +141580,7 @@
     },
     "updatedAt": "2026-10-02T07:42:21.370Z",
     "trailerId": "YKzRPFvky9Y",
-    "checkedAt": "2026-11-02T10:28:21.725Z"
+    "checkedAt": "2026-11-30T12:51:49.886Z"
   },
   {
     "id": "watchmode:1744261",
@@ -141574,7 +141643,7 @@
     },
     "updatedAt": "2026-10-02T07:42:22.108Z",
     "trailerId": "HvLHYox_Vq8",
-    "checkedAt": "2026-11-02T10:28:22.132Z"
+    "checkedAt": "2026-11-30T12:51:50.277Z"
   },
   {
     "id": "watchmode:543810",
@@ -141607,7 +141676,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271421149",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -141615,7 +141684,7 @@
     },
     "updatedAt": "2026-10-02T07:42:22.640Z",
     "trailerId": "0ImlSbn43MU",
-    "heldAt": "2026-11-02T10:28:22.438Z"
+    "checkedAt": "2026-11-30T12:51:50.624Z"
   },
   {
     "id": "watchmode:3231085",
@@ -141654,7 +141723,7 @@
     },
     "updatedAt": "2026-10-02T07:42:23.162Z",
     "trailerId": "HwNwnqFXg3k",
-    "heldAt": "2026-11-02T10:28:22.734Z"
+    "heldAt": "2026-11-30T12:51:50.946Z"
   },
   {
     "id": "watchmode:3216307",
@@ -141695,7 +141764,7 @@
     },
     "updatedAt": "2026-10-02T07:42:24.822Z",
     "trailerId": "uZvZfqiAhdQ",
-    "heldAt": "2026-11-02T10:28:23.031Z"
+    "checkedAt": "2026-11-30T12:51:51.303Z"
   },
   {
     "id": "watchmode:3204242",
@@ -141737,7 +141806,7 @@
     },
     "updatedAt": "2026-10-02T07:42:25.368Z",
     "trailerId": "DvsVIfXcK48",
-    "checkedAt": "2026-11-02T10:28:23.405Z"
+    "checkedAt": "2026-11-30T12:51:51.680Z"
   },
   {
     "id": "watchmode:3264764",
@@ -141777,7 +141846,7 @@
     },
     "updatedAt": "2026-10-02T07:42:25.884Z",
     "trailerId": "BJ30mWAcABk",
-    "heldAt": "2026-11-02T10:28:23.696Z"
+    "checkedAt": "2026-11-30T12:51:52.010Z"
   },
   {
     "id": "watchmode:1824840",
@@ -141817,7 +141886,7 @@
     },
     "updatedAt": "2026-10-02T07:42:27.984Z",
     "trailerId": "Jg7lWUovA2g",
-    "heldAt": "2026-11-02T10:28:24.038Z"
+    "heldAt": "2026-11-30T12:51:52.325Z"
   },
   {
     "id": "watchmode:1788824",
@@ -141872,7 +141941,7 @@
     },
     "updatedAt": "2026-10-02T07:42:28.590Z",
     "trailerId": "nF31d_f4n_A",
-    "checkedAt": "2026-11-02T10:28:24.335Z"
+    "checkedAt": "2026-11-30T12:51:52.656Z"
   },
   {
     "id": "watchmode:3220803",
@@ -141914,7 +141983,7 @@
     },
     "updatedAt": "2026-10-02T07:42:29.512Z",
     "trailerId": "eRwV1k-abZo",
-    "checkedAt": "2026-11-02T10:28:24.652Z"
+    "checkedAt": "2026-11-30T12:51:53.011Z"
   },
   {
     "id": "watchmode:3272124",
@@ -141947,7 +142016,7 @@
           "name": "Netflix",
           "url": "https://www.netflix.com/title/81741332",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
       "rent": [],
@@ -141955,7 +142024,7 @@
     },
     "updatedAt": "2026-10-02T07:42:30.657Z",
     "trailerId": "8gKRbFpJRhQ",
-    "heldAt": "2026-11-02T10:28:24.942Z"
+    "checkedAt": "2026-11-30T12:51:53.335Z"
   },
   {
     "id": "watchmode:1880459",
@@ -141986,7 +142055,7 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271522645",
+          "url": "https://www.hotstar.com/in/movies/eddington/1271522645",
           "price": null,
           "format": "HD"
         }
@@ -141996,7 +142065,7 @@
     },
     "updatedAt": "2026-10-02T07:42:31.280Z",
     "trailerId": "q-yUOB-ZFXc",
-    "checkedAt": "2026-11-02T10:28:25.343Z"
+    "checkedAt": "2026-11-30T12:51:53.730Z"
   },
   {
     "id": "watchmode:1703643",
@@ -142063,7 +142132,7 @@
     },
     "updatedAt": "2026-10-02T07:42:32.177Z",
     "trailerId": "I5ItW3buelY",
-    "checkedAt": "2026-11-02T10:28:25.763Z"
+    "checkedAt": "2026-11-30T12:51:54.144Z"
   },
   {
     "id": "watchmode:3274069",
@@ -142108,7 +142177,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:42:32.755Z",
-    "checkedAt": "2026-11-02T10:28:26.088Z"
+    "checkedAt": "2026-11-30T12:51:54.494Z"
   },
   {
     "id": "watchmode:3272846",
@@ -142148,7 +142217,7 @@
     },
     "updatedAt": "2026-10-02T07:42:33.506Z",
     "trailerId": "1TMOv8HHXbU",
-    "checkedAt": "2026-11-02T10:28:26.374Z"
+    "checkedAt": "2026-11-30T12:51:54.806Z"
   },
   {
     "id": "watchmode:3271587",
@@ -142194,7 +142263,7 @@
     },
     "updatedAt": "2026-10-02T07:42:34.355Z",
     "trailerId": "FMH111LpT9g",
-    "checkedAt": "2026-11-02T10:28:26.691Z"
+    "checkedAt": "2026-11-30T12:51:55.150Z"
   },
   {
     "id": "watchmode:1991384",
@@ -142233,7 +142302,7 @@
     },
     "updatedAt": "2026-10-02T07:42:34.869Z",
     "trailerId": "FFzy3qlkIAM",
-    "heldAt": "2026-11-02T10:28:26.970Z"
+    "heldAt": "2026-11-30T12:51:55.460Z"
   },
   {
     "id": "watchmode:3231844",
@@ -142274,7 +142343,7 @@
     },
     "updatedAt": "2026-10-02T07:42:35.660Z",
     "trailerId": "84o1Q6fB20k",
-    "checkedAt": "2026-11-02T10:28:27.315Z"
+    "checkedAt": "2026-11-30T12:51:55.838Z"
   },
   {
     "id": "watchmode:3270957",
@@ -142314,7 +142383,7 @@
     },
     "updatedAt": "2026-10-02T07:42:36.271Z",
     "trailerId": "Ro_qTgaXCPk",
-    "checkedAt": "2026-11-02T10:28:27.616Z"
+    "checkedAt": "2026-11-30T12:51:56.168Z"
   },
   {
     "id": "watchmode:1890329",
@@ -142354,7 +142423,7 @@
     },
     "updatedAt": "2026-10-02T07:42:37.210Z",
     "trailerId": "IC_2jSsWpZk",
-    "heldAt": "2026-11-02T10:28:27.904Z"
+    "heldAt": "2026-11-30T12:51:56.489Z"
   },
   {
     "id": "watchmode:1843422",
@@ -142406,7 +142475,7 @@
     },
     "updatedAt": "2026-10-02T07:42:37.910Z",
     "trailerId": "WoDuyG6jLyA",
-    "heldAt": "2026-11-02T10:28:28.251Z"
+    "heldAt": "2026-11-30T12:51:56.818Z"
   },
   {
     "id": "watchmode:3213147",
@@ -142447,7 +142516,7 @@
     },
     "updatedAt": "2026-10-02T07:42:38.832Z",
     "trailerId": "TqpBoThuWzY",
-    "heldAt": "2026-11-02T10:28:28.558Z"
+    "checkedAt": "2026-11-30T12:51:57.161Z"
   },
   {
     "id": "watchmode:1792128",
@@ -142487,7 +142556,7 @@
     },
     "updatedAt": "2026-10-02T07:42:39.817Z",
     "trailerId": "WdAYvmk4QjA",
-    "heldAt": "2026-11-02T10:28:28.850Z"
+    "heldAt": "2026-11-30T12:51:57.481Z"
   },
   {
     "id": "watchmode:3211539",
@@ -142527,7 +142596,7 @@
     },
     "updatedAt": "2026-10-02T07:42:40.571Z",
     "trailerId": "9nKRJGXgK0Q",
-    "checkedAt": "2026-11-02T10:28:29.511Z"
+    "checkedAt": "2026-11-30T12:51:57.834Z"
   },
   {
     "id": "watchmode:11133499",
@@ -142580,7 +142649,7 @@
     },
     "updatedAt": "2026-10-02T07:42:43.645Z",
     "trailerId": "_5hJz8-PYxo",
-    "checkedAt": "2026-11-02T10:28:29.796Z"
+    "checkedAt": "2026-11-30T12:51:58.149Z"
   },
   {
     "id": "watchmode:1898385",
@@ -142621,7 +142690,7 @@
     },
     "updatedAt": "2026-10-02T07:42:44.146Z",
     "trailerId": "8dvVoaJ3YRQ",
-    "heldAt": "2026-11-02T10:28:30.090Z"
+    "heldAt": "2026-11-30T12:51:58.466Z"
   },
   {
     "id": "watchmode:1821008",
@@ -142662,7 +142731,7 @@
     },
     "updatedAt": "2026-10-02T07:42:45.730Z",
     "trailerId": "92nh9E3B0do",
-    "heldAt": "2026-11-02T10:28:30.439Z"
+    "heldAt": "2026-11-30T12:51:58.805Z"
   },
   {
     "id": "watchmode:1642466",
@@ -142702,7 +142771,7 @@
     },
     "updatedAt": "2026-10-02T07:42:46.271Z",
     "trailerId": "lyivgZ074PY",
-    "checkedAt": "2026-11-02T10:28:30.749Z"
+    "checkedAt": "2026-11-30T12:51:59.140Z"
   },
   {
     "id": "watchmode:1675925",
@@ -142769,7 +142838,7 @@
     },
     "updatedAt": "2026-10-02T07:42:47.332Z",
     "trailerId": "108UjvIzE64",
-    "heldAt": "2026-11-02T10:28:31.112Z"
+    "heldAt": "2026-11-30T12:51:59.480Z"
   },
   {
     "id": "watchmode:1886471",
@@ -142810,7 +142879,7 @@
     },
     "updatedAt": "2026-10-02T07:42:48.561Z",
     "trailerId": "K6lJh9ADfbQ",
-    "checkedAt": "2026-11-02T10:28:31.409Z"
+    "checkedAt": "2026-11-30T12:51:59.816Z"
   },
   {
     "id": "watchmode:1763456",
@@ -142850,7 +142919,7 @@
     },
     "updatedAt": "2026-10-02T07:42:49.174Z",
     "trailerId": "Rc0jgWoZo9w",
-    "checkedAt": "2026-11-02T10:28:31.781Z"
+    "checkedAt": "2026-11-30T12:52:00.196Z"
   },
   {
     "id": "watchmode:3251563",
@@ -142896,7 +142965,7 @@
     },
     "updatedAt": "2026-10-02T07:42:49.744Z",
     "trailerId": "bdX456spjeA",
-    "checkedAt": "2026-11-02T10:28:32.147Z"
+    "checkedAt": "2026-11-30T12:52:00.575Z"
   },
   {
     "id": "watchmode:3228172",
@@ -142937,7 +143006,7 @@
     },
     "updatedAt": "2026-10-02T07:43:07.922Z",
     "trailerId": "t72R6wZ0zQ8",
-    "checkedAt": "2026-11-02T10:28:32.503Z"
+    "checkedAt": "2026-11-30T12:52:00.952Z"
   },
   {
     "id": "watchmode:3182068",
@@ -142978,7 +143047,7 @@
     },
     "updatedAt": "2026-10-02T07:43:09.097Z",
     "trailerId": "r6j-wSIqJJ0",
-    "checkedAt": "2026-11-02T10:28:32.819Z"
+    "checkedAt": "2026-11-30T12:52:01.292Z"
   },
   {
     "id": "watchmode:1620941",
@@ -143017,7 +143086,7 @@
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/heads-of-state-with-asl/umc.cmc.3g2obu7w3excnytg3g1p4sc8s?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1827293764",
+          "url": "https://tv.apple.com/in/movie/heads-of-state/umc.cmc.3g2obu7w3excnytg3g1p4sc8s?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1827293764",
           "price": 99,
           "format": "SD"
         },
@@ -143031,7 +143100,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/heads-of-state-with-asl/umc.cmc.3g2obu7w3excnytg3g1p4sc8s?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1827293764",
+          "url": "https://tv.apple.com/in/movie/heads-of-state/umc.cmc.3g2obu7w3excnytg3g1p4sc8s?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1827293764",
           "price": 349,
           "format": "SD"
         }
@@ -143039,7 +143108,7 @@
     },
     "updatedAt": "2026-10-02T07:43:09.906Z",
     "trailerId": "f70LlXPC7VI",
-    "checkedAt": "2026-11-02T10:28:33.282Z"
+    "checkedAt": "2026-11-30T12:52:01.708Z"
   },
   {
     "id": "watchmode:552191",
@@ -143079,7 +143148,7 @@
     },
     "updatedAt": "2026-10-02T07:43:10.416Z",
     "trailerId": "p81PafZ2d_8",
-    "heldAt": "2026-11-02T10:28:33.562Z"
+    "heldAt": "2026-11-30T12:52:02.032Z"
   },
   {
     "id": "watchmode:1888351",
@@ -143139,7 +143208,7 @@
     },
     "updatedAt": "2026-10-02T07:43:11.604Z",
     "trailerId": "jGS4VKMQE_I",
-    "heldAt": "2026-11-02T10:28:34.210Z"
+    "heldAt": "2026-11-30T12:52:02.363Z"
   },
   {
     "id": "watchmode:1980197",
@@ -143178,7 +143247,7 @@
     },
     "updatedAt": "2026-10-02T07:43:12.522Z",
     "trailerId": "fZM6m_GJhr8",
-    "checkedAt": "2026-11-02T10:28:34.510Z"
+    "checkedAt": "2026-11-30T12:52:02.699Z"
   },
   {
     "id": "watchmode:1887850",
@@ -143217,7 +143286,7 @@
     },
     "updatedAt": "2026-10-02T07:43:13.443Z",
     "trailerId": "V84G01PIwGM",
-    "heldAt": "2026-11-02T10:28:34.796Z"
+    "heldAt": "2026-11-30T12:52:03.022Z"
   },
   {
     "id": "watchmode:1885293",
@@ -143277,7 +143346,7 @@
     },
     "updatedAt": "2026-10-02T07:43:14.567Z",
     "trailerId": "8GXAtdg-MYU",
-    "heldAt": "2026-11-02T10:28:35.182Z"
+    "heldAt": "2026-11-30T12:52:03.366Z"
   },
   {
     "id": "watchmode:3226419",
@@ -143317,7 +143386,7 @@
     },
     "updatedAt": "2026-10-02T07:43:15.159Z",
     "trailerId": "vE-oYo1hIEs",
-    "checkedAt": "2026-11-02T10:28:35.506Z"
+    "checkedAt": "2026-11-30T12:52:03.721Z"
   },
   {
     "id": "watchmode:1780773",
@@ -143345,14 +143414,7 @@
     "sourceId": "1780773",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/81957161",
-          "price": null,
-          "format": "4K"
-        }
-      ],
+      "stream": [],
       "rent": [
         {
           "name": "Amazon",
@@ -143365,26 +143427,20 @@
           "url": "https://tv.apple.com/in/movie/28-years-later/umc.cmc.1by2zb4d0qbto5tumjnsn40da?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1820539079",
           "price": 149,
           "format": "SD"
-        },
-        {
-          "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/28-years-later/0-0-1z5800704",
-          "price": null,
-          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/28-years-later/umc.cmc.1by2zb4d0qbto5tumjnsn40da?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1820539079",
-          "price": 299,
+          "price": 199,
           "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:43:16.517Z",
     "trailerId": "mcvLKldPM08",
-    "checkedAt": "2026-11-02T10:28:35.911Z"
+    "checkedAt": "2026-11-30T12:52:04.132Z"
   },
   {
     "id": "watchmode:3236923",
@@ -143423,7 +143479,7 @@
     },
     "updatedAt": "2026-10-02T07:43:17.129Z",
     "trailerId": "3XYFVSRLbpg",
-    "checkedAt": "2026-11-02T10:28:36.203Z"
+    "checkedAt": "2026-11-30T12:52:04.459Z"
   },
   {
     "id": "watchmode:1787159",
@@ -143464,7 +143520,7 @@
     },
     "updatedAt": "2026-10-02T07:43:17.682Z",
     "trailerId": "1x--MaHsbEc",
-    "checkedAt": "2026-11-02T10:28:36.497Z"
+    "checkedAt": "2026-11-30T12:52:04.784Z"
   },
   {
     "id": "watchmode:1717507",
@@ -143491,18 +143547,11 @@
     "sourceId": "1717507",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/82105530",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "stream": [],
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/materialists/umc.cmc.3k64tejktb1ks668ixaef600k?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1825187846",
+          "url": "https://tv.apple.com/in/movie/materialists/umc.cmc.3k64tejktb1ks668ixaef600k?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1825187846",
           "price": 149,
           "format": "SD"
         },
@@ -143514,23 +143563,23 @@
         },
         {
           "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5caafac-eb6b-4aee-9e6f-d81ef91d7a9b",
-          "price": 119,
-          "format": "HD"
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6979e3e8-2471-4063-b11e-aabba5e58b83",
+          "price": 100,
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/materialists/umc.cmc.3k64tejktb1ks668ixaef600k?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1825187846",
-          "price": 299,
+          "url": "https://tv.apple.com/in/movie/materialists/umc.cmc.3k64tejktb1ks668ixaef600k?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1825187846",
+          "price": 199,
           "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:43:18.668Z",
     "trailerId": "9gjeXsTsxqY",
-    "heldAt": "2026-11-02T10:28:36.889Z"
+    "checkedAt": "2026-11-30T12:52:05.186Z"
   },
   {
     "id": "watchmode:1986928",
@@ -143568,7 +143617,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:43:19.161Z",
-    "heldAt": "2026-11-02T10:28:37.164Z"
+    "heldAt": "2026-11-30T12:52:05.490Z"
   },
   {
     "id": "watchmode:1958619",
@@ -143615,7 +143664,7 @@
     },
     "updatedAt": "2026-10-02T07:43:19.895Z",
     "trailerId": "WPOdTwvSlUE",
-    "heldAt": "2026-11-02T10:28:37.447Z"
+    "heldAt": "2026-11-30T12:52:05.803Z"
   },
   {
     "id": "watchmode:1884708",
@@ -143667,7 +143716,7 @@
     },
     "updatedAt": "2026-10-02T07:43:20.817Z",
     "trailerId": "kzgsb7zUEZE",
-    "heldAt": "2026-11-02T10:28:37.793Z"
+    "heldAt": "2026-11-30T12:52:06.125Z"
   },
   {
     "id": "watchmode:1991277",
@@ -143706,7 +143755,7 @@
     },
     "updatedAt": "2026-10-02T07:43:21.491Z",
     "trailerId": "I6h2NrQIGQs",
-    "heldAt": "2026-11-02T10:28:38.087Z"
+    "heldAt": "2026-11-30T12:52:06.435Z"
   },
   {
     "id": "watchmode:1780686",
@@ -143747,7 +143796,7 @@
     },
     "updatedAt": "2026-10-02T07:43:22.660Z",
     "trailerId": "ldQcCcpr9tY",
-    "heldAt": "2026-11-02T10:28:38.374Z"
+    "heldAt": "2026-11-30T12:52:06.745Z"
   },
   {
     "id": "watchmode:1786618",
@@ -143801,7 +143850,7 @@
     },
     "updatedAt": "2026-10-02T07:43:23.889Z",
     "trailerId": "Xxam9-OQWzU",
-    "heldAt": "2026-11-02T10:28:38.720Z"
+    "heldAt": "2026-11-30T12:52:07.071Z"
   },
   {
     "id": "watchmode:551499",
@@ -143842,7 +143891,7 @@
     },
     "updatedAt": "2026-10-02T07:43:24.513Z",
     "trailerId": "c69c1P-EURg",
-    "heldAt": "2026-11-02T10:28:39.016Z"
+    "checkedAt": "2026-11-30T12:52:07.413Z"
   },
   {
     "id": "watchmode:3262790",
@@ -143882,7 +143931,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:43:25.306Z",
-    "checkedAt": "2026-11-02T10:28:39.467Z"
+    "checkedAt": "2026-11-30T12:52:07.894Z"
   },
   {
     "id": "watchmode:1724024",
@@ -143930,7 +143979,7 @@
     },
     "updatedAt": "2026-10-02T07:43:26.654Z",
     "trailerId": "e2eX1HGeBFE",
-    "heldAt": "2026-11-02T10:28:39.751Z"
+    "heldAt": "2026-11-30T12:52:08.203Z"
   },
   {
     "id": "watchmode:1538533",
@@ -143958,24 +144007,17 @@
     "sourceId": "1538533",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.533394d6-e6cc-4580-b63d-1de2f178ed31",
-          "price": null,
-          "format": "4K"
-        }
-      ],
+      "stream": [],
       "rent": [
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.533394d6-e6cc-4580-b63d-1de2f178ed31",
           "price": 119,
-          "format": "HD"
+          "format": "SD"
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/ballerina-from-the-world-of-john-wick/umc.cmc.2dniikyfhc78agajle1hsckfw?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1817250319",
+          "url": "https://tv.apple.com/in/movie/ballerina-from-the-world-of-john-wick/umc.cmc.2dniikyfhc78agajle1hsckfw?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1817250319",
           "price": 499,
           "format": "SD"
         }
@@ -143983,7 +144025,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/ballerina-from-the-world-of-john-wick/umc.cmc.2dniikyfhc78agajle1hsckfw?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1817250319",
+          "url": "https://tv.apple.com/in/movie/ballerina-from-the-world-of-john-wick/umc.cmc.2dniikyfhc78agajle1hsckfw?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1817250319",
           "price": 699,
           "format": "SD"
         }
@@ -143991,7 +144033,7 @@
     },
     "updatedAt": "2026-10-02T07:43:27.885Z",
     "trailerId": "0FSwsrFpkbw",
-    "checkedAt": "2026-11-02T10:28:40.151Z"
+    "checkedAt": "2026-11-30T12:52:08.596Z"
   },
   {
     "id": "watchmode:3269065",
@@ -144035,7 +144077,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:43:29.018Z",
-    "checkedAt": "2026-11-02T10:28:40.485Z"
+    "checkedAt": "2026-11-30T12:52:08.952Z"
   },
   {
     "id": "watchmode:3220779",
@@ -144062,11 +144104,24 @@
     "provider": "watchmode",
     "sourceId": "3220779",
     "options": {
-      "free": [],
+      "free": [
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b2472cf3-9d67-4849-8522-be02f945ab01",
+          "price": null,
+          "format": "4K"
+        }
+      ],
       "stream": [
         {
           "name": "AppleTV+ Amazon Channel",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b2472cf3-9d67-4849-8522-be02f945ab01",
+          "price": null,
+          "format": "4K"
+        },
+        {
+          "name": "AppleTV+",
+          "url": "https://tv.apple.com/in/episode/sirens-in-soft-spikes/umc.cmc.1kqqk7tjws3sydbj3pkvew057?at=1000l3V2&ct=app_tvplus&itscg=30200&playableId=tvs.sbd.4000%3AA0070402001&showId=umc.cmc.52w04zy67tiv11p8xvbc57wmc",
           "price": null,
           "format": "4K"
         }
@@ -144076,7 +144131,9 @@
     },
     "updatedAt": "2026-10-02T07:43:29.726Z",
     "trailerId": "72oB_zVF_6o",
-    "checkedAt": "2026-11-02T10:28:40.793Z"
+    "checkedAt": "2026-11-30T12:52:09.331Z",
+    "freeSince": "2026-11-30T12:52:09.331Z",
+    "leftFreeAt": null
   },
   {
     "id": "watchmode:1858229",
@@ -144109,6 +144166,12 @@
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.43d2eada-24f6-4014-bdc8-2bf85bd091a7",
           "price": null,
           "format": "HD"
+        },
+        {
+          "name": "Zee5",
+          "url": "https://www.zee5.com/movies/details/the-life-of-chuck/0-0-1z51079001",
+          "price": null,
+          "format": "SD"
         }
       ],
       "rent": [
@@ -144120,7 +144183,7 @@
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1868669953",
+          "url": "https://tv.apple.com/in/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1868669953",
           "price": 149,
           "format": "SD"
         }
@@ -144128,7 +144191,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1868669953",
+          "url": "https://tv.apple.com/in/movie/the-life-of-chuck/umc.cmc.68ijj0xcn2bzwkt7tua8pqz5z?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1868669953",
           "price": 199,
           "format": "SD"
         }
@@ -144136,7 +144199,7 @@
     },
     "updatedAt": "2026-10-02T07:43:30.956Z",
     "trailerId": "dOyXdwXt8d4",
-    "checkedAt": "2026-11-02T10:28:41.168Z"
+    "checkedAt": "2026-11-30T12:52:09.692Z"
   },
   {
     "id": "watchmode:11229161",
@@ -144181,7 +144244,7 @@
       ]
     },
     "updatedAt": "2026-10-02T07:43:31.495Z",
-    "checkedAt": "2026-11-02T10:28:41.449Z"
+    "checkedAt": "2026-11-30T12:52:10.000Z"
   },
   {
     "id": "watchmode:3225241",
@@ -144222,7 +144285,7 @@
     },
     "updatedAt": "2026-10-02T07:43:32.185Z",
     "trailerId": "N4BGj6tCF6A",
-    "checkedAt": "2026-11-02T10:28:41.769Z"
+    "checkedAt": "2026-11-30T12:52:10.344Z"
   },
   {
     "id": "watchmode:3217460",
@@ -144264,7 +144327,7 @@
     },
     "updatedAt": "2026-10-02T07:43:32.713Z",
     "trailerId": "72hK6FUmm8o",
-    "checkedAt": "2026-11-02T10:28:42.098Z"
+    "checkedAt": "2026-11-30T12:52:10.703Z"
   },
   {
     "id": "watchmode:3232256",
@@ -144303,7 +144366,7 @@
     },
     "updatedAt": "2026-10-02T07:43:33.351Z",
     "trailerId": "YZgDTseb5fQ",
-    "checkedAt": "2026-11-02T10:28:42.417Z"
+    "checkedAt": "2026-11-30T12:52:11.069Z"
   },
   {
     "id": "watchmode:1695149",
@@ -144349,7 +144412,7 @@
     },
     "updatedAt": "2026-10-02T07:43:34.336Z",
     "trailerId": "4w-fBOq9wzo",
-    "heldAt": "2026-11-02T10:28:42.768Z"
+    "heldAt": "2026-11-30T12:52:11.395Z"
   },
   {
     "id": "watchmode:3266377",
@@ -144389,7 +144452,7 @@
     },
     "updatedAt": "2026-10-02T07:43:35.257Z",
     "trailerId": "2W7r1O1ch74",
-    "heldAt": "2026-11-02T10:28:43.057Z"
+    "heldAt": "2026-11-30T12:52:11.708Z"
   },
   {
     "id": "watchmode:3244529",
@@ -144428,7 +144491,7 @@
     },
     "updatedAt": "2026-10-02T07:43:36.185Z",
     "trailerId": "jVx74C-RGDw",
-    "heldAt": "2026-11-02T10:29:43.806Z"
+    "checkedAt": "2026-11-30T12:52:12.036Z"
   },
   {
     "id": "watchmode:1717839",
@@ -144489,7 +144552,7 @@
     },
     "updatedAt": "2026-10-02T07:43:37.395Z",
     "trailerId": "GEuMnPl2WI4",
-    "checkedAt": "2026-11-02T10:29:44.225Z"
+    "checkedAt": "2026-11-30T12:52:12.426Z"
   },
   {
     "id": "watchmode:1700132",
@@ -144529,7 +144592,7 @@
     },
     "updatedAt": "2026-10-02T07:43:38.021Z",
     "trailerId": "gYbnjaK5nsI",
-    "checkedAt": "2026-11-02T10:29:44.522Z"
+    "checkedAt": "2026-11-30T12:52:12.751Z"
   },
   {
     "id": "watchmode:3263064",
@@ -144569,7 +144632,7 @@
     },
     "updatedAt": "2026-10-02T07:43:38.690Z",
     "trailerId": "BUg_ZtREY5M",
-    "checkedAt": "2026-11-02T10:29:44.825Z"
+    "checkedAt": "2026-11-30T12:52:13.081Z"
   },
   {
     "id": "watchmode:1977213",
@@ -144608,7 +144671,7 @@
     },
     "updatedAt": "2026-10-02T07:43:39.234Z",
     "trailerId": "0-BjU97fvPM",
-    "heldAt": "2026-11-02T10:29:45.107Z"
+    "heldAt": "2026-11-30T12:52:13.389Z"
   },
   {
     "id": "watchmode:1933755",
@@ -144649,7 +144712,7 @@
     },
     "updatedAt": "2026-10-02T07:43:40.029Z",
     "trailerId": "27cN2_k0JF0",
-    "checkedAt": "2026-11-02T10:29:45.399Z"
+    "checkedAt": "2026-11-30T12:52:13.718Z"
   },
   {
     "id": "watchmode:3215871",
@@ -144689,7 +144752,7 @@
     },
     "updatedAt": "2026-10-02T07:43:40.785Z",
     "trailerId": "kW-hafmct8Y",
-    "checkedAt": "2026-11-02T10:29:45.733Z"
+    "checkedAt": "2026-11-30T12:52:14.072Z"
   },
   {
     "id": "watchmode:1781104",
@@ -144736,7 +144799,7 @@
     },
     "updatedAt": "2026-10-02T07:43:41.401Z",
     "trailerId": "1gB9h0ELEf0",
-    "checkedAt": "2026-11-02T10:29:46.032Z"
+    "checkedAt": "2026-11-30T12:52:14.400Z"
   },
   {
     "id": "watchmode:1727260",
@@ -144795,7 +144858,7 @@
     },
     "updatedAt": "2026-10-02T07:43:42.451Z",
     "trailerId": "kBskrYZfhw8",
-    "checkedAt": "2026-11-02T10:29:46.442Z"
+    "checkedAt": "2026-11-30T12:52:14.779Z"
   },
   {
     "id": "watchmode:3220158",
@@ -144836,7 +144899,7 @@
     },
     "updatedAt": "2026-10-02T07:43:43.241Z",
     "trailerId": "5fYWCkoDSeU",
-    "checkedAt": "2026-11-02T10:29:46.744Z"
+    "checkedAt": "2026-11-30T12:52:15.116Z"
   },
   {
     "id": "watchmode:3213360",
@@ -144878,7 +144941,7 @@
     },
     "updatedAt": "2026-10-02T07:43:43.857Z",
     "trailerId": "fODWRpQE_V0",
-    "checkedAt": "2026-11-02T10:29:47.082Z"
+    "checkedAt": "2026-11-30T12:52:15.477Z"
   },
   {
     "id": "watchmode:1598630",
@@ -144919,7 +144982,7 @@
     },
     "updatedAt": "2026-10-02T07:43:44.780Z",
     "trailerId": "m5fMyIImwEY",
-    "checkedAt": "2026-11-02T10:29:47.477Z"
+    "checkedAt": "2026-11-30T12:52:15.881Z"
   },
   {
     "id": "watchmode:3219510",
@@ -144958,7 +145021,7 @@
     },
     "updatedAt": "2026-10-02T07:43:46.218Z",
     "trailerId": "LSli17bsonk",
-    "checkedAt": "2026-11-02T10:29:47.803Z"
+    "checkedAt": "2026-11-30T12:52:16.240Z"
   },
   {
     "id": "watchmode:554461",
@@ -144990,7 +145053,7 @@
           "name": "Netflix",
           "url": "https://www.netflix.com/title/81707030",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
       "rent": [],
@@ -144998,7 +145061,7 @@
     },
     "updatedAt": "2026-10-02T07:43:47.040Z",
     "trailerId": "QX18_KDHddg",
-    "heldAt": "2026-11-02T10:29:48.087Z"
+    "checkedAt": "2026-11-30T12:52:16.564Z"
   },
   {
     "id": "watchmode:3257215",
@@ -145037,7 +145100,7 @@
     },
     "updatedAt": "2026-10-02T07:43:47.851Z",
     "trailerId": "ZzjwcujKvho",
-    "checkedAt": "2026-11-02T10:29:48.386Z"
+    "checkedAt": "2026-11-30T12:52:16.889Z"
   },
   {
     "id": "watchmode:1880105",
@@ -145078,7 +145141,7 @@
     },
     "updatedAt": "2026-10-02T07:43:48.615Z",
     "trailerId": "NsIOX5dQrbY",
-    "heldAt": "2026-11-02T10:29:48.739Z"
+    "heldAt": "2026-11-30T12:52:17.221Z"
   },
   {
     "id": "watchmode:3223570",
@@ -145117,7 +145180,7 @@
     },
     "updatedAt": "2026-10-02T07:43:49.534Z",
     "trailerId": "rrCciU8nD98",
-    "checkedAt": "2026-11-02T10:29:49.079Z"
+    "checkedAt": "2026-11-30T12:52:17.590Z"
   },
   {
     "id": "watchmode:3267023",
@@ -145157,7 +145220,7 @@
     },
     "updatedAt": "2026-10-02T07:43:50.104Z",
     "trailerId": "6YkxIy5QkwA",
-    "checkedAt": "2026-11-02T10:29:49.408Z"
+    "checkedAt": "2026-11-30T12:52:17.952Z"
   },
   {
     "id": "watchmode:3234294",
@@ -145188,7 +145251,13 @@
       "stream": [
         {
           "name": "AppleTV+",
-          "url": "https://tv.apple.com/in/episode/gears-fears-and-tears/umc.cmc.79cak6lp06vyu30x9w4oyae29?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=&playableId=tvs.sbd.4000%3AA0003902001&showId=umc.cmc.26p8x4co2wl0ztetek4gmkf6r",
+          "url": "https://tv.apple.com/in/episode/gears-fears-and-tears/umc.cmc.79cak6lp06vyu30x9w4oyae29?at=1000l3V2&ct=app_tvplus&itscg=30200&playableId=tvs.sbd.4000%3AA0003902001&showId=umc.cmc.26p8x4co2wl0ztetek4gmkf6r",
+          "price": null,
+          "format": "4K"
+        },
+        {
+          "name": "AppleTV+ Amazon Channel",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ba274e88-ea56-4d15-b392-f2e4e7f13baf",
           "price": null,
           "format": "4K"
         }
@@ -145198,7 +145267,7 @@
     },
     "updatedAt": "2026-10-02T07:43:50.721Z",
     "trailerId": "gyu1UAtbwAo",
-    "heldAt": "2026-11-02T10:29:49.736Z"
+    "checkedAt": "2026-11-30T12:52:18.349Z"
   },
   {
     "id": "watchmode:1984004",
@@ -145238,7 +145307,7 @@
     },
     "updatedAt": "2026-10-02T07:43:51.230Z",
     "trailerId": "0PPSFCWO_cA",
-    "checkedAt": "2026-11-02T10:29:50.023Z"
+    "checkedAt": "2026-11-30T12:52:18.668Z"
   },
   {
     "id": "watchmode:1787457",
@@ -145298,7 +145367,7 @@
     },
     "updatedAt": "2026-10-02T07:43:51.935Z",
     "trailerId": "cmSPwZIZu6Y",
-    "checkedAt": "2026-11-02T10:29:50.412Z"
+    "checkedAt": "2026-11-30T12:52:19.055Z"
   },
   {
     "id": "watchmode:1765851",
@@ -145331,34 +145400,28 @@
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a03763c1-edd1-47e1-bc51-a1439752a47a",
-          "price": 100,
+          "price": 99,
           "format": "SD"
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/karate-kid-legends/umc.cmc.7ks2iw2xij2io3kyfye3cw8xp?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1813283960",
+          "url": "https://tv.apple.com/in/movie/lasting-legacy/umc.cmc.7ks2iw2xij2io3kyfye3cw8xp?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1813283960",
           "price": 149,
-          "format": "SD"
-        },
-        {
-          "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/karate-kid-legends/0-0-1z5786018",
-          "price": null,
           "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/karate-kid-legends/umc.cmc.7ks2iw2xij2io3kyfye3cw8xp?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1813283960",
-          "price": 199,
+          "url": "https://tv.apple.com/in/movie/lasting-legacy/umc.cmc.7ks2iw2xij2io3kyfye3cw8xp?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1813283960",
+          "price": 149,
           "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:43:52.646Z",
     "trailerId": "LhRXf-yEQqA",
-    "checkedAt": "2026-11-02T10:29:50.825Z"
+    "checkedAt": "2026-11-30T12:52:19.449Z"
   },
   {
     "id": "watchmode:3266085",
@@ -145399,7 +145462,7 @@
     },
     "updatedAt": "2026-10-02T07:44:10.892Z",
     "trailerId": "hsPzY3bgrrg",
-    "checkedAt": "2026-11-02T10:29:51.158Z"
+    "checkedAt": "2026-11-30T12:52:19.829Z"
   },
   {
     "id": "watchmode:3264869",
@@ -145442,7 +145505,7 @@
     },
     "updatedAt": "2026-10-02T07:44:11.678Z",
     "trailerId": "vjgVJxZifi0",
-    "checkedAt": "2026-11-02T10:29:51.460Z"
+    "checkedAt": "2026-11-30T12:52:20.170Z"
   },
   {
     "id": "watchmode:1819235",
@@ -145481,7 +145544,8 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:44:12.735Z",
-    "checkedAt": "2026-11-02T10:29:51.822Z"
+    "checkedAt": "2026-11-02T10:29:51.822Z",
+    "heldAt": "2026-11-30T12:52:20.477Z"
   },
   {
     "id": "watchmode:1696767",
@@ -145548,7 +145612,7 @@
     },
     "updatedAt": "2026-10-02T07:44:13.558Z",
     "trailerId": "8tBSOKyyZT8",
-    "checkedAt": "2026-11-02T10:29:52.224Z"
+    "checkedAt": "2026-11-30T12:52:20.869Z"
   },
   {
     "id": "watchmode:3215196",
@@ -145587,7 +145651,7 @@
     },
     "updatedAt": "2026-10-02T07:44:14.273Z",
     "trailerId": "WKTwtIL4xyk",
-    "checkedAt": "2026-11-02T10:29:52.567Z"
+    "checkedAt": "2026-11-30T12:52:21.219Z"
   },
   {
     "id": "watchmode:1620394",
@@ -145647,7 +145711,7 @@
     },
     "updatedAt": "2026-10-02T07:44:15.787Z",
     "trailerId": "M7LhGytiHFM",
-    "heldAt": "2026-11-02T10:29:52.915Z"
+    "heldAt": "2026-11-30T12:52:21.551Z"
   },
   {
     "id": "watchmode:3263546",
@@ -145689,7 +145753,7 @@
     },
     "updatedAt": "2026-10-02T07:44:16.423Z",
     "trailerId": "G7LounlxPdA",
-    "heldAt": "2026-11-02T10:29:53.205Z"
+    "checkedAt": "2026-11-30T12:52:21.885Z"
   },
   {
     "id": "watchmode:3265701",
@@ -145733,7 +145797,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:44:18.824Z",
-    "checkedAt": "2026-11-02T10:29:53.533Z"
+    "checkedAt": "2026-11-30T12:52:22.234Z"
   },
   {
     "id": "watchmode:1632821",
@@ -145775,7 +145839,7 @@
     },
     "updatedAt": "2026-10-02T07:44:19.970Z",
     "trailerId": "6txjTWLoSc8",
-    "checkedAt": "2026-11-02T10:29:53.825Z"
+    "checkedAt": "2026-11-30T12:52:22.577Z"
   },
   {
     "id": "watchmode:3245339",
@@ -145815,7 +145879,7 @@
     },
     "updatedAt": "2026-10-02T07:44:20.722Z",
     "trailerId": "t-5eZ2Dfqdo",
-    "checkedAt": "2026-11-02T10:29:54.149Z"
+    "checkedAt": "2026-11-30T12:52:22.908Z"
   },
   {
     "id": "watchmode:3214712",
@@ -145855,7 +145919,7 @@
     },
     "updatedAt": "2026-10-02T07:44:21.512Z",
     "trailerId": "gzN46jvgTck",
-    "heldAt": "2026-11-02T10:29:54.433Z"
+    "heldAt": "2026-11-30T12:52:23.224Z"
   },
   {
     "id": "watchmode:1782532",
@@ -145882,26 +145946,19 @@
     "sourceId": "1782532",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/81095950",
-          "price": null,
-          "format": "4K"
-        }
-      ],
+      "stream": [],
       "rent": [
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.41828545-65ce-42ed-8699-4c57bed4999c",
-          "price": 100,
-          "format": "HD"
+          "price": 99,
+          "format": "SD"
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/until-dawn/umc.cmc.reuzeph9ow8mkdpdu4w1qewd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1806732257",
+          "url": "https://tv.apple.com/in/movie/until-dawn/umc.cmc.reuzeph9ow8mkdpdu4w1qewd?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1806732257",
           "price": 149,
-          "format": "4K"
+          "format": "SD"
         },
         {
           "name": "Zee5",
@@ -145913,7 +145970,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/until-dawn/umc.cmc.reuzeph9ow8mkdpdu4w1qewd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1806732257",
+          "url": "https://tv.apple.com/in/movie/until-dawn/umc.cmc.reuzeph9ow8mkdpdu4w1qewd?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1806732257",
           "price": 199,
           "format": "SD"
         }
@@ -145921,7 +145978,7 @@
     },
     "updatedAt": "2026-10-02T07:44:22.874Z",
     "trailerId": "rZfwvLe961k",
-    "checkedAt": "2026-11-02T10:29:54.841Z"
+    "checkedAt": "2026-11-30T12:52:23.617Z"
   },
   {
     "id": "watchmode:1588223",
@@ -145960,7 +146017,7 @@
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-accountant-2/umc.cmc.43p1xyotjc7uklbus5p4tpvos?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1822387632",
+          "url": "https://tv.apple.com/in/movie/the-accountant-2/umc.cmc.43p1xyotjc7uklbus5p4tpvos?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1822387632",
           "price": 99,
           "format": "SD"
         },
@@ -145974,7 +146031,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-accountant-2/umc.cmc.43p1xyotjc7uklbus5p4tpvos?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1822387632",
+          "url": "https://tv.apple.com/in/movie/the-accountant-2/umc.cmc.43p1xyotjc7uklbus5p4tpvos?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1822387632",
           "price": 349,
           "format": "SD"
         }
@@ -145982,7 +146039,7 @@
     },
     "updatedAt": "2026-10-02T07:44:23.979Z",
     "trailerId": "3wRCOqyDI6E",
-    "checkedAt": "2026-11-02T10:29:55.249Z"
+    "checkedAt": "2026-11-30T12:52:24.004Z"
   },
   {
     "id": "watchmode:1958115",
@@ -146021,7 +146078,7 @@
     },
     "updatedAt": "2026-10-02T07:44:25.157Z",
     "trailerId": "4s0uSmECs50",
-    "heldAt": "2026-11-02T10:29:55.530Z"
+    "heldAt": "2026-11-30T12:52:24.311Z"
   },
   {
     "id": "watchmode:1704999",
@@ -146080,7 +146137,7 @@
     },
     "updatedAt": "2026-10-02T07:44:25.963Z",
     "trailerId": "2MW146Iezoo",
-    "heldAt": "2026-11-02T10:29:55.882Z"
+    "heldAt": "2026-11-30T12:52:24.653Z"
   },
   {
     "id": "watchmode:3210030",
@@ -146122,7 +146179,7 @@
     },
     "updatedAt": "2026-10-02T07:44:26.871Z",
     "trailerId": "I30yq3lc-H8",
-    "checkedAt": "2026-11-02T10:29:56.186Z"
+    "checkedAt": "2026-11-30T12:52:24.984Z"
   },
   {
     "id": "watchmode:3212759",
@@ -146163,7 +146220,7 @@
     },
     "updatedAt": "2026-10-02T07:44:29.018Z",
     "trailerId": "xbRmjVSrSpY",
-    "checkedAt": "2026-11-02T10:29:56.537Z"
+    "checkedAt": "2026-11-30T12:52:25.362Z"
   },
   {
     "id": "watchmode:3193685",
@@ -146203,7 +146260,7 @@
     },
     "updatedAt": "2026-10-02T07:44:29.938Z",
     "trailerId": "MkyT1BOOcmk",
-    "heldAt": "2026-11-02T10:29:56.843Z"
+    "checkedAt": "2026-11-30T12:52:25.715Z"
   },
   {
     "id": "watchmode:1976001",
@@ -146243,7 +146300,7 @@
     },
     "updatedAt": "2026-10-02T07:44:30.553Z",
     "trailerId": "Q9EFda4HaUQ",
-    "heldAt": "2026-11-02T10:29:57.123Z"
+    "heldAt": "2026-11-30T12:52:26.029Z"
   },
   {
     "id": "watchmode:548318",
@@ -146276,7 +146333,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271395360",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -146284,7 +146341,7 @@
     },
     "updatedAt": "2026-10-02T07:44:31.785Z",
     "trailerId": "ehYichzjqqo",
-    "checkedAt": "2026-11-02T10:29:57.434Z"
+    "checkedAt": "2026-11-30T12:52:26.371Z"
   },
   {
     "id": "watchmode:3213403",
@@ -146330,7 +146387,7 @@
     },
     "updatedAt": "2026-10-02T07:44:33.406Z",
     "trailerId": "iVRFMd6dEOE",
-    "checkedAt": "2026-11-02T10:29:57.858Z"
+    "checkedAt": "2026-11-30T12:52:26.825Z"
   },
   {
     "id": "watchmode:1834176",
@@ -146371,7 +146428,7 @@
     },
     "updatedAt": "2026-10-02T07:44:34.111Z",
     "trailerId": "-I5kX9b9rGc",
-    "heldAt": "2026-11-02T10:29:58.148Z"
+    "heldAt": "2026-11-30T12:52:27.141Z"
   },
   {
     "id": "watchmode:1697489",
@@ -146432,7 +146489,7 @@
     },
     "updatedAt": "2026-10-02T07:44:34.854Z",
     "trailerId": "mhQcpvKHis4",
-    "checkedAt": "2026-11-02T10:29:58.566Z"
+    "checkedAt": "2026-11-30T12:52:27.532Z"
   },
   {
     "id": "watchmode:1788689",
@@ -146479,7 +146536,7 @@
     },
     "updatedAt": "2026-10-02T07:44:35.932Z",
     "trailerId": "JER0Fkyy3tw",
-    "checkedAt": "2026-11-02T10:29:58.963Z"
+    "checkedAt": "2026-11-30T12:52:27.907Z"
   },
   {
     "id": "watchmode:1704323",
@@ -146519,7 +146576,7 @@
     },
     "updatedAt": "2026-10-02T07:44:36.524Z",
     "trailerId": "DCWcK4c-F8Q",
-    "checkedAt": "2026-11-02T10:29:59.329Z"
+    "checkedAt": "2026-11-30T12:52:28.297Z"
   },
   {
     "id": "watchmode:3264884",
@@ -146564,7 +146621,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:44:37.108Z",
-    "heldAt": "2026-11-02T10:29:59.616Z"
+    "heldAt": "2026-11-30T12:52:28.609Z"
   },
   {
     "id": "watchmode:1794137",
@@ -146636,7 +146693,7 @@
     },
     "updatedAt": "2026-10-02T07:44:38.522Z",
     "trailerId": "bs_nFwh5eJw",
-    "checkedAt": "2026-11-02T10:30:00.037Z"
+    "checkedAt": "2026-11-30T12:52:29.000Z"
   },
   {
     "id": "watchmode:1868608",
@@ -146695,7 +146752,7 @@
     },
     "updatedAt": "2026-10-02T07:44:39.627Z",
     "trailerId": "H3nT838DEno",
-    "heldAt": "2026-11-02T10:30:00.387Z"
+    "heldAt": "2026-11-30T12:52:29.322Z"
   },
   {
     "id": "watchmode:3213198",
@@ -146735,7 +146792,7 @@
     },
     "updatedAt": "2026-10-02T07:44:40.252Z",
     "trailerId": "wN9-JCGtRMo",
-    "checkedAt": "2026-11-02T10:30:00.710Z"
+    "checkedAt": "2026-11-30T12:52:29.669Z"
   },
   {
     "id": "watchmode:1782405",
@@ -146774,7 +146831,8 @@
     },
     "updatedAt": "2026-10-02T07:44:40.998Z",
     "trailerId": "fueVFsgXJ-s",
-    "checkedAt": "2026-11-02T10:30:00.994Z"
+    "checkedAt": "2026-11-02T10:30:00.994Z",
+    "heldAt": "2026-11-30T12:52:29.974Z"
   },
   {
     "id": "watchmode:3219702",
@@ -146813,7 +146871,7 @@
     },
     "updatedAt": "2026-10-02T07:44:41.796Z",
     "trailerId": "WyB3G6u89es",
-    "checkedAt": "2026-11-02T10:30:01.321Z"
+    "checkedAt": "2026-11-30T12:52:30.326Z"
   },
   {
     "id": "watchmode:1696913",
@@ -146853,7 +146911,7 @@
     },
     "updatedAt": "2026-10-02T07:44:42.353Z",
     "trailerId": "w860o1CceTk",
-    "checkedAt": "2026-11-02T10:30:01.639Z"
+    "checkedAt": "2026-11-30T12:52:30.664Z"
   },
   {
     "id": "watchmode:1687763",
@@ -146913,7 +146971,7 @@
     },
     "updatedAt": "2026-10-02T07:44:43.142Z",
     "trailerId": "LTmzw6zG4ww",
-    "checkedAt": "2026-11-02T10:30:02.160Z"
+    "checkedAt": "2026-11-30T12:52:31.044Z"
   },
   {
     "id": "watchmode:3219633",
@@ -146953,7 +147011,7 @@
     },
     "updatedAt": "2026-10-02T07:44:44.689Z",
     "trailerId": "Y-7Lb-E7fYM",
-    "checkedAt": "2026-11-02T10:30:02.582Z"
+    "checkedAt": "2026-11-30T12:52:31.444Z"
   },
   {
     "id": "watchmode:1800327",
@@ -146992,7 +147050,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:44:45.188Z",
-    "heldAt": "2026-11-02T10:30:02.899Z"
+    "checkedAt": "2026-11-30T12:52:31.765Z"
   },
   {
     "id": "watchmode:1930954",
@@ -147045,7 +147103,7 @@
     },
     "updatedAt": "2026-10-02T07:44:46.448Z",
     "trailerId": "tZaje_sh97A",
-    "heldAt": "2026-11-02T10:30:03.208Z"
+    "heldAt": "2026-11-30T12:52:32.079Z"
   },
   {
     "id": "watchmode:1856742",
@@ -147074,6 +147132,12 @@
       "free": [],
       "stream": [
         {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/82182295",
+          "price": null,
+          "format": "4K"
+        },
+        {
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/movies/the-friend/1271448999",
           "price": null,
@@ -147085,7 +147149,7 @@
     },
     "updatedAt": "2026-10-02T07:44:47.052Z",
     "trailerId": "Qonpy0Z47aY",
-    "heldAt": "2026-11-02T10:30:03.877Z"
+    "checkedAt": "2026-11-30T12:52:32.459Z"
   },
   {
     "id": "watchmode:1802887",
@@ -147132,7 +147196,7 @@
     },
     "updatedAt": "2026-10-02T07:44:47.638Z",
     "trailerId": "HTi-e20yVNs",
-    "checkedAt": "2026-11-02T10:30:04.408Z"
+    "checkedAt": "2026-11-30T12:52:32.835Z"
   },
   {
     "id": "watchmode:1858232",
@@ -147190,7 +147254,7 @@
     },
     "updatedAt": "2026-10-02T07:44:48.351Z",
     "trailerId": "0A_C3MT3uyA",
-    "checkedAt": "2026-11-02T10:30:05.115Z"
+    "checkedAt": "2026-11-30T12:52:33.215Z"
   },
   {
     "id": "watchmode:1798128",
@@ -147231,7 +147295,7 @@
     },
     "updatedAt": "2026-10-02T07:44:48.860Z",
     "trailerId": "nldAfgJrBr8",
-    "checkedAt": "2026-11-02T10:30:05.549Z"
+    "checkedAt": "2026-11-30T12:52:33.541Z"
   },
   {
     "id": "watchmode:1791181",
@@ -147264,6 +147328,12 @@
           "url": "https://www.hotstar.com/in/movies/the-woman-in-the-yard/1271449004",
           "price": null,
           "format": "HD"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81986694",
+          "price": null,
+          "format": "4K"
         }
       ],
       "rent": [],
@@ -147271,7 +147341,7 @@
     },
     "updatedAt": "2026-10-02T07:44:49.432Z",
     "trailerId": "1s-Ko4J3mWs",
-    "checkedAt": "2026-11-02T10:30:06.018Z"
+    "checkedAt": "2026-11-30T12:52:33.929Z"
   },
   {
     "id": "watchmode:3260522",
@@ -147312,7 +147382,7 @@
     },
     "updatedAt": "2026-10-02T07:44:50.216Z",
     "trailerId": "daeL3XxrS-c",
-    "checkedAt": "2026-11-02T10:30:06.358Z"
+    "checkedAt": "2026-11-30T12:52:34.292Z"
   },
   {
     "id": "watchmode:1758068",
@@ -147353,7 +147423,7 @@
     },
     "updatedAt": "2026-10-02T07:44:51.487Z",
     "trailerId": "zTbgNC42Ops",
-    "checkedAt": "2026-11-02T10:30:06.798Z"
+    "checkedAt": "2026-11-30T12:52:34.683Z"
   },
   {
     "id": "watchmode:3219686",
@@ -147399,7 +147469,7 @@
     },
     "updatedAt": "2026-10-02T07:44:52.543Z",
     "trailerId": "EIQuE7JGXU8",
-    "checkedAt": "2026-11-02T10:30:07.236Z"
+    "checkedAt": "2026-11-30T12:52:35.049Z"
   },
   {
     "id": "watchmode:1965612",
@@ -147445,7 +147515,7 @@
       ]
     },
     "updatedAt": "2026-10-02T07:44:53.049Z",
-    "checkedAt": "2026-11-02T10:30:07.539Z"
+    "checkedAt": "2026-11-30T12:52:35.362Z"
   },
   {
     "id": "watchmode:3262905",
@@ -147491,7 +147561,7 @@
     },
     "updatedAt": "2026-10-02T07:44:53.636Z",
     "trailerId": "4_pp998F0mY",
-    "checkedAt": "2026-11-02T10:30:07.932Z"
+    "checkedAt": "2026-11-30T12:52:35.710Z"
   },
   {
     "id": "watchmode:3245238",
@@ -147534,7 +147604,7 @@
     },
     "updatedAt": "2026-10-02T07:45:12.670Z",
     "trailerId": "LM2RPLSDjdQ",
-    "heldAt": "2026-11-02T10:30:08.285Z"
+    "heldAt": "2026-11-30T12:52:36.034Z"
   },
   {
     "id": "watchmode:3227451",
@@ -147574,7 +147644,7 @@
     },
     "updatedAt": "2026-10-02T07:45:13.258Z",
     "trailerId": "5dkOdC5wPwo",
-    "checkedAt": "2026-11-02T10:30:08.604Z"
+    "checkedAt": "2026-11-30T12:52:36.370Z"
   },
   {
     "id": "watchmode:1973819",
@@ -147615,7 +147685,7 @@
     },
     "updatedAt": "2026-10-02T07:45:14.073Z",
     "trailerId": "QZZMn0UDZBU",
-    "checkedAt": "2026-11-02T10:30:08.897Z"
+    "checkedAt": "2026-11-30T12:52:36.679Z"
   },
   {
     "id": "watchmode:3234525",
@@ -147656,7 +147726,7 @@
     },
     "updatedAt": "2026-10-02T07:45:14.792Z",
     "trailerId": "pn-yCmpElv8",
-    "checkedAt": "2026-11-02T10:30:09.279Z"
+    "checkedAt": "2026-11-30T12:52:37.055Z"
   },
   {
     "id": "watchmode:3215094",
@@ -147689,7 +147759,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271400560",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -147697,7 +147767,7 @@
     },
     "updatedAt": "2026-10-02T07:45:15.418Z",
     "trailerId": "1e2bUS9ROrw",
-    "heldAt": "2026-11-02T10:30:09.672Z"
+    "checkedAt": "2026-11-30T12:52:37.410Z"
   },
   {
     "id": "watchmode:550526",
@@ -147738,7 +147808,7 @@
     },
     "updatedAt": "2026-10-02T07:45:16.290Z",
     "trailerId": "3_QlAf1rRGE",
-    "checkedAt": "2026-11-02T10:30:10.074Z"
+    "checkedAt": "2026-11-30T12:52:37.760Z"
   },
   {
     "id": "watchmode:1690925",
@@ -147784,7 +147854,7 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/the-alto-knights/umc.cmc.kvxlsleak4jmdoyu1kopy84?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1798745597",
-          "price": 149,
+          "price": 129,
           "format": "SD"
         }
       ],
@@ -147792,14 +147862,14 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/the-alto-knights/umc.cmc.kvxlsleak4jmdoyu1kopy84?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1798745597",
-          "price": 299,
+          "price": 499,
           "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:45:17.097Z",
     "trailerId": "1aayuOp0AnE",
-    "checkedAt": "2026-11-02T10:30:10.643Z"
+    "checkedAt": "2026-11-30T12:52:38.173Z"
   },
   {
     "id": "watchmode:1508465",
@@ -147839,7 +147909,7 @@
     },
     "updatedAt": "2026-10-02T07:45:18.052Z",
     "trailerId": "iV46TJKL8cU",
-    "checkedAt": "2026-11-02T10:30:11.249Z"
+    "checkedAt": "2026-11-30T12:52:38.574Z"
   },
   {
     "id": "watchmode:1951919",
@@ -147878,7 +147948,7 @@
     },
     "updatedAt": "2026-10-02T07:45:18.786Z",
     "trailerId": "DbdlxgisJ4o",
-    "heldAt": "2026-11-02T10:30:11.578Z"
+    "heldAt": "2026-11-30T12:52:38.887Z"
   },
   {
     "id": "watchmode:1729160",
@@ -147919,7 +147989,7 @@
     },
     "updatedAt": "2026-10-02T07:45:20.322Z",
     "trailerId": "9cMIarrxLGs",
-    "checkedAt": "2026-11-02T10:30:12.270Z"
+    "checkedAt": "2026-11-30T12:52:39.266Z"
   },
   {
     "id": "watchmode:1963190",
@@ -147959,7 +148029,8 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:45:21.556Z",
-    "checkedAt": "2026-11-02T10:30:12.693Z"
+    "checkedAt": "2026-11-02T10:30:12.693Z",
+    "heldAt": "2026-11-30T12:52:39.600Z"
   },
   {
     "id": "watchmode:3188991",
@@ -148005,7 +148076,7 @@
     },
     "updatedAt": "2026-10-02T07:45:23.086Z",
     "trailerId": "RePjWY4ESyQ",
-    "checkedAt": "2026-11-02T10:30:13.110Z"
+    "checkedAt": "2026-11-30T12:52:39.983Z"
   },
   {
     "id": "watchmode:1783225",
@@ -148035,8 +148106,8 @@
       "free": [],
       "stream": [
         {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271435228",
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81915934",
           "price": null,
           "format": "4K"
         }
@@ -148072,7 +148143,7 @@
     },
     "updatedAt": "2026-10-02T07:45:24.007Z",
     "trailerId": "Du0Xp8WX_7I",
-    "checkedAt": "2026-11-02T10:30:13.519Z"
+    "checkedAt": "2026-11-30T12:52:40.375Z"
   },
   {
     "id": "watchmode:3263720",
@@ -148112,7 +148183,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:45:24.624Z",
-    "checkedAt": "2026-11-02T10:30:13.839Z"
+    "checkedAt": "2026-11-30T12:52:40.702Z"
   },
   {
     "id": "watchmode:1530676",
@@ -148152,7 +148223,7 @@
     },
     "updatedAt": "2026-10-02T07:45:25.410Z",
     "trailerId": "IJm3LHoqdA4",
-    "checkedAt": "2026-11-02T10:30:14.170Z"
+    "checkedAt": "2026-11-30T12:52:41.032Z"
   },
   {
     "id": "watchmode:1866605",
@@ -148195,7 +148266,7 @@
     },
     "updatedAt": "2026-10-02T07:45:25.935Z",
     "trailerId": "IHRScjhllsQ",
-    "heldAt": "2026-11-02T10:30:14.488Z"
+    "heldAt": "2026-11-30T12:52:41.353Z"
   },
   {
     "id": "watchmode:3221712",
@@ -148235,7 +148306,7 @@
     },
     "updatedAt": "2026-10-02T07:45:27.081Z",
     "trailerId": "YZ1S3Jvegz4",
-    "checkedAt": "2026-11-02T10:30:14.855Z"
+    "checkedAt": "2026-11-30T12:52:41.743Z"
   },
   {
     "id": "watchmode:1768642",
@@ -148282,7 +148353,7 @@
     },
     "updatedAt": "2026-10-02T07:45:29.385Z",
     "trailerId": "msFtdWr5Kqs",
-    "heldAt": "2026-11-02T10:30:15.224Z"
+    "heldAt": "2026-11-30T12:52:42.068Z"
   },
   {
     "id": "watchmode:1724960",
@@ -148322,7 +148393,7 @@
     },
     "updatedAt": "2026-10-02T07:45:30.017Z",
     "trailerId": "CnEOLuCojY0",
-    "heldAt": "2026-11-02T10:30:15.528Z"
+    "heldAt": "2026-11-30T12:52:42.381Z"
   },
   {
     "id": "watchmode:1685399",
@@ -148383,7 +148454,7 @@
     },
     "updatedAt": "2026-10-02T07:45:31.073Z",
     "trailerId": "QWajCwdC_TM",
-    "checkedAt": "2026-11-02T10:30:15.985Z"
+    "checkedAt": "2026-11-30T12:52:42.779Z"
   },
   {
     "id": "watchmode:3196820",
@@ -148416,7 +148487,7 @@
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271389462",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -148424,7 +148495,7 @@
     },
     "updatedAt": "2026-10-02T07:45:31.694Z",
     "trailerId": "0G_38cfaHk8",
-    "checkedAt": "2026-11-02T10:30:16.370Z"
+    "checkedAt": "2026-11-30T12:52:43.151Z"
   },
   {
     "id": "watchmode:1760406",
@@ -148478,7 +148549,7 @@
     },
     "updatedAt": "2026-10-02T07:45:32.800Z",
     "trailerId": "9hxuNfoWNs0",
-    "heldAt": "2026-11-02T10:30:16.721Z"
+    "heldAt": "2026-11-30T12:52:43.473Z"
   },
   {
     "id": "watchmode:1845616",
@@ -148518,7 +148589,7 @@
     },
     "updatedAt": "2026-10-02T07:45:34.147Z",
     "trailerId": "7wWkGWXIshA",
-    "heldAt": "2026-11-02T10:30:17.033Z"
+    "heldAt": "2026-11-30T12:52:43.792Z"
   },
   {
     "id": "watchmode:3261759",
@@ -148564,7 +148635,7 @@
     },
     "updatedAt": "2026-10-02T07:45:34.761Z",
     "trailerId": "khnaGbaX0Iw",
-    "checkedAt": "2026-11-02T10:30:17.377Z"
+    "checkedAt": "2026-11-30T12:52:44.142Z"
   },
   {
     "id": "watchmode:3253880",
@@ -148596,7 +148667,7 @@
           "name": "Netflix",
           "url": "https://www.netflix.com/title/81770808",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
       "rent": [],
@@ -148604,7 +148675,7 @@
     },
     "updatedAt": "2026-10-02T07:45:35.546Z",
     "trailerId": "Vdro1p53LYQ",
-    "heldAt": "2026-11-02T10:30:17.707Z"
+    "checkedAt": "2026-11-30T12:52:44.502Z"
   },
   {
     "id": "watchmode:3186375",
@@ -148646,7 +148717,7 @@
     },
     "updatedAt": "2026-10-02T07:45:36.299Z",
     "trailerId": "7xALolZzhSM",
-    "checkedAt": "2026-11-02T10:30:18.076Z"
+    "checkedAt": "2026-11-30T12:52:44.853Z"
   },
   {
     "id": "watchmode:1884650",
@@ -148676,23 +148747,17 @@
       "free": [],
       "stream": [
         {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb1c490-583a-4ff2-830b-629a10bc994b",
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81316261",
           "price": null,
           "format": "4K"
         }
       ],
       "rent": [
         {
-          "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb1c490-583a-4ff2-830b-629a10bc994b",
-          "price": 119,
-          "format": "SD"
-        },
-        {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/novocaine/umc.cmc.6ju0yms9e6sahnw45ur0risk9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1795889709",
-          "price": 149,
+          "url": "https://tv.apple.com/in/movie/novocaine/umc.cmc.6ju0yms9e6sahnw45ur0risk9?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1795889709",
+          "price": 129,
           "format": "SD"
         },
         {
@@ -148700,12 +148765,18 @@
           "url": "https://www.zee5.com/movies/details/novocaine/0-0-1z5789805",
           "price": null,
           "format": "SD"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ccb1c490-583a-4ff2-830b-629a10bc994b",
+          "price": 99,
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/novocaine/umc.cmc.6ju0yms9e6sahnw45ur0risk9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1795889709",
+          "url": "https://tv.apple.com/in/movie/novocaine/umc.cmc.6ju0yms9e6sahnw45ur0risk9?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1795889709",
           "price": 499,
           "format": "SD"
         }
@@ -148713,7 +148784,7 @@
     },
     "updatedAt": "2026-10-02T07:45:37.219Z",
     "trailerId": "-PyOIlJEdqA",
-    "heldAt": "2026-11-02T10:30:18.531Z"
+    "checkedAt": "2026-11-30T12:52:45.237Z"
   },
   {
     "id": "watchmode:3220269",
@@ -148754,7 +148825,7 @@
     },
     "updatedAt": "2026-10-02T07:45:37.734Z",
     "trailerId": "_zHQMyNC_VY",
-    "heldAt": "2026-11-02T10:30:18.858Z"
+    "checkedAt": "2026-11-30T12:52:45.567Z"
   },
   {
     "id": "watchmode:1771618",
@@ -148795,7 +148866,7 @@
     },
     "updatedAt": "2026-10-02T07:45:38.620Z",
     "trailerId": "bXTsJKcx_fc",
-    "heldAt": "2026-11-02T10:30:19.144Z"
+    "heldAt": "2026-11-30T12:52:45.876Z"
   },
   {
     "id": "watchmode:1953366",
@@ -148840,7 +148911,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:45:39.554Z",
-    "heldAt": "2026-11-02T10:30:19.439Z"
+    "heldAt": "2026-11-30T12:52:46.185Z"
   },
   {
     "id": "watchmode:1726818",
@@ -148879,7 +148950,7 @@
     },
     "updatedAt": "2026-10-02T07:45:40.291Z",
     "trailerId": "BKaNbSdHJAo",
-    "heldAt": "2026-11-02T10:30:19.782Z"
+    "heldAt": "2026-11-30T12:53:46.888Z"
   },
   {
     "id": "watchmode:1699552",
@@ -148939,7 +149010,7 @@
     },
     "updatedAt": "2026-10-02T07:45:40.864Z",
     "trailerId": "Obc1XOFz6jQ",
-    "heldAt": "2026-11-02T10:30:20.144Z"
+    "heldAt": "2026-11-30T12:53:47.209Z"
   },
   {
     "id": "watchmode:1653388",
@@ -148969,8 +149040,8 @@
       "free": [],
       "stream": [
         {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/movies/mickey-17/1271436798",
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81767886",
           "price": null,
           "format": "HD"
         }
@@ -148984,15 +149055,15 @@
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/mickey-17/umc.cmc.4sy8d2jaavdrnbbyh56dao7nf?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1792699025",
-          "price": 149,
+          "url": "https://tv.apple.com/in/movie/mickey-17/umc.cmc.4sy8d2jaavdrnbbyh56dao7nf?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1792699025",
+          "price": 129,
           "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/mickey-17/umc.cmc.4sy8d2jaavdrnbbyh56dao7nf?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1792699025",
+          "url": "https://tv.apple.com/in/movie/mickey-17/umc.cmc.4sy8d2jaavdrnbbyh56dao7nf?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1792699025",
           "price": 499,
           "format": "SD"
         }
@@ -149000,7 +149071,7 @@
     },
     "updatedAt": "2026-10-02T07:45:41.521Z",
     "trailerId": "tA1s65o_kYM",
-    "checkedAt": "2026-11-02T10:30:20.761Z"
+    "checkedAt": "2026-11-30T12:53:47.631Z"
   },
   {
     "id": "watchmode:3254473",
@@ -149040,7 +149111,7 @@
     },
     "updatedAt": "2026-10-02T07:45:42.138Z",
     "trailerId": "TdshoT-K7nQ",
-    "checkedAt": "2026-11-02T10:30:21.081Z"
+    "checkedAt": "2026-11-30T12:53:47.948Z"
   },
   {
     "id": "watchmode:3243070",
@@ -149080,7 +149151,7 @@
     },
     "updatedAt": "2026-10-02T07:45:43.644Z",
     "trailerId": "thA5bHMjOI4",
-    "checkedAt": "2026-11-02T10:30:21.669Z"
+    "checkedAt": "2026-11-30T12:53:48.344Z"
   },
   {
     "id": "watchmode:3215797",
@@ -149119,7 +149190,7 @@
     },
     "updatedAt": "2026-10-02T07:45:44.290Z",
     "trailerId": "GrGfIHBIVL4",
-    "checkedAt": "2026-11-02T10:30:22.090Z"
+    "checkedAt": "2026-11-30T12:53:48.735Z"
   },
   {
     "id": "watchmode:1629460",
@@ -149169,7 +149240,7 @@
     },
     "updatedAt": "2026-10-02T07:45:46.436Z",
     "trailerId": "CMyrp5Vk3mU",
-    "checkedAt": "2026-11-02T10:30:22.485Z"
+    "checkedAt": "2026-11-30T12:53:49.123Z"
   },
   {
     "id": "watchmode:1623694",
@@ -149210,7 +149281,7 @@
     },
     "updatedAt": "2026-10-02T07:45:47.953Z",
     "trailerId": "QIw6ITiwgBU",
-    "checkedAt": "2026-11-02T10:30:22.794Z"
+    "checkedAt": "2026-11-30T12:53:49.467Z"
   },
   {
     "id": "watchmode:3218014",
@@ -149239,12 +149310,6 @@
       "free": [],
       "stream": [
         {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/the-americas-in/the-atlantic-coast?type=EPISODE&seasonId=1",
-          "price": null,
-          "format": "HD"
-        },
-        {
           "name": "Discovery+ (Via Amazon Prime)",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8303fa70-abe0-4683-8c4f-3ab9c3c5a55e",
           "price": null,
@@ -149256,7 +149321,7 @@
     },
     "updatedAt": "2026-10-02T07:45:48.767Z",
     "trailerId": "YgPVfsQTskc",
-    "heldAt": "2026-11-02T10:30:23.110Z"
+    "checkedAt": "2026-11-30T12:53:49.825Z"
   },
   {
     "id": "watchmode:3192899",
@@ -149296,7 +149361,7 @@
     },
     "updatedAt": "2026-10-02T07:45:49.329Z",
     "trailerId": "KAx_ARl_6tc",
-    "checkedAt": "2026-11-02T10:30:23.458Z"
+    "checkedAt": "2026-11-30T12:53:50.171Z"
   },
   {
     "id": "watchmode:1621951",
@@ -149349,7 +149414,7 @@
     },
     "updatedAt": "2026-10-02T07:45:50.055Z",
     "trailerId": "pGbLX3__m60",
-    "heldAt": "2026-11-02T10:30:23.817Z"
+    "heldAt": "2026-11-30T12:53:50.502Z"
   },
   {
     "id": "watchmode:3189054",
@@ -149392,7 +149457,7 @@
     },
     "updatedAt": "2026-10-02T07:45:50.990Z",
     "trailerId": "AhxGObicnPs",
-    "checkedAt": "2026-11-02T10:30:24.140Z"
+    "checkedAt": "2026-11-30T12:53:50.838Z"
   },
   {
     "id": "watchmode:551368",
@@ -149432,7 +149497,7 @@
     },
     "updatedAt": "2026-10-02T07:45:52.993Z",
     "trailerId": "oGA8VYSdjZk",
-    "heldAt": "2026-11-02T10:30:24.478Z"
+    "checkedAt": "2026-11-30T12:53:51.170Z"
   },
   {
     "id": "watchmode:3261061",
@@ -149478,7 +149543,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:45:53.517Z",
-    "checkedAt": "2026-11-02T10:30:26.530Z"
+    "checkedAt": "2026-11-30T12:53:51.492Z"
   },
   {
     "id": "watchmode:3257048",
@@ -149518,7 +149583,7 @@
     },
     "updatedAt": "2026-10-02T07:45:54.036Z",
     "trailerId": "WnFl99T6IoQ",
-    "heldAt": "2026-11-02T10:30:26.820Z"
+    "heldAt": "2026-11-30T12:53:51.802Z"
   },
   {
     "id": "watchmode:3259234",
@@ -149558,7 +149623,7 @@
     },
     "updatedAt": "2026-10-02T07:45:57.007Z",
     "trailerId": "Cj6N5aK2qzI",
-    "checkedAt": "2026-11-02T10:30:27.146Z"
+    "checkedAt": "2026-11-30T12:53:52.122Z"
   },
   {
     "id": "watchmode:1757825",
@@ -149598,7 +149663,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:45:57.999Z",
-    "heldAt": "2026-11-02T10:30:27.440Z"
+    "heldAt": "2026-11-30T12:53:52.438Z"
   },
   {
     "id": "watchmode:1760548",
@@ -149637,7 +149702,7 @@
     },
     "updatedAt": "2026-10-02T07:46:07.107Z",
     "trailerId": "6RT3cB3T74w",
-    "heldAt": "2026-11-02T10:30:27.756Z"
+    "heldAt": "2026-11-30T12:53:52.754Z"
   },
   {
     "id": "watchmode:1684916",
@@ -149684,7 +149749,7 @@
     },
     "updatedAt": "2026-10-02T07:46:08.118Z",
     "trailerId": "rUSdnuOLebE",
-    "checkedAt": "2026-11-02T10:30:28.092Z"
+    "checkedAt": "2026-11-30T12:53:53.093Z"
   },
   {
     "id": "watchmode:1825474",
@@ -149724,7 +149789,7 @@
     },
     "updatedAt": "2026-10-02T07:46:09.128Z",
     "trailerId": "14z9L_MwH5s",
-    "heldAt": "2026-11-02T10:30:28.408Z"
+    "checkedAt": "2026-11-30T12:53:53.428Z"
   },
   {
     "id": "watchmode:1796397",
@@ -149764,7 +149829,7 @@
     },
     "updatedAt": "2026-10-02T07:46:09.646Z",
     "trailerId": "zBFSEbZNvhc",
-    "heldAt": "2026-11-02T10:30:28.699Z"
+    "heldAt": "2026-11-30T12:53:53.752Z"
   },
   {
     "id": "watchmode:3255670",
@@ -149806,7 +149871,7 @@
     },
     "updatedAt": "2026-10-02T07:46:11.177Z",
     "trailerId": "Jq-WbXY9K3E",
-    "heldAt": "2026-11-02T10:30:29.003Z"
+    "checkedAt": "2026-11-30T12:53:54.076Z"
   },
   {
     "id": "watchmode:1762467",
@@ -149847,7 +149912,7 @@
     },
     "updatedAt": "2026-10-02T07:46:11.934Z",
     "trailerId": "3fDPqZ5gXx4",
-    "heldAt": "2026-11-02T10:30:29.307Z"
+    "heldAt": "2026-11-30T12:53:54.397Z"
   },
   {
     "id": "watchmode:3213288",
@@ -149887,7 +149952,7 @@
     },
     "updatedAt": "2026-10-02T07:46:13.470Z",
     "trailerId": "u2Yj_rmCzhE",
-    "checkedAt": "2026-11-02T10:30:29.655Z"
+    "checkedAt": "2026-11-30T12:53:54.735Z"
   },
   {
     "id": "watchmode:1831430",
@@ -149948,7 +150013,7 @@
     },
     "updatedAt": "2026-10-02T07:46:15.770Z",
     "trailerId": "1cRzZcMlJh8",
-    "checkedAt": "2026-11-02T10:30:30.054Z"
+    "checkedAt": "2026-11-30T12:53:55.134Z"
   },
   {
     "id": "watchmode:1642750",
@@ -150007,7 +150072,7 @@
     },
     "updatedAt": "2026-10-02T07:46:16.848Z",
     "trailerId": "EDKC77QS8WM",
-    "checkedAt": "2026-11-02T10:30:30.447Z"
+    "checkedAt": "2026-11-30T12:53:55.506Z"
   },
   {
     "id": "watchmode:1768232",
@@ -150047,7 +150112,7 @@
     },
     "updatedAt": "2026-10-02T07:46:17.463Z",
     "trailerId": "OAj2VFETzoM",
-    "checkedAt": "2026-11-02T10:30:30.765Z"
+    "checkedAt": "2026-11-30T12:53:55.834Z"
   },
   {
     "id": "watchmode:1756757",
@@ -150089,7 +150154,7 @@
     },
     "updatedAt": "2026-10-02T07:46:18.036Z",
     "trailerId": "3x77q40hATw",
-    "heldAt": "2026-11-02T10:30:31.049Z"
+    "heldAt": "2026-11-30T12:53:56.155Z"
   },
   {
     "id": "watchmode:3255931",
@@ -150129,7 +150194,7 @@
     },
     "updatedAt": "2026-10-02T07:46:18.999Z",
     "trailerId": "0CIcPQucoIw",
-    "heldAt": "2026-11-02T10:30:31.342Z"
+    "checkedAt": "2026-11-30T12:53:56.477Z"
   },
   {
     "id": "watchmode:3180212",
@@ -150176,7 +150241,7 @@
     },
     "updatedAt": "2026-10-02T07:46:19.614Z",
     "trailerId": "nyueI8bdIhE",
-    "checkedAt": "2026-11-02T10:30:31.661Z"
+    "checkedAt": "2026-11-30T12:53:56.818Z"
   },
   {
     "id": "watchmode:1914742",
@@ -150215,7 +150280,7 @@
     },
     "updatedAt": "2026-10-02T07:46:20.843Z",
     "trailerId": "QyV0pqwjJXk",
-    "heldAt": "2026-11-02T10:30:31.961Z"
+    "heldAt": "2026-11-30T12:53:57.135Z"
   },
   {
     "id": "watchmode:3255703",
@@ -150253,7 +150318,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:46:21.432Z",
-    "checkedAt": "2026-11-02T10:30:32.261Z"
+    "checkedAt": "2026-11-30T12:53:57.456Z"
   },
   {
     "id": "watchmode:3217677",
@@ -150300,7 +150365,7 @@
     },
     "updatedAt": "2026-10-02T07:46:22.371Z",
     "trailerId": "QsjSIwQr7yw",
-    "checkedAt": "2026-11-02T10:30:32.599Z"
+    "checkedAt": "2026-11-30T12:53:57.820Z"
   },
   {
     "id": "watchmode:1914755",
@@ -150340,7 +150405,7 @@
     },
     "updatedAt": "2026-10-02T07:46:23.301Z",
     "trailerId": "tNIbJywaCq0",
-    "heldAt": "2026-11-02T10:30:32.882Z"
+    "heldAt": "2026-11-30T12:53:58.134Z"
   },
   {
     "id": "watchmode:1886664",
@@ -150388,7 +150453,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:46:24.836Z",
-    "checkedAt": "2026-11-02T10:30:33.184Z"
+    "checkedAt": "2026-11-30T12:53:58.450Z"
   },
   {
     "id": "watchmode:1861966",
@@ -150457,7 +150522,7 @@
     },
     "updatedAt": "2026-10-02T07:46:26.065Z",
     "trailerId": "QaJbAennB_Q",
-    "checkedAt": "2026-11-02T10:30:33.760Z"
+    "checkedAt": "2026-11-30T12:53:58.837Z"
   },
   {
     "id": "watchmode:1901384",
@@ -150496,7 +150561,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:46:27.218Z",
-    "heldAt": "2026-11-02T10:30:34.146Z"
+    "heldAt": "2026-11-30T12:53:59.153Z"
   },
   {
     "id": "watchmode:3226527",
@@ -150538,7 +150603,7 @@
     },
     "updatedAt": "2026-10-02T07:46:27.771Z",
     "trailerId": "lp98X-9x144",
-    "checkedAt": "2026-11-02T10:30:34.523Z"
+    "checkedAt": "2026-11-30T12:53:59.540Z"
   },
   {
     "id": "watchmode:1890462",
@@ -150599,7 +150664,7 @@
     },
     "updatedAt": "2026-10-02T07:46:28.581Z",
     "trailerId": "Qr_kX0D3DNA",
-    "checkedAt": "2026-11-02T10:30:35.272Z"
+    "checkedAt": "2026-11-30T12:53:59.944Z"
   },
   {
     "id": "watchmode:1710250",
@@ -150629,30 +150694,30 @@
       "stream": [],
       "rent": [
         {
-          "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.160104d7-3253-49c3-b9d6-ece90f96c869",
-          "price": 119,
+          "name": "AppleTV",
+          "url": "https://tv.apple.com/in/movie/flight-risk/umc.cmc.2xnms6zav6deg2sk06nz36wln?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1789805242",
+          "price": 129,
           "format": "SD"
         },
         {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/flight-risk/umc.cmc.2xnms6zav6deg2sk06nz36wln?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1789805242",
-          "price": 149,
+          "name": "Amazon",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.160104d7-3253-49c3-b9d6-ece90f96c869",
+          "price": 119,
           "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/flight-risk/umc.cmc.2xnms6zav6deg2sk06nz36wln?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1789805242",
+          "url": "https://tv.apple.com/in/movie/flight-risk/umc.cmc.2xnms6zav6deg2sk06nz36wln?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1789805242",
           "price": 699,
-          "format": "4K"
+          "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:46:29.386Z",
     "trailerId": "ojC9JBuccJA",
-    "heldAt": "2026-11-02T10:30:35.658Z"
+    "checkedAt": "2026-11-30T12:54:00.333Z"
   },
   {
     "id": "watchmode:3219638",
@@ -150693,7 +150758,7 @@
     },
     "updatedAt": "2026-10-02T07:46:29.935Z",
     "trailerId": "0e5CZY6qaGw",
-    "checkedAt": "2026-11-02T10:30:36.048Z"
+    "checkedAt": "2026-11-30T12:54:00.743Z"
   },
   {
     "id": "watchmode:3250864",
@@ -150731,7 +150796,8 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:46:30.675Z",
-    "checkedAt": "2026-11-02T10:30:36.336Z"
+    "checkedAt": "2026-11-02T10:30:36.336Z",
+    "heldAt": "2026-11-30T12:54:01.048Z"
   },
   {
     "id": "watchmode:3199601",
@@ -150774,7 +150840,7 @@
     },
     "updatedAt": "2026-10-02T07:46:31.247Z",
     "trailerId": "jWTUUiX6pBQ",
-    "checkedAt": "2026-11-02T10:30:36.701Z"
+    "checkedAt": "2026-11-30T12:54:01.448Z"
   },
   {
     "id": "watchmode:1885139",
@@ -150833,7 +150899,7 @@
     },
     "updatedAt": "2026-10-02T07:46:32.116Z",
     "trailerId": "pr_nVsfoUm8",
-    "heldAt": "2026-11-02T10:30:37.061Z"
+    "heldAt": "2026-11-30T12:54:01.787Z"
   },
   {
     "id": "watchmode:1816389",
@@ -150891,7 +150957,7 @@
     },
     "updatedAt": "2026-10-02T07:46:33.282Z",
     "trailerId": "-5xzjw_0d_0",
-    "checkedAt": "2026-11-02T10:30:37.486Z"
+    "checkedAt": "2026-11-30T12:54:02.190Z"
   },
   {
     "id": "watchmode:3245328",
@@ -150924,7 +150990,7 @@
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.346895b0-c30a-4916-b687-6559e9eb21c9",
-          "price": 119,
+          "price": 99,
           "format": "SD"
         }
       ],
@@ -150932,7 +150998,7 @@
     },
     "updatedAt": "2026-10-02T07:46:34.359Z",
     "trailerId": "kYfXhCp2UVY",
-    "checkedAt": "2026-11-02T10:30:37.884Z"
+    "checkedAt": "2026-11-30T12:54:02.585Z"
   },
   {
     "id": "watchmode:3224132",
@@ -150971,7 +151037,7 @@
     },
     "updatedAt": "2026-10-02T07:46:35.010Z",
     "trailerId": "Q-sbt3TN6L4",
-    "heldAt": "2026-11-02T10:30:38.167Z"
+    "heldAt": "2026-11-30T12:54:02.952Z"
   },
   {
     "id": "watchmode:1698888",
@@ -151011,7 +151077,7 @@
     },
     "updatedAt": "2026-10-02T07:46:35.756Z",
     "trailerId": "MV2nYw6gL_w",
-    "checkedAt": "2026-11-02T10:30:38.463Z"
+    "checkedAt": "2026-11-30T12:54:03.288Z"
   },
   {
     "id": "watchmode:1639358",
@@ -151077,7 +151143,7 @@
     },
     "updatedAt": "2026-10-02T07:46:36.661Z",
     "trailerId": "kAw4PH2IQgo",
-    "checkedAt": "2026-11-02T10:30:38.872Z"
+    "checkedAt": "2026-11-30T12:54:03.724Z"
   },
   {
     "id": "watchmode:3250451",
@@ -151122,7 +151188,7 @@
     },
     "updatedAt": "2026-10-02T07:46:37.476Z",
     "trailerId": "FuExDSa5-fw",
-    "checkedAt": "2026-11-02T10:30:39.357Z"
+    "checkedAt": "2026-11-30T12:54:04.231Z"
   },
   {
     "id": "watchmode:3250053",
@@ -151168,7 +151234,7 @@
     },
     "updatedAt": "2026-10-02T07:46:38.353Z",
     "trailerId": "R6e5vZpHNQQ",
-    "heldAt": "2026-11-02T10:30:39.686Z"
+    "heldAt": "2026-11-30T12:54:04.573Z"
   },
   {
     "id": "watchmode:3212199",
@@ -151209,7 +151275,7 @@
     },
     "updatedAt": "2026-10-02T07:46:38.884Z",
     "trailerId": "q8Sbka8cIm0",
-    "checkedAt": "2026-11-02T10:30:40.006Z"
+    "checkedAt": "2026-11-30T12:54:04.939Z"
   },
   {
     "id": "watchmode:546939",
@@ -151250,7 +151316,7 @@
     },
     "updatedAt": "2026-10-02T07:46:39.776Z",
     "trailerId": "U8WMvCrywYg",
-    "checkedAt": "2026-11-02T10:30:40.361Z"
+    "checkedAt": "2026-11-30T12:54:05.299Z"
   },
   {
     "id": "watchmode:3222269",
@@ -151295,7 +151361,7 @@
     },
     "updatedAt": "2026-10-02T07:46:40.353Z",
     "trailerId": "ufR_08V38sQ",
-    "checkedAt": "2026-11-02T10:30:40.778Z"
+    "checkedAt": "2026-11-30T12:54:05.702Z"
   },
   {
     "id": "watchmode:3208128",
@@ -151336,7 +151402,7 @@
     },
     "updatedAt": "2026-10-02T07:46:41.262Z",
     "trailerId": "6vuppLrUGoU",
-    "checkedAt": "2026-11-02T10:30:41.112Z"
+    "checkedAt": "2026-11-30T12:54:06.045Z"
   },
   {
     "id": "watchmode:1579811",
@@ -151377,7 +151443,7 @@
     },
     "updatedAt": "2026-10-02T07:46:42.834Z",
     "trailerId": "1kmjAnvFw3I",
-    "checkedAt": "2026-11-02T10:30:41.576Z"
+    "checkedAt": "2026-11-30T12:54:06.430Z"
   },
   {
     "id": "watchmode:1700915",
@@ -151443,7 +151509,7 @@
     },
     "updatedAt": "2026-10-02T07:47:23.516Z",
     "trailerId": "84-KAOf4OPM",
-    "heldAt": "2026-11-02T10:30:41.937Z"
+    "heldAt": "2026-11-30T12:54:06.756Z"
   },
   {
     "id": "watchmode:1855746",
@@ -151483,19 +151549,19 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.de67b234-6ccd-4edc-b89a-e5f580360ae8",
           "price": 99,
-          "format": "HD"
+          "format": "SD"
         },
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/babygirl/umc.cmc.5d51mnarv52adwnk1mhas3sfp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1823898605",
+          "url": "https://tv.apple.com/in/movie/babygirl/umc.cmc.5d51mnarv52adwnk1mhas3sfp?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1823898605",
           "price": 149,
-          "format": "HD"
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/babygirl/umc.cmc.5d51mnarv52adwnk1mhas3sfp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1823898605",
+          "url": "https://tv.apple.com/in/movie/babygirl/umc.cmc.5d51mnarv52adwnk1mhas3sfp?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1823898605",
           "price": 199,
           "format": "SD"
         }
@@ -151503,7 +151569,7 @@
     },
     "updatedAt": "2026-10-02T07:47:25.234Z",
     "trailerId": "-8Sx6U6Ou0Q",
-    "checkedAt": "2026-11-02T10:30:42.291Z"
+    "checkedAt": "2026-11-30T12:54:07.136Z"
   },
   {
     "id": "watchmode:1498670",
@@ -151560,7 +151626,7 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/nosferatu/0-0-1z5708213",
-          "price": null,
+          "price": 99,
           "format": "SD"
         }
       ],
@@ -151568,14 +151634,14 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/nosferatu/umc.cmc.4zpd9paak7x3tlqxgbpmne8rx?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1796022059",
-          "price": 449,
+          "price": 399,
           "format": "SD"
         }
       ]
     },
     "updatedAt": "2026-10-02T07:47:25.972Z",
     "trailerId": "nulvWqYUM8k",
-    "checkedAt": "2026-11-02T10:30:42.716Z"
+    "checkedAt": "2026-11-30T12:54:07.520Z"
   },
   {
     "id": "watchmode:3221473",
@@ -151615,7 +151681,7 @@
     },
     "updatedAt": "2026-10-02T07:47:26.899Z",
     "trailerId": "37ZG9lddxto",
-    "checkedAt": "2026-11-02T10:30:43.100Z"
+    "checkedAt": "2026-11-30T12:54:07.921Z"
   },
   {
     "id": "watchmode:1690558",
@@ -151658,7 +151724,7 @@
     },
     "updatedAt": "2026-10-02T07:47:27.977Z",
     "trailerId": "lOZ7BB37c48",
-    "checkedAt": "2026-11-02T10:30:43.401Z"
+    "checkedAt": "2026-11-30T12:54:08.243Z"
   },
   {
     "id": "watchmode:3232044",
@@ -151699,7 +151765,7 @@
     },
     "updatedAt": "2026-10-02T07:47:28.737Z",
     "trailerId": "Bw8ZdQpVtdU",
-    "checkedAt": "2026-11-02T10:30:44.420Z"
+    "checkedAt": "2026-11-30T12:54:08.643Z"
   },
   {
     "id": "watchmode:1784601",
@@ -151757,7 +151823,7 @@
     },
     "updatedAt": "2026-10-02T07:47:29.301Z",
     "trailerId": "hZDs_lLGrTU",
-    "checkedAt": "2026-11-02T10:30:44.823Z"
+    "checkedAt": "2026-11-30T12:54:09.017Z"
   },
   {
     "id": "watchmode:550160",
@@ -151797,7 +151863,8 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:47:29.957Z",
-    "checkedAt": "2026-11-02T10:30:45.162Z"
+    "checkedAt": "2026-11-02T10:30:45.162Z",
+    "heldAt": "2026-11-30T12:54:09.320Z"
   },
   {
     "id": "watchmode:3212902",
@@ -151838,7 +151905,7 @@
     },
     "updatedAt": "2026-10-02T07:47:30.889Z",
     "trailerId": "JKufPJ-JHvA",
-    "checkedAt": "2026-11-02T10:30:45.663Z"
+    "checkedAt": "2026-11-30T12:54:09.668Z"
   },
   {
     "id": "watchmode:1790058",
@@ -151879,7 +151946,7 @@
     },
     "updatedAt": "2026-10-02T07:47:31.501Z",
     "trailerId": "d74vHvsACSs",
-    "heldAt": "2026-11-02T10:30:45.957Z"
+    "heldAt": "2026-11-30T12:54:09.991Z"
   },
   {
     "id": "watchmode:3227742",
@@ -151927,7 +151994,7 @@
     },
     "updatedAt": "2026-10-02T07:47:32.090Z",
     "trailerId": "y7FvxlnRbPM",
-    "checkedAt": "2026-11-02T10:30:46.251Z"
+    "checkedAt": "2026-11-30T12:54:10.317Z"
   },
   {
     "id": "watchmode:1879695",
@@ -151975,7 +152042,7 @@
     },
     "updatedAt": "2026-10-02T07:47:33.199Z",
     "trailerId": "YBwoSa3n8Yc",
-    "heldAt": "2026-11-02T10:30:46.601Z"
+    "heldAt": "2026-11-30T12:54:10.638Z"
   },
   {
     "id": "watchmode:3245634",
@@ -152015,7 +152082,7 @@
     },
     "updatedAt": "2026-10-02T07:47:33.959Z",
     "trailerId": "CWv9ojmZmos",
-    "checkedAt": "2026-11-02T10:30:46.884Z"
+    "checkedAt": "2026-11-30T12:54:10.944Z"
   },
   {
     "id": "watchmode:3192827",
@@ -152055,7 +152122,7 @@
     },
     "updatedAt": "2026-10-02T07:47:34.496Z",
     "trailerId": "hvjIKMb5oSc",
-    "heldAt": "2026-11-02T10:30:47.192Z"
+    "checkedAt": "2026-11-30T12:54:11.290Z"
   },
   {
     "id": "watchmode:1798692",
@@ -152096,7 +152163,7 @@
     },
     "updatedAt": "2026-10-02T07:47:35.057Z",
     "trailerId": "P4f9gCTLhYs",
-    "checkedAt": "2026-11-02T10:30:47.579Z"
+    "checkedAt": "2026-11-30T12:54:11.655Z"
   },
   {
     "id": "watchmode:1786478",
@@ -152143,7 +152210,7 @@
     },
     "updatedAt": "2026-10-02T07:47:35.593Z",
     "trailerId": "yd-okasEx7M",
-    "heldAt": "2026-11-02T10:30:47.866Z"
+    "heldAt": "2026-11-30T12:54:11.964Z"
   },
   {
     "id": "watchmode:1716823",
@@ -152183,7 +152250,7 @@
     },
     "updatedAt": "2026-10-02T07:47:36.102Z",
     "trailerId": "fxEEdR2ZTDw",
-    "heldAt": "2026-11-02T10:30:48.159Z"
+    "heldAt": "2026-11-30T12:54:12.284Z"
   },
   {
     "id": "watchmode:1620791",
@@ -152223,7 +152290,8 @@
     },
     "updatedAt": "2026-10-02T07:47:36.642Z",
     "trailerId": "918prRymA-U",
-    "checkedAt": "2026-11-02T10:30:48.457Z"
+    "checkedAt": "2026-11-02T10:30:48.457Z",
+    "heldAt": "2026-11-30T12:54:12.623Z"
   },
   {
     "id": "watchmode:3222433",
@@ -152266,7 +152334,7 @@
     },
     "updatedAt": "2026-10-02T07:47:37.226Z",
     "trailerId": "EHYcymIQ7xo",
-    "heldAt": "2026-11-02T10:30:48.751Z"
+    "checkedAt": "2026-11-30T12:54:12.982Z"
   },
   {
     "id": "watchmode:2776631",
@@ -152307,7 +152375,7 @@
     },
     "updatedAt": "2026-10-02T07:47:37.786Z",
     "trailerId": "pPZaOB4ea-0",
-    "checkedAt": "2026-11-02T10:30:49.053Z"
+    "checkedAt": "2026-11-30T12:54:13.322Z"
   },
   {
     "id": "watchmode:1637073",
@@ -152347,8 +152415,8 @@
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-lord-of-the-rings-the-war-of-the-rohirrim/umc.cmc.1vbpp9ykett9i92kf6xj4gwrk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1778827077",
-          "price": 149,
+          "url": "https://tv.apple.com/in/movie/the-lord-of-the-rings-the-war-of-the-rohirrim/umc.cmc.1vbpp9ykett9i92kf6xj4gwrk?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1778827077",
+          "price": 129,
           "format": "SD"
         },
         {
@@ -152361,7 +152429,7 @@
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-lord-of-the-rings-the-war-of-the-rohirrim/umc.cmc.1vbpp9ykett9i92kf6xj4gwrk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1778827077",
+          "url": "https://tv.apple.com/in/movie/the-lord-of-the-rings-the-war-of-the-rohirrim/umc.cmc.1vbpp9ykett9i92kf6xj4gwrk?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1778827077",
           "price": 499,
           "format": "SD"
         }
@@ -152369,7 +152437,7 @@
     },
     "updatedAt": "2026-10-02T07:47:38.949Z",
     "trailerId": "gCUg6Td5fgQ",
-    "heldAt": "2026-11-02T10:30:49.459Z"
+    "checkedAt": "2026-11-30T12:54:13.744Z"
   },
   {
     "id": "watchmode:3185899",
@@ -152417,7 +152485,7 @@
     },
     "updatedAt": "2026-10-02T07:47:40.283Z",
     "trailerId": "a6voXgBlmpk",
-    "checkedAt": "2026-11-02T10:30:49.777Z"
+    "checkedAt": "2026-11-30T12:54:14.100Z"
   },
   {
     "id": "watchmode:3221130",
@@ -152458,7 +152526,7 @@
     },
     "updatedAt": "2026-10-02T07:47:41.027Z",
     "trailerId": "pAxMy31nffA",
-    "checkedAt": "2026-11-02T10:30:50.203Z"
+    "checkedAt": "2026-11-30T12:54:14.568Z"
   },
   {
     "id": "watchmode:3248103",
@@ -152490,6 +152558,12 @@
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.db6e8163-a642-450a-be8d-c32ff76bf68c",
           "price": null,
           "format": "4K"
+        },
+        {
+          "name": "Amazon Freevee",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.db6e8163-a642-450a-be8d-c32ff76bf68c",
+          "price": null,
+          "format": "4K"
         }
       ],
       "stream": [
@@ -152497,7 +152571,7 @@
           "name": "Prime Video",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.db6e8163-a642-450a-be8d-c32ff76bf68c",
           "price": null,
-          "format": "HD"
+          "format": "4K"
         }
       ],
       "rent": [],
@@ -152505,7 +152579,7 @@
     },
     "updatedAt": "2026-10-02T07:47:42.219Z",
     "trailerId": "qC5do3V0ulU",
-    "checkedAt": "2026-11-02T10:30:50.492Z"
+    "checkedAt": "2026-11-30T12:54:14.884Z"
   },
   {
     "id": "watchmode:1645698",
@@ -152544,21 +152618,21 @@
       "rent": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/caddo-lake/umc.cmc.3j4nifc4crvf4922rl12xvoyi?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1773928058",
+          "url": "https://tv.apple.com/in/movie/caddo-lake/umc.cmc.3j4nifc4crvf4922rl12xvoyi?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1773928058",
           "price": 129,
-          "format": "4K"
+          "format": "SD"
         },
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.19b22254-5aa0-4b2e-8be3-8fa7a6297036",
           "price": 119,
-          "format": "4K"
+          "format": "SD"
         }
       ],
       "buy": [
         {
           "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/caddo-lake/umc.cmc.3j4nifc4crvf4922rl12xvoyi?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1773928058",
+          "url": "https://tv.apple.com/in/movie/caddo-lake/umc.cmc.3j4nifc4crvf4922rl12xvoyi?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1773928058",
           "price": 499,
           "format": "SD"
         }
@@ -152566,6 +152640,6 @@
     },
     "updatedAt": "2026-10-02T07:47:43.495Z",
     "trailerId": "f2i5ku0ENMs",
-    "checkedAt": "2026-11-02T10:30:50.804Z"
+    "checkedAt": "2026-11-30T12:54:15.234Z"
   }
 ]
