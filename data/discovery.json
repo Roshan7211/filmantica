@@ -113,7 +113,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:39.775Z"
+    "checkedAt": "2026-12-14T18:26:34.633Z"
   },
   {
     "id": "watchmode:11019936",
@@ -228,7 +228,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:40.073Z"
+    "checkedAt": "2026-12-14T18:26:34.903Z"
   },
   {
     "id": "watchmode:1855581",
@@ -267,12 +267,6 @@
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/obsession/umc.cmc.5n9tcj7azek0g9igds7ybcc0s?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A6785582726",
           "price": 149,
-          "format": "SD"
-        },
-        {
-          "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/obsession/0-0-1z51012609",
-          "price": 129,
           "format": "SD"
         }
       ],
@@ -369,7 +363,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:56.406Z"
+    "checkedAt": "2026-12-14T18:27:48.074Z"
   },
   {
     "id": "watchmode:1589918",
@@ -523,7 +517,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:45.838Z"
+    "checkedAt": "2026-12-14T18:28:06.506Z"
   },
   {
     "id": "watchmode:1840434",
@@ -667,7 +661,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:40.462Z"
+    "checkedAt": "2026-12-14T18:26:35.237Z"
   },
   {
     "id": "watchmode:1818690",
@@ -783,7 +777,7 @@
         "role": "Consulting Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:40.767Z"
+    "checkedAt": "2026-12-14T18:26:35.515Z"
   },
   {
     "id": "watchmode:1826919",
@@ -924,7 +918,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:41.127Z"
+    "checkedAt": "2026-12-14T18:26:35.864Z"
   },
   {
     "id": "watchmode:1908308",
@@ -1040,7 +1034,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:41.474Z"
+    "checkedAt": "2026-12-14T18:26:36.183Z"
   },
   {
     "id": "watchmode:1950233",
@@ -1156,7 +1150,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:41.786Z"
+    "checkedAt": "2026-12-14T18:26:36.460Z"
   },
   {
     "id": "watchmode:1873959",
@@ -1292,7 +1286,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:42.098Z"
+    "checkedAt": "2026-12-14T18:26:36.745Z"
   },
   {
     "id": "watchmode:1700278",
@@ -1399,7 +1393,7 @@
         "role": "Executive Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:56.707Z"
+    "checkedAt": "2026-12-14T18:27:48.324Z"
   },
   {
     "id": "watchmode:1611652",
@@ -1534,7 +1528,7 @@
         "role": "Executive Producer, Line Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:42.446Z"
+    "checkedAt": "2026-12-14T18:26:37.065Z"
   },
   {
     "id": "watchmode:1861369",
@@ -1555,7 +1549,14 @@
     "sourceId": "1861369",
     "options": {
       "free": [],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/supergirl/1271725797",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [
         {
           "name": "AppleTV",
@@ -1566,7 +1567,7 @@
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f6e133e-8305-472a-9af9-6666412563ec",
-          "price": 149,
+          "price": 120,
           "format": "SD"
         }
       ],
@@ -1574,7 +1575,7 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/supergirl/umc.cmc.bhqdsegwk4o7onebji0y578y?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1896841142",
-          "price": 699,
+          "price": 499,
           "format": "SD"
         }
       ]
@@ -1663,7 +1664,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:42.821Z"
+    "checkedAt": "2026-12-14T18:26:37.379Z"
   },
   {
     "id": "watchmode:138100",
@@ -1785,7 +1786,7 @@
         "role": "Aerial Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:49.033Z"
+    "checkedAt": "2026-12-14T18:28:10.441Z"
   },
   {
     "id": "watchmode:1248513",
@@ -1901,7 +1902,7 @@
         "role": "Executive Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:43.135Z"
+    "checkedAt": "2026-12-14T18:26:37.681Z"
   },
   {
     "id": "watchmode:1837124",
@@ -1925,7 +1926,7 @@
       "stream": [
         {
           "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/GMEE00351144FRFR",
+          "url": "https://www.crunchyroll.com/watch/GMEE00351144ITIT",
           "price": null,
           "format": "HD"
         },
@@ -2041,7 +2042,7 @@
         "role": "Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:57.031Z"
+    "checkedAt": "2026-12-14T18:27:48.601Z"
   },
   {
     "id": "watchmode:1637385",
@@ -2170,7 +2171,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:43.493Z"
+    "checkedAt": "2026-12-14T18:26:37.922Z"
   },
   {
     "id": "watchmode:1684276",
@@ -2294,7 +2295,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:43.866Z"
+    "checkedAt": "2026-12-14T18:26:38.201Z"
   },
   {
     "id": "watchmode:138019",
@@ -2410,7 +2411,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:57.402Z"
+    "checkedAt": "2026-12-14T18:27:48.948Z"
   },
   {
     "id": "watchmode:1357316",
@@ -2582,7 +2583,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:50.474Z"
+    "checkedAt": "2026-12-14T18:28:11.835Z"
   },
   {
     "id": "watchmode:1418767",
@@ -2810,7 +2811,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:44.155Z"
+    "checkedAt": "2026-12-14T18:26:38.459Z"
   },
   {
     "id": "watchmode:1702492",
@@ -2850,6 +2851,12 @@
           "url": "https://tv.apple.com/in/movie/michael/umc.cmc.655k6wal020m8folvcy526dff?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1896819034",
           "price": 149,
           "format": "HD"
+        },
+        {
+          "name": "Zee5",
+          "url": "https://www.zee5.com/movies/details/michael/0-0-1z51012611",
+          "price": 129,
+          "format": "SD"
         }
       ],
       "buy": [
@@ -2945,7 +2952,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:44.533Z"
+    "checkedAt": "2026-12-14T18:26:38.804Z"
   },
   {
     "id": "watchmode:1543522",
@@ -2991,7 +2998,7 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/spider-man-across-the-spider-verse/0-0-1z5407501",
-          "price": null,
+          "price": 49,
           "format": "SD"
         },
         {
@@ -3005,7 +3012,7 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/spider-man-across-the-spider-verse/umc.cmc.2zphwshxw2ejh2znevhod0u01?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1688506685",
-          "price": 149,
+          "price": 199,
           "format": "SD"
         }
       ]
@@ -3094,7 +3101,7 @@
         "role": "Producer, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:10.197Z"
+    "checkedAt": "2026-12-14T18:27:59.854Z"
   },
   {
     "id": "watchmode:1377874",
@@ -3216,7 +3223,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:01.534Z"
+    "checkedAt": "2026-12-14T18:28:22.749Z"
   },
   {
     "id": "watchmode:11123837",
@@ -3319,7 +3326,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:44.831Z"
+    "checkedAt": "2026-12-14T18:26:39.087Z"
   },
   {
     "id": "watchmode:1785478",
@@ -3437,7 +3444,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:57.967Z"
+    "checkedAt": "2026-12-14T18:27:49.279Z"
   },
   {
     "id": "watchmode:1450054",
@@ -3559,7 +3566,7 @@
         "role": "Aerial Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:47.249Z"
+    "checkedAt": "2026-12-14T18:28:08.640Z"
   },
   {
     "id": "watchmode:1885279",
@@ -3697,7 +3704,7 @@
         "role": "Co-Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:45.192Z"
+    "checkedAt": "2026-12-14T18:26:39.544Z"
   },
   {
     "id": "watchmode:1184713",
@@ -3727,7 +3734,7 @@
         },
         {
           "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4",
           "price": null,
           "format": "HD"
         },
@@ -3747,7 +3754,7 @@
         },
         {
           "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4",
           "price": 119,
           "format": "SD"
         }
@@ -3845,7 +3852,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:57.417Z"
+    "checkedAt": "2026-12-14T18:28:18.638Z"
   },
   {
     "id": "watchmode:1357304",
@@ -4095,7 +4102,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:45.484Z"
+    "checkedAt": "2026-12-14T18:26:39.802Z"
   },
   {
     "id": "watchmode:1816442",
@@ -4224,7 +4231,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:58.312Z"
+    "checkedAt": "2026-12-14T18:27:49.580Z"
   },
   {
     "id": "watchmode:1240560",
@@ -4261,6 +4268,12 @@
         {
           "name": "VI movies and tv",
           "url": "https://moviesandtv.myvi.in/movie/mad-max-fury-road",
+          "price": null,
+          "format": "SD"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/80025919",
           "price": null,
           "format": "SD"
         }
@@ -4372,7 +4385,7 @@
         "role": "Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:56.020Z"
+    "checkedAt": "2026-12-14T18:28:17.291Z"
   },
   {
     "id": "watchmode:1386160",
@@ -4514,7 +4527,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:06.663Z"
+    "checkedAt": "2026-12-14T18:28:27.553Z"
   },
   {
     "id": "watchmode:1823183",
@@ -4541,7 +4554,7 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.af2a8f9d-a133-4070-af30-6983413718f1",
           "price": 119,
-          "format": "HD"
+          "format": "SD"
         }
       ],
       "buy": []
@@ -4630,7 +4643,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:45.852Z"
+    "checkedAt": "2026-12-14T18:26:40.124Z"
   },
   {
     "id": "watchmode:1394258",
@@ -4893,7 +4906,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:46.177Z"
+    "checkedAt": "2026-12-14T18:26:40.412Z"
   },
   {
     "id": "watchmode:1357314",
@@ -5065,7 +5078,7 @@
         "role": "Stunt Coordinator, Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:47.617Z"
+    "checkedAt": "2026-12-14T18:28:09.008Z"
   },
   {
     "id": "watchmode:1182444",
@@ -5213,7 +5226,7 @@
         "role": "Aerial Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:03.897Z"
+    "checkedAt": "2026-12-14T18:28:24.830Z"
   },
   {
     "id": "watchmode:1994067",
@@ -5312,7 +5325,7 @@
         "role": "Director, Writer, Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:46.482Z"
+    "checkedAt": "2026-12-14T18:26:40.674Z"
   },
   {
     "id": "watchmode:1892965",
@@ -5430,7 +5443,7 @@
         "role": "Post Production Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:46.897Z"
+    "checkedAt": "2026-12-14T18:26:41.010Z"
   },
   {
     "id": "watchmode:1662726",
@@ -5451,7 +5464,14 @@
     "sourceId": "1662726",
     "options": {
       "free": [],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/mortal-kombat-ii/1271709951",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [
         {
           "name": "Amazon",
@@ -5470,7 +5490,7 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/mortal-kombat-ii/umc.cmc.1450gnnq7lxnn3lg6dyp362a9?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1893722349",
-          "price": 699,
+          "price": 499,
           "format": "SD"
         }
       ]
@@ -5559,7 +5579,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:47.271Z"
+    "checkedAt": "2026-12-14T18:26:41.359Z"
   },
   {
     "id": "watchmode:138099",
@@ -5681,7 +5701,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:56.352Z"
+    "checkedAt": "2026-12-14T18:28:17.675Z"
   },
   {
     "id": "watchmode:1376729",
@@ -5711,7 +5731,7 @@
         },
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271644420",
+          "url": "https://www.hotstar.com/in/movies/the-amazing-spider-man/1271644420",
           "price": null,
           "format": "HD"
         },
@@ -5737,9 +5757,9 @@
       "rent": [
         {
           "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/watch-the-amazing-spider-man-full-hd-movie-online-on-zee5/0-0-1z5210148",
-          "price": null,
-          "format": "HD"
+          "url": "https://www.zee5.com/movies/details/the-amazing-spider-man/0-0-1z5210148",
+          "price": 49,
+          "format": "SD"
         },
         {
           "name": "AppleTV",
@@ -5751,7 +5771,7 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6b8-151d-5fe1-5f3b-c897b6dd14cf",
           "price": 99,
-          "format": "HD"
+          "format": "SD"
         }
       ],
       "buy": [
@@ -5847,7 +5867,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:01.979Z"
+    "checkedAt": "2026-12-14T18:28:23.123Z"
   },
   {
     "id": "watchmode:1832369",
@@ -5879,7 +5899,7 @@
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81361948-a9aa-42d4-9d9f-ccd57b940873",
-          "price": 149,
+          "price": 120,
           "format": "SD"
         },
         {
@@ -5893,7 +5913,7 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/lee-cronins-the-mummy/umc.cmc.5yihefnmcou7yldcgaa20hqqm?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1888796253",
-          "price": 699,
+          "price": 499,
           "format": "SD"
         }
       ]
@@ -5982,7 +6002,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:47.635Z"
+    "checkedAt": "2026-12-14T18:26:41.703Z"
   },
   {
     "id": "watchmode:1593277",
@@ -6098,7 +6118,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:58.683Z"
+    "checkedAt": "2026-12-14T18:27:49.937Z"
   },
   {
     "id": "watchmode:1357317",
@@ -6265,7 +6285,7 @@
         "role": "Screenplay, Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:49.384Z"
+    "checkedAt": "2026-12-14T18:28:10.795Z"
   },
   {
     "id": "watchmode:1709598",
@@ -6381,7 +6401,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:59.037Z"
+    "checkedAt": "2026-12-14T18:27:50.260Z"
   },
   {
     "id": "watchmode:1406847",
@@ -6767,7 +6787,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:47.930Z"
+    "checkedAt": "2026-12-14T18:26:41.973Z"
   },
   {
     "id": "watchmode:1884698",
@@ -6875,7 +6895,7 @@
         "role": "Characters, Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:59.395Z"
+    "checkedAt": "2026-12-14T18:27:50.587Z"
   },
   {
     "id": "watchmode:1653815",
@@ -7028,7 +7048,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:10.611Z"
+    "checkedAt": "2026-12-14T18:28:00.187Z"
   },
   {
     "id": "watchmode:1643798",
@@ -7169,7 +7189,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:11.093Z"
+    "checkedAt": "2026-12-14T18:28:00.533Z"
   },
   {
     "id": "watchmode:1901214",
@@ -7286,7 +7306,7 @@
         "role": "Screenplay, Story"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:48.218Z"
+    "checkedAt": "2026-12-14T18:26:42.243Z"
   },
   {
     "id": "watchmode:1784103",
@@ -7434,7 +7454,7 @@
         "role": "Casting Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:59.772Z"
+    "checkedAt": "2026-12-14T18:27:50.914Z"
   },
   {
     "id": "watchmode:1738880",
@@ -7551,7 +7571,7 @@
         "role": "Executive Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:48.582Z"
+    "checkedAt": "2026-12-14T18:26:42.578Z"
   },
   {
     "id": "watchmode:166939",
@@ -7667,7 +7687,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:53.281Z"
+    "checkedAt": "2026-12-14T18:28:14.552Z"
   },
   {
     "id": "watchmode:1376730",
@@ -7723,8 +7743,8 @@
       "rent": [
         {
           "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/watch-the-amazing-spider-man-2-full-hd-movie-online-on-zee5/0-0-1z5210153",
-          "price": null,
+          "url": "https://www.zee5.com/movies/details/the-amazing-spider-man-2/0-0-1z5210153",
+          "price": 49,
           "format": "SD"
         },
         {
@@ -7833,7 +7853,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:57.774Z"
+    "checkedAt": "2026-12-14T18:28:18.996Z"
   },
   {
     "id": "watchmode:1404363",
@@ -8275,7 +8295,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:13.674Z"
+    "checkedAt": "2026-12-14T18:28:03.061Z"
   },
   {
     "id": "watchmode:1707657",
@@ -8390,7 +8410,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:48.924Z"
+    "checkedAt": "2026-12-14T18:26:42.897Z"
   },
   {
     "id": "watchmode:1749638",
@@ -8531,7 +8551,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:06.439Z"
+    "checkedAt": "2026-12-14T18:27:56.486Z"
   },
   {
     "id": "watchmode:178503",
@@ -8654,7 +8674,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:50.819Z"
+    "checkedAt": "2026-12-14T18:28:12.145Z"
   },
   {
     "id": "watchmode:1295258",
@@ -8776,7 +8796,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:47.947Z"
+    "checkedAt": "2026-12-14T18:28:09.350Z"
   },
   {
     "id": "watchmode:1685606",
@@ -8892,7 +8912,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:00.150Z"
+    "checkedAt": "2026-12-14T18:27:51.262Z"
   },
   {
     "id": "watchmode:1386163",
@@ -9035,7 +9055,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:02.377Z"
+    "checkedAt": "2026-12-14T18:28:23.475Z"
   },
   {
     "id": "watchmode:1186051",
@@ -9298,7 +9318,7 @@
         "role": "Co-Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:56.708Z"
+    "checkedAt": "2026-12-14T18:28:18.001Z"
   },
   {
     "id": "watchmode:1404362",
@@ -9593,7 +9613,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:49.754Z"
+    "checkedAt": "2026-12-14T18:28:11.133Z"
   },
   {
     "id": "watchmode:11089038",
@@ -9707,7 +9727,7 @@
         "role": "Director, Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:49.504Z"
+    "checkedAt": "2026-12-14T18:26:43.157Z"
   },
   {
     "id": "watchmode:1805677",
@@ -9823,7 +9843,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:49.807Z"
+    "checkedAt": "2026-12-14T18:26:43.435Z"
   },
   {
     "id": "watchmode:1437213",
@@ -9849,6 +9869,12 @@
           "url": "https://www.hotstar.com/in/movies/top-gun-maverick/1271399288",
           "price": null,
           "format": "HD"
+        },
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.874d1f8d-4abf-4c1a-af2b-ae6680aee4b0",
+          "price": null,
+          "format": "HD"
         }
       ],
       "rent": [
@@ -9862,12 +9888,6 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.874d1f8d-4abf-4c1a-af2b-ae6680aee4b0",
           "price": 99,
-          "format": "SD"
-        },
-        {
-          "name": "Zee5",
-          "url": "https://www.zee5.com/movies/details/top-gun-maverick/0-0-1z5754713",
-          "price": null,
           "format": "SD"
         }
       ],
@@ -9964,7 +9984,7 @@
         "role": "Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:14.073Z"
+    "checkedAt": "2026-12-14T18:28:03.509Z"
   },
   {
     "id": "watchmode:1703330",
@@ -9991,6 +10011,12 @@
           "url": "https://www.hotstar.com/in/movies/superman/1271509950",
           "price": null,
           "format": "HD"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/83077833",
+          "price": null,
+          "format": "SD"
         }
       ],
       "rent": [
@@ -10100,7 +10126,7 @@
         "role": "Executive Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:00.567Z"
+    "checkedAt": "2026-12-14T18:27:51.625Z"
   },
   {
     "id": "watchmode:1566628",
@@ -10123,10 +10149,10 @@
       "free": [],
       "stream": [
         {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7a22d728-9f8a-4c44-b0bb-cabcc82db284",
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81610575",
           "price": null,
-          "format": "4K"
+          "format": "SD"
         }
       ],
       "rent": [
@@ -10139,13 +10165,13 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/mission-impossible-the-final-reckoning/0-0-1z5808240",
-          "price": null,
+          "price": 119,
           "format": "SD"
         },
         {
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7a22d728-9f8a-4c44-b0bb-cabcc82db284",
-          "price": 119,
+          "price": 99,
           "format": "SD"
         }
       ],
@@ -10242,7 +10268,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:00.971Z"
+    "checkedAt": "2026-12-14T18:27:52.006Z"
   },
   {
     "id": "watchmode:1438466",
@@ -10765,7 +10791,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:01.328Z"
+    "checkedAt": "2026-12-14T18:27:52.330Z"
   },
   {
     "id": "watchmode:1560295",
@@ -10887,7 +10913,7 @@
         "role": "Visual Effects Supervisor, Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:14.456Z"
+    "checkedAt": "2026-12-14T18:28:03.911Z"
   },
   {
     "id": "watchmode:1652190",
@@ -10925,7 +10951,7 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/venom-the-last-dance/0-0-1z5670185",
-          "price": null,
+          "price": 49,
           "format": "SD"
         }
       ],
@@ -11022,7 +11048,7 @@
         "role": "Screenplay, Director, Producer, Story"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:06.821Z"
+    "checkedAt": "2026-12-14T18:27:56.835Z"
   },
   {
     "id": "watchmode:1428374",
@@ -11158,7 +11184,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:23.075Z"
+    "checkedAt": "2026-12-14T18:26:17.960Z"
   },
   {
     "id": "watchmode:1159475",
@@ -11293,7 +11319,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:03.251Z"
+    "checkedAt": "2026-12-14T18:28:24.153Z"
   },
   {
     "id": "watchmode:1827938",
@@ -11429,7 +11455,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:50.212Z"
+    "checkedAt": "2026-12-14T18:26:43.766Z"
   },
   {
     "id": "watchmode:1441335",
@@ -11822,7 +11848,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:00.134Z"
+    "checkedAt": "2026-12-14T18:28:21.388Z"
   },
   {
     "id": "watchmode:1159473",
@@ -12561,7 +12587,7 @@
         "role": "Visual Effects Supervisor, Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:14.845Z"
+    "checkedAt": "2026-12-14T18:28:04.304Z"
   },
   {
     "id": "watchmode:1644435",
@@ -12696,7 +12722,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:07.217Z"
+    "checkedAt": "2026-12-14T18:27:57.194Z"
   },
   {
     "id": "watchmode:1893263",
@@ -12813,7 +12839,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:01.639Z"
+    "checkedAt": "2026-12-14T18:27:52.614Z"
   },
   {
     "id": "watchmode:1397223",
@@ -12847,7 +12873,7 @@
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/the-hobbit-the-battle-of-the-five-armies/umc.cmc.75r81cmpvfyfmylysshch0mef?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A942696468",
           "price": 129,
-          "format": "HD"
+          "format": "4K"
         },
         {
           "name": "Amazon",
@@ -12856,7 +12882,14 @@
           "format": "4K"
         }
       ],
-      "buy": []
+      "buy": [
+        {
+          "name": "AppleTV",
+          "url": "https://tv.apple.com/in/movie/the-hobbit-the-battle-of-the-five-armies/umc.cmc.75r81cmpvfyfmylysshch0mef?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A942696468",
+          "price": 499,
+          "format": "4K"
+        }
+      ]
     },
     "updatedAt": "2026-08-30T13:45:57.533Z",
     "titleType": "movie",
@@ -12942,7 +12975,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:58.130Z"
+    "checkedAt": "2026-12-14T18:28:19.359Z"
   },
   {
     "id": "watchmode:138014",
@@ -13058,7 +13091,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:05.677Z"
+    "checkedAt": "2026-12-14T18:28:26.578Z"
   },
   {
     "id": "watchmode:1159474",
@@ -13193,7 +13226,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:04.300Z"
+    "checkedAt": "2026-12-14T18:28:25.226Z"
   },
   {
     "id": "watchmode:1395561",
@@ -13722,7 +13755,7 @@
         "role": "Director, Writer, Executive Producer, Editor"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:50.563Z"
+    "checkedAt": "2026-12-14T18:26:44.092Z"
   },
   {
     "id": "watchmode:1496273",
@@ -13863,7 +13896,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:46.192Z"
+    "checkedAt": "2026-12-14T18:28:06.864Z"
   },
   {
     "id": "watchmode:1837570",
@@ -13991,7 +14024,7 @@
         "role": "Screenplay, Story"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:02.039Z"
+    "checkedAt": "2026-12-14T18:27:52.970Z"
   },
   {
     "id": "watchmode:1467276",
@@ -14114,7 +14147,7 @@
         "role": "Line Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:58.484Z"
+    "checkedAt": "2026-12-14T18:28:19.734Z"
   },
   {
     "id": "watchmode:1384594",
@@ -14261,7 +14294,7 @@
         "role": "Consulting Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:00.489Z"
+    "checkedAt": "2026-12-14T18:28:21.726Z"
   },
   {
     "id": "watchmode:150807",
@@ -14379,7 +14412,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:58.760Z"
+    "checkedAt": "2026-12-14T18:28:20.056Z"
   },
   {
     "id": "watchmode:1716317",
@@ -14495,7 +14528,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:11.391Z"
+    "checkedAt": "2026-12-14T18:28:00.804Z"
   },
   {
     "id": "watchmode:1394267",
@@ -14779,7 +14812,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:02.460Z"
+    "checkedAt": "2026-12-14T18:27:53.310Z"
   },
   {
     "id": "watchmode:1159479",
@@ -15289,7 +15322,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:53.653Z"
+    "checkedAt": "2026-12-14T18:28:14.886Z"
   },
   {
     "id": "watchmode:1546856",
@@ -15433,7 +15466,7 @@
         "role": "Co-Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:11.782Z"
+    "checkedAt": "2026-12-14T18:28:01.150Z"
   },
   {
     "id": "watchmode:1193690",
@@ -15575,7 +15608,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:48.308Z"
+    "checkedAt": "2026-12-14T18:28:09.716Z"
   },
   {
     "id": "watchmode:1806067",
@@ -15690,7 +15723,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:51.184Z"
+    "checkedAt": "2026-12-14T18:26:44.436Z"
   },
   {
     "id": "watchmode:1130466",
@@ -15714,16 +15747,16 @@
       "stream": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971309276",
+          "url": "https://www.hotstar.com/in/movies/fast-x/1971309276",
           "price": null,
-          "format": "4K"
+          "format": "HD"
         }
       ],
       "rent": [
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/fast-x/0-0-1z5383546",
-          "price": null,
+          "price": 99,
           "format": "SD"
         },
         {
@@ -15832,7 +15865,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:12.168Z"
+    "checkedAt": "2026-12-14T18:28:01.530Z"
   },
   {
     "id": "watchmode:1346023",
@@ -16118,7 +16151,7 @@
         "role": "Unit Production Manager, Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:02.947Z"
+    "checkedAt": "2026-12-14T18:27:53.645Z"
   },
   {
     "id": "watchmode:1532981",
@@ -16260,7 +16293,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:15.237Z"
+    "checkedAt": "2026-12-14T18:28:04.698Z"
   },
   {
     "id": "watchmode:1773066",
@@ -16396,7 +16429,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:03.288Z"
+    "checkedAt": "2026-12-14T18:27:53.948Z"
   },
   {
     "id": "watchmode:1692869",
@@ -16519,7 +16552,7 @@
         "role": "Post Production Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:07.598Z"
+    "checkedAt": "2026-12-14T18:27:57.530Z"
   },
   {
     "id": "watchmode:1460254",
@@ -17388,7 +17421,7 @@
         "role": "Executive Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:51.532Z"
+    "checkedAt": "2026-12-14T18:26:44.709Z"
   },
   {
     "id": "watchmode:1842343",
@@ -17503,7 +17536,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:51.992Z"
+    "checkedAt": "2026-12-14T18:26:44.979Z"
   },
   {
     "id": "watchmode:1783110",
@@ -17526,12 +17559,6 @@
       "free": [],
       "stream": [
         {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/movies/sinners/1271446366",
-          "price": null,
-          "format": "HD"
-        },
-        {
           "name": "Netflix",
           "url": "https://www.netflix.com/title/81957166",
           "price": null,
@@ -17548,7 +17575,7 @@
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/sinners/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1803920888",
-          "price": 149,
+          "price": 129,
           "format": "SD"
         }
       ],
@@ -17645,7 +17672,7 @@
         "role": "Co-Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:03.745Z"
+    "checkedAt": "2026-12-14T18:27:54.303Z"
   },
   {
     "id": "watchmode:1832786",
@@ -17680,13 +17707,13 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ffbd613-e254-4c77-8a15-be195ae66242",
           "price": 99,
-          "format": "4K"
+          "format": "SD"
         },
         {
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/how-to-train-your-dragon/umc.cmc.6xnfodk272f9zoyd6y7rlu4tw?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1817050312",
           "price": 129,
-          "format": "4K"
+          "format": "SD"
         },
         {
           "name": "Zee5",
@@ -17788,7 +17815,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:04.149Z"
+    "checkedAt": "2026-12-14T18:27:54.634Z"
   },
   {
     "id": "watchmode:1529898",
@@ -17940,7 +17967,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:07.961Z"
+    "checkedAt": "2026-12-14T18:27:57.851Z"
   },
   {
     "id": "watchmode:194187",
@@ -18056,7 +18083,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:53.999Z"
+    "checkedAt": "2026-12-14T18:28:15.208Z"
   },
   {
     "id": "watchmode:1431651",
@@ -18178,7 +18205,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:00.828Z"
+    "checkedAt": "2026-12-14T18:28:22.062Z"
   },
   {
     "id": "watchmode:1789097",
@@ -18296,7 +18323,7 @@
         "role": "Executive Music Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:08.323Z"
+    "checkedAt": "2026-12-14T18:27:58.169Z"
   },
   {
     "id": "watchmode:1132763",
@@ -18335,7 +18362,7 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/fifty-shades-of-grey/0-0-1z5448694",
-          "price": 99,
+          "price": 109,
           "format": "SD"
         }
       ],
@@ -18425,7 +18452,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:57.063Z"
+    "checkedAt": "2026-12-14T18:28:18.318Z"
   },
   {
     "id": "watchmode:1142357",
@@ -18548,7 +18575,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:59.120Z"
+    "checkedAt": "2026-12-14T18:28:20.405Z"
   },
   {
     "id": "watchmode:153801",
@@ -18701,7 +18728,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:51.177Z"
+    "checkedAt": "2026-12-14T18:28:12.506Z"
   },
   {
     "id": "watchmode:1438468",
@@ -18817,7 +18844,7 @@
         "role": "Director, Story"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:04.636Z"
+    "checkedAt": "2026-12-14T18:28:25.568Z"
   },
   {
     "id": "watchmode:1431644",
@@ -18939,7 +18966,7 @@
         "role": "Aerial Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:03.608Z"
+    "checkedAt": "2026-12-14T18:28:24.478Z"
   },
   {
     "id": "watchmode:1186053",
@@ -19055,7 +19082,7 @@
         "role": "Director, Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:04.974Z"
+    "checkedAt": "2026-12-14T18:28:25.903Z"
   },
   {
     "id": "watchmode:1183315",
@@ -19196,7 +19223,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:06.047Z"
+    "checkedAt": "2026-12-14T18:28:26.909Z"
   },
   {
     "id": "watchmode:1133771",
@@ -19350,7 +19377,7 @@
         {
           "name": "Zee5",
           "url": "https://www.zee5.com/movies/details/kraven-the-hunter/0-0-1z5704420",
-          "price": null,
+          "price": 49,
           "format": "SD"
         }
       ],
@@ -19447,7 +19474,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:08.724Z"
+    "checkedAt": "2026-12-14T18:27:58.515Z"
   },
   {
     "id": "watchmode:1359293",
@@ -19589,14 +19616,7 @@
     "sourceId": "11087609",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.69c47397-f09b-4db5-b9b6-28c279665b3a",
-          "price": null,
-          "format": "4K"
-        }
-      ],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -19680,8 +19700,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-10-02T06:52:37.851Z",
-    "heldAt": "2026-11-16T10:38:52.418Z"
+    "checkedAt": "2026-12-14T18:26:45.240Z"
   },
   {
     "id": "watchmode:1579870",
@@ -19810,7 +19829,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:12.535Z"
+    "checkedAt": "2026-12-14T18:28:01.888Z"
   },
   {
     "id": "watchmode:1504520",
@@ -19958,7 +19977,7 @@
         "role": "Executive Producer, Unit Production Manager"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:15.626Z"
+    "checkedAt": "2026-12-14T18:28:05.068Z"
   },
   {
     "id": "watchmode:1502569",
@@ -20087,7 +20106,7 @@
         "role": "Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:04.581Z"
+    "checkedAt": "2026-12-14T18:27:54.956Z"
   },
   {
     "id": "watchmode:1481113",
@@ -20210,7 +20229,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:54.341Z"
+    "checkedAt": "2026-12-14T18:28:15.523Z"
   },
   {
     "id": "watchmode:1156334",
@@ -20233,7 +20252,7 @@
       "free": [],
       "stream": [
         {
-          "name": "Prime Video",
+          "name": "MGM+ (Via Amazon Prime)",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.717739ab-36de-4059-8fe7-5559a8f99b0f",
           "price": null,
           "format": "HD"
@@ -20326,7 +20345,7 @@
         "role": "Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:54.668Z"
+    "checkedAt": "2026-12-14T18:28:15.843Z"
   },
   {
     "id": "watchmode:1154249",
@@ -20442,7 +20461,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:51.521Z"
+    "checkedAt": "2026-12-14T18:28:12.860Z"
   },
   {
     "id": "watchmode:1141228",
@@ -20559,7 +20578,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:01.178Z"
+    "checkedAt": "2026-12-14T18:28:22.424Z"
   },
   {
     "id": "watchmode:1561260",
@@ -20695,7 +20714,7 @@
         "role": "Executive Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:12.912Z"
+    "checkedAt": "2026-12-14T18:28:02.272Z"
   },
   {
     "id": "watchmode:1477459",
@@ -20823,7 +20842,7 @@
         "role": "Animation Director, Key Animation"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:54.982Z"
+    "checkedAt": "2026-12-14T18:28:16.160Z"
   },
   {
     "id": "watchmode:1451609",
@@ -20946,7 +20965,7 @@
         "role": "Lighting Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:06.386Z"
+    "checkedAt": "2026-12-14T18:28:27.210Z"
   },
   {
     "id": "watchmode:1168155",
@@ -21178,7 +21197,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:52.763Z"
+    "checkedAt": "2026-12-14T18:26:45.511Z"
   },
   {
     "id": "watchmode:1255878",
@@ -21201,14 +21220,7 @@
     "sourceId": "1255878",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/81312606",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -21264,8 +21276,7 @@
         "role": "Music Director"
       }
     ],
-    "checkedAt": "2026-10-02T06:53:44.305Z",
-    "heldAt": "2026-11-23T11:41:55.318Z"
+    "checkedAt": "2026-12-14T18:28:16.464Z"
   },
   {
     "id": "watchmode:1840687",
@@ -21400,7 +21411,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:53.205Z"
+    "checkedAt": "2026-12-14T18:26:45.849Z"
   },
   {
     "id": "watchmode:1491945",
@@ -21522,7 +21533,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:16.001Z"
+    "checkedAt": "2026-12-14T18:28:05.421Z"
   },
   {
     "id": "watchmode:1581143",
@@ -21801,7 +21812,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:13.290Z"
+    "checkedAt": "2026-12-14T18:28:02.671Z"
   },
   {
     "id": "watchmode:1195869",
@@ -21938,7 +21949,7 @@
         "role": "Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:16.390Z"
+    "checkedAt": "2026-12-14T18:28:05.794Z"
   },
   {
     "id": "watchmode:1406902",
@@ -22055,7 +22066,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:59.458Z"
+    "checkedAt": "2026-12-14T18:28:20.754Z"
   },
   {
     "id": "watchmode:1359310",
@@ -22171,7 +22182,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:51.878Z"
+    "checkedAt": "2026-12-14T18:28:13.228Z"
   },
   {
     "id": "watchmode:194188",
@@ -22287,7 +22298,7 @@
         "role": "Aerial Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:50.103Z"
+    "checkedAt": "2026-12-14T18:28:11.473Z"
   },
   {
     "id": "watchmode:1316707",
@@ -22649,7 +22660,7 @@
         "role": "Producer, Casting"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:52.235Z"
+    "checkedAt": "2026-12-14T18:28:13.549Z"
   },
   {
     "id": "watchmode:1334825",
@@ -23022,7 +23033,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:53.542Z"
+    "checkedAt": "2026-12-14T18:26:46.109Z"
   },
   {
     "id": "watchmode:1971964",
@@ -23266,7 +23277,7 @@
         "role": "Executive Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:53.981Z"
+    "checkedAt": "2026-12-14T18:26:46.378Z"
   },
   {
     "id": "watchmode:1583724",
@@ -23382,7 +23393,7 @@
         "role": "Writer, Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:54.430Z"
+    "checkedAt": "2026-12-14T18:26:46.654Z"
   },
   {
     "id": "watchmode:1892952",
@@ -23517,7 +23528,7 @@
         "role": "Writer, Director, Producer, Original Music Composer, Musician"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:04.999Z"
+    "checkedAt": "2026-12-14T18:27:55.292Z"
   },
   {
     "id": "watchmode:1564661",
@@ -23640,7 +23651,7 @@
         "role": "Original Film Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:09.065Z"
+    "checkedAt": "2026-12-14T18:27:58.829Z"
   },
   {
     "id": "watchmode:1106885",
@@ -23756,7 +23767,7 @@
         "role": "Stunts, Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:55.662Z"
+    "checkedAt": "2026-12-14T18:28:16.800Z"
   },
   {
     "id": "watchmode:1187106",
@@ -23892,7 +23903,7 @@
         "role": "\"B\" Camera Operator, Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:52.602Z"
+    "checkedAt": "2026-12-14T18:28:13.900Z"
   },
   {
     "id": "watchmode:1276287",
@@ -24300,7 +24311,7 @@
         "role": "Second Unit Director, Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:09.456Z"
+    "checkedAt": "2026-12-14T18:27:59.171Z"
   },
   {
     "id": "watchmode:1153877",
@@ -24440,7 +24451,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:05.336Z"
+    "checkedAt": "2026-12-14T18:28:26.241Z"
   },
   {
     "id": "watchmode:1314747",
@@ -24837,7 +24848,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:54.843Z"
+    "checkedAt": "2026-12-14T18:26:46.981Z"
   },
   {
     "id": "watchmode:1897521",
@@ -24952,7 +24963,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:05.304Z"
+    "checkedAt": "2026-12-14T18:27:55.561Z"
   },
   {
     "id": "watchmode:1998698",
@@ -25068,7 +25079,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:55.132Z"
+    "checkedAt": "2026-12-14T18:26:47.241Z"
   },
   {
     "id": "watchmode:1841518",
@@ -25203,7 +25214,7 @@
         "role": "Post Production Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:05.679Z"
+    "checkedAt": "2026-12-14T18:27:55.803Z"
   },
   {
     "id": "watchmode:1534152",
@@ -25319,7 +25330,7 @@
         "role": "Executive Producer, First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:46.538Z"
+    "checkedAt": "2026-12-14T18:28:07.199Z"
   },
   {
     "id": "watchmode:1496510",
@@ -25461,7 +25472,7 @@
         "role": "Co-Producer, First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:46.913Z"
+    "checkedAt": "2026-12-14T18:28:07.542Z"
   },
   {
     "id": "watchmode:1195406",
@@ -25627,7 +25638,7 @@
         "role": "Director, Producer, Writer"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:48.684Z"
+    "checkedAt": "2026-12-14T18:28:10.088Z"
   },
   {
     "id": "watchmode:1565036",
@@ -25771,7 +25782,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:16.767Z"
+    "checkedAt": "2026-12-14T18:28:06.142Z"
   },
   {
     "id": "watchmode:1731656",
@@ -25907,7 +25918,7 @@
         "role": "Stunt Coordinator, Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:38:56.059Z"
+    "checkedAt": "2026-12-14T18:27:47.763Z"
   },
   {
     "id": "watchmode:1567833",
@@ -26048,7 +26059,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:06.066Z"
+    "checkedAt": "2026-12-14T18:27:56.144Z"
   },
   {
     "id": "watchmode:1676852",
@@ -26177,7 +26188,7 @@
         "role": "Standby Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:39:09.820Z"
+    "checkedAt": "2026-12-14T18:27:59.495Z"
   },
   {
     "id": "watchmode:1398476",
@@ -26200,22 +26211,8 @@
     "options": {
       "free": [],
       "stream": [],
-      "rent": [
-        {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-imitation-game/umc.cmc.59i1cp4fboyedvyq6zlx3bymd?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1045765737",
-          "price": 149,
-          "format": "HD"
-        }
-      ],
-      "buy": [
-        {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-imitation-game/umc.cmc.59i1cp4fboyedvyq6zlx3bymd?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1045765737",
-          "price": 299,
-          "format": "SD"
-        }
-      ]
+      "rent": [],
+      "buy": []
     },
     "updatedAt": "2026-08-30T13:46:07.528Z",
     "titleType": "movie",
@@ -26301,8 +26298,7 @@
         "role": "Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-10-26T08:27:19.315Z",
-    "heldAt": "2026-11-23T11:41:59.777Z"
+    "checkedAt": "2026-12-14T18:28:21.071Z"
   },
   {
     "id": "watchmode:1232710",
@@ -26418,7 +26414,7 @@
         "role": "Director, Executive Producer, Screenplay, Story"
       }
     ],
-    "checkedAt": "2026-11-23T11:41:52.936Z"
+    "checkedAt": "2026-12-14T18:28:14.234Z"
   },
   {
     "id": "watchmode:1106245",
@@ -26571,7 +26567,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-23T11:42:02.750Z"
+    "checkedAt": "2026-12-14T18:28:23.801Z"
   },
   {
     "id": "watchmode:11217223",
@@ -26721,7 +26717,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.63e20650-7aac-48cf-9665-0fee36a7bdd9",
           "price": null,
           "format": "HD"
@@ -26836,7 +26832,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:55.928Z"
+    "checkedAt": "2026-12-14T18:25:51.504Z"
   },
   {
     "id": "watchmode:1606593",
@@ -27183,14 +27179,7 @@
     "provider": "watchmode",
     "sourceId": "1348452",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/movie/watch-sin-city-a-dame-to-kill-for-movie-online-e4308ecbab6662409cbff26c4158dfed",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -27279,8 +27268,9 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:34.735Z",
-    "heldAt": "2026-11-16T10:37:12.301Z"
+    "checkedAt": "2026-12-14T18:26:07.351Z",
+    "leftFreeAt": "2026-12-14T18:26:07.351Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1634185",
@@ -27676,6 +27666,12 @@
           "url": "https://www.hotstar.com/in/movies/the-hurt-locker/1271516034",
           "price": null,
           "format": "HD"
+        },
+        {
+          "name": "Zee5",
+          "url": "https://www.zee5.com/movies/details/the-hurt-locker/0-0-1z51071117",
+          "price": null,
+          "format": "SD"
         }
       ],
       "stream": [
@@ -27691,7 +27687,7 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.45e276c8-1e34-4d22-ab28-623673b75613",
           "price": 99,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "buy": []
@@ -27780,7 +27776,7 @@
         "role": "Second Unit Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:34.539Z"
+    "checkedAt": "2026-12-14T18:26:29.129Z"
   },
   {
     "id": "watchmode:1757507",
@@ -28174,7 +28170,7 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a3426452-8dd0-4d87-8d8a-6306c6b64e1a",
           "price": 99,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "buy": []
@@ -28263,7 +28259,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:32.932Z"
+    "checkedAt": "2026-12-14T18:26:27.614Z"
   },
   {
     "id": "watchmode:1387124",
@@ -28392,7 +28388,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:36.744Z"
+    "checkedAt": "2026-12-14T18:26:31.825Z"
   },
   {
     "id": "watchmode:2783601",
@@ -28541,7 +28537,14 @@
           "format": "HD"
         }
       ],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Zee5",
+          "url": "https://www.zee5.com/movies/details/rush/0-0-1z51037563",
+          "price": null,
+          "format": "SD"
+        }
+      ],
       "rent": [
         {
           "name": "Amazon",
@@ -28553,7 +28556,7 @@
           "name": "AppleTV",
           "url": "https://tv.apple.com/in/movie/rush/umc.cmc.2n3ko6yr05rnlyj0pybkrru24?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A6800816608",
           "price": 129,
-          "format": "HD"
+          "format": "SD"
         }
       ],
       "buy": [
@@ -28649,7 +28652,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:23.416Z"
+    "checkedAt": "2026-12-14T18:26:18.278Z"
   },
   {
     "id": "watchmode:1461725",
@@ -28778,7 +28781,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:34.893Z"
+    "checkedAt": "2026-12-14T18:26:29.455Z"
   },
   {
     "id": "watchmode:1884871",
@@ -29508,7 +29511,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:25.573Z"
+    "checkedAt": "2026-12-14T18:24:21.850Z"
   },
   {
     "id": "watchmode:195595",
@@ -29535,7 +29538,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5137a8aa-c189-4b10-a57e-fde1849007e5",
           "price": null,
           "format": "HD"
@@ -29662,7 +29665,7 @@
         "role": "Supervising Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:56.290Z"
+    "checkedAt": "2026-12-14T18:25:51.846Z"
   },
   {
     "id": "watchmode:1230481",
@@ -29703,7 +29706,7 @@
           "name": "Amazon",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c196492e-04f8-4765-8ece-f4e3ab7c4aff",
           "price": 99,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "buy": []
@@ -29792,7 +29795,7 @@
         "role": "Assistant Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:31.021Z"
+    "checkedAt": "2026-12-14T18:26:25.812Z"
   },
   {
     "id": "watchmode:1629647",
@@ -29928,7 +29931,7 @@
         "role": "Line Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:51.889Z",
+    "checkedAt": "2026-12-14T18:23:51.140Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:33:51.889Z"
   },
@@ -30072,7 +30075,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:52.876Z",
+    "checkedAt": "2026-12-14T18:23:51.461Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:33:52.876Z"
   },
@@ -30345,7 +30348,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:33.266Z"
+    "checkedAt": "2026-12-14T18:26:27.926Z"
   },
   {
     "id": "watchmode:1620743",
@@ -31086,7 +31089,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:38.879Z"
+    "checkedAt": "2026-12-14T18:26:33.812Z"
   },
   {
     "id": "watchmode:1883029",
@@ -31340,7 +31343,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:31.348Z"
+    "checkedAt": "2026-12-14T18:26:26.114Z"
   },
   {
     "id": "watchmode:145562",
@@ -31469,7 +31472,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:12.640Z"
+    "checkedAt": "2026-12-14T18:26:07.661Z"
   },
   {
     "id": "watchmode:1653192",
@@ -31727,7 +31730,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:29.772Z"
+    "checkedAt": "2026-12-14T18:26:24.681Z"
   },
   {
     "id": "watchmode:1381108",
@@ -31761,7 +31764,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48bb3aec-092e-9cb5-fcd5-d5da1dd36da2",
           "price": null,
           "format": "HD"
@@ -31860,7 +31863,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:56.618Z",
+    "checkedAt": "2026-12-14T18:25:52.147Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:36:56.618Z"
   },
@@ -32109,7 +32112,7 @@
         "role": "Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:25.916Z",
+    "checkedAt": "2026-12-14T18:24:22.180Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:25.916Z"
   },
@@ -32235,7 +32238,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:37.368Z"
+    "checkedAt": "2026-12-14T18:26:32.405Z"
   },
   {
     "id": "watchmode:1788711",
@@ -32482,7 +32485,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:23.738Z"
+    "checkedAt": "2026-12-14T18:26:18.577Z"
   },
   {
     "id": "watchmode:1395632",
@@ -32612,7 +32615,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:31.681Z"
+    "checkedAt": "2026-12-14T18:26:26.416Z"
   },
   {
     "id": "watchmode:1298868",
@@ -32741,7 +32744,7 @@
         "role": "First Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:30.439Z"
+    "checkedAt": "2026-12-14T18:24:26.337Z"
   },
   {
     "id": "watchmode:1330320",
@@ -32771,7 +32774,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0895e8c-61a8-4073-b0f8-73b055cea980",
           "price": null,
           "format": "HD"
@@ -32885,7 +32888,7 @@
         "role": "Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:37.066Z"
+    "checkedAt": "2026-12-14T18:26:32.131Z"
   },
   {
     "id": "watchmode:1190958",
@@ -33019,7 +33022,7 @@
         "role": "Executive Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:37.687Z",
+    "checkedAt": "2026-12-14T18:26:32.700Z",
     "leftFreeAt": null,
     "freeSince": "2026-10-26T08:26:19.543Z"
   },
@@ -33244,7 +33247,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:48.921Z"
+    "checkedAt": "2026-12-14T18:24:44.842Z"
   },
   {
     "id": "watchmode:137706",
@@ -33271,7 +33274,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4cbc1cb0-cd39-4d1d-a7c5-7143d489ab9b",
           "price": null,
           "format": "HD"
@@ -33372,7 +33375,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:12.980Z"
+    "checkedAt": "2026-12-14T18:26:07.957Z"
   },
   {
     "id": "watchmode:1691337",
@@ -33639,7 +33642,7 @@
         "role": "Second Unit Director of Photography, Camera Operator, Steadicam Operator"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:33.600Z",
+    "checkedAt": "2026-12-14T18:26:28.226Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:33.600Z"
   },
@@ -33924,7 +33927,7 @@
         "role": "Line Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:26.250Z"
+    "checkedAt": "2026-12-14T18:24:22.482Z"
   },
   {
     "id": "watchmode:1750055",
@@ -34199,22 +34202,8 @@
     "provider": "watchmode",
     "sourceId": "1316713",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/movie/watch-ratchet-and-clank-movie-online-a767ccff7ae52458d9ec682fdf4815f2",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98bb1629-dbf0-debf-1732-2f93a4a91414",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -34302,8 +34291,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:13.422Z",
-    "heldAt": "2026-11-16T10:36:56.923Z"
+    "checkedAt": "2026-12-14T18:25:52.423Z",
+    "leftFreeAt": "2026-12-14T18:25:52.423Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1636521",
@@ -34324,7 +34314,14 @@
     "provider": "watchmode",
     "sourceId": "1636521",
     "options": {
-      "free": [],
+      "free": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/the-exorcism-of-god/1971314811",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "stream": [],
       "rent": [],
       "buy": []
@@ -34413,9 +34410,9 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:53.181Z",
-    "leftFreeAt": "2026-10-02T06:49:46.167Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:23:51.767Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:23:51.767Z"
   },
   {
     "id": "watchmode:1643556",
@@ -35534,7 +35531,7 @@
         "role": "Line Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:57.231Z"
+    "checkedAt": "2026-12-14T18:25:52.702Z"
   },
   {
     "id": "watchmode:1578738",
@@ -35657,7 +35654,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:05.630Z"
+    "checkedAt": "2026-12-14T18:24:03.521Z"
   },
   {
     "id": "watchmode:1820135",
@@ -35799,13 +35796,20 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.406a4804-6baa-45c2-b465-d427ada0a1ff",
           "price": null,
           "format": "HD"
         }
       ],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.406a4804-6baa-45c2-b465-d427ada0a1ff",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -35893,7 +35897,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:26.585Z"
+    "checkedAt": "2026-12-14T18:24:22.804Z"
   },
   {
     "id": "watchmode:1650414",
@@ -36160,7 +36164,7 @@
         "role": "Screenplay, Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:26.935Z"
+    "checkedAt": "2026-12-14T18:24:23.131Z"
   },
   {
     "id": "watchmode:1176431",
@@ -36296,7 +36300,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:13.310Z"
+    "checkedAt": "2026-12-14T18:26:08.270Z"
   },
   {
     "id": "watchmode:1544653",
@@ -36433,7 +36437,7 @@
         "role": "Assistant Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:27.260Z"
+    "checkedAt": "2026-12-14T18:24:23.431Z"
   },
   {
     "id": "watchmode:139387",
@@ -36575,7 +36579,7 @@
         "role": "Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:00.002Z"
+    "checkedAt": "2026-12-14T18:25:55.241Z"
   },
   {
     "id": "watchmode:139386",
@@ -36710,7 +36714,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:49.223Z"
+    "checkedAt": "2026-12-14T18:24:45.127Z"
   },
   {
     "id": "watchmode:1357991",
@@ -36858,7 +36862,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:33.908Z"
+    "checkedAt": "2026-12-14T18:26:28.505Z"
   },
   {
     "id": "watchmode:1190959",
@@ -36979,7 +36983,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:49.558Z"
+    "checkedAt": "2026-12-14T18:24:45.453Z"
   },
   {
     "id": "watchmode:1843407",
@@ -37505,38 +37509,10 @@
     "provider": "watchmode",
     "sourceId": "1609225",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971007764",
-          "price": null,
-          "format": "SD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3906e5f1-2c8b-4f45-b9eb-133baacabe56",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "rent": [
-        {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/proximity/umc.cmc.4p898h13r1gpszexfqqnv95ir?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1645919298",
-          "price": 129,
-          "format": "HD"
-        }
-      ],
-      "buy": [
-        {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/proximity/umc.cmc.4p898h13r1gpszexfqqnv95ir?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1645919298",
-          "price": 199,
-          "format": "SD"
-        }
-      ]
+      "free": [],
+      "stream": [],
+      "rent": [],
+      "buy": []
     },
     "updatedAt": "2026-08-30T13:17:22.876Z",
     "titleType": "movie",
@@ -37602,8 +37578,9 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:03.965Z",
-    "heldAt": "2026-11-16T10:35:05.935Z"
+    "checkedAt": "2026-12-14T18:24:03.805Z",
+    "leftFreeAt": "2026-12-14T18:24:03.805Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1704794",
@@ -37897,28 +37874,8 @@
     "provider": "watchmode",
     "sourceId": "1410049",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/movie/watch-the-nut-job-2-nutty-by-nature-movie-online-7d04cd74c9bff17013751b901dd742b1",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271657354",
-          "price": null,
-          "format": "SD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70f658f2-e265-4205-bcd6-a81c9165adb9",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -38006,8 +37963,9 @@
         "role": "Writer, Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:04.782Z",
-    "heldAt": "2026-11-16T10:35:49.865Z"
+    "checkedAt": "2026-12-14T18:24:45.738Z",
+    "leftFreeAt": "2026-12-14T18:24:45.738Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1727759",
@@ -38493,14 +38451,7 @@
     "provider": "watchmode",
     "sourceId": "1258645",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971001782",
-          "price": null,
-          "format": "SD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -38589,8 +38540,9 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:18.331Z",
-    "heldAt": "2026-11-16T10:37:00.313Z"
+    "checkedAt": "2026-12-14T18:25:55.514Z",
+    "leftFreeAt": "2026-12-14T18:25:55.514Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1639304",
@@ -38613,9 +38565,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971315264",
+          "url": "https://www.hotstar.com/in/movies/fortress/1971315264",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [
@@ -38713,8 +38665,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:49:46.625Z",
-    "heldAt": "2026-11-16T10:33:53.487Z"
+    "checkedAt": "2026-12-14T18:23:52.061Z"
   },
   {
     "id": "watchmode:1700018",
@@ -39117,20 +39068,7 @@
     "provider": "watchmode",
     "sourceId": "1367720",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/movie/watch-sword-master-movie-online-1e065b7c4c66083f451b865017f2f7a8",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971007814",
-          "price": null,
-          "format": "SD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -39211,8 +39149,9 @@
         "role": "Screenplay, Director"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:14.266Z",
-    "heldAt": "2026-11-16T10:36:57.524Z"
+    "checkedAt": "2026-12-14T18:25:52.965Z",
+    "leftFreeAt": "2026-12-14T18:25:52.965Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1777003",
@@ -40442,7 +40381,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:31.959Z"
+    "checkedAt": "2026-12-14T18:26:26.668Z"
   },
   {
     "id": "watchmode:1157009",
@@ -40529,7 +40468,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:57.808Z",
+    "checkedAt": "2026-12-14T18:25:53.218Z",
     "leftFreeAt": "2026-10-02T06:51:14.665Z",
     "freeSince": null
   },
@@ -40672,7 +40611,7 @@
       "stream": [
         {
           "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eeb44da7-d6f9-3c0e-26e0-0ca608a063fd",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aab44c43-d1bf-e9bc-ab23-a2765bc19a2a",
           "price": null,
           "format": "4K"
         }
@@ -40680,9 +40619,9 @@
       "rent": [
         {
           "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eeb44da7-d6f9-3c0e-26e0-0ca608a063fd",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aab44c43-d1bf-e9bc-ab23-a2765bc19a2a",
           "price": 99,
-          "format": "4K"
+          "format": "SD"
         }
       ],
       "buy": []
@@ -40771,7 +40710,7 @@
         "role": "Second Unit Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:30.747Z",
+    "checkedAt": "2026-12-14T18:24:26.618Z",
     "leftFreeAt": "2026-10-02T06:50:39.023Z",
     "freeSince": null
   },
@@ -40904,7 +40843,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:34.206Z"
+    "checkedAt": "2026-12-14T18:26:28.790Z"
   },
   {
     "id": "watchmode:1449150",
@@ -41040,7 +40979,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:30.101Z",
+    "checkedAt": "2026-12-14T18:26:24.967Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:30.101Z"
   },
@@ -41063,22 +41002,8 @@
     "provider": "watchmode",
     "sourceId": "16306",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271433029",
-          "price": null,
-          "format": "SD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d625139a-fd12-46b6-a6e3-bc99efb10c8d",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -41166,8 +41091,9 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:57.598Z",
-    "heldAt": "2026-11-16T10:37:30.391Z"
+    "checkedAt": "2026-12-14T18:26:25.232Z",
+    "leftFreeAt": "2026-12-14T18:26:25.232Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1628411",
@@ -41187,8 +41113,22 @@
     "provider": "watchmode",
     "sourceId": "1628411",
     "options": {
-      "free": [],
-      "stream": [],
+      "free": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/gaia/1971007755",
+          "price": null,
+          "format": "HD"
+        }
+      ],
+      "stream": [
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3973a0ea-a16e-4f18-a2ee-902e2c7b028a",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -41244,9 +41184,9 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:53.784Z",
-    "leftFreeAt": "2026-10-02T06:49:47.089Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:23:52.345Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:23:52.345Z"
   },
   {
     "id": "watchmode:148824",
@@ -41266,28 +41206,8 @@
     "provider": "watchmode",
     "sourceId": "148824",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/movie/watch-between-worlds-movie-online-de41b5db9838b462b66f7b04e6a791b7",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271453068",
-          "price": null,
-          "format": "SD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f8bbb93c-45e2-e062-28a5-c73cee054005",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -41375,8 +41295,9 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:39.619Z",
-    "heldAt": "2026-11-16T10:35:31.043Z"
+    "checkedAt": "2026-12-14T18:24:26.887Z",
+    "leftFreeAt": "2026-12-14T18:24:26.887Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1893054",
@@ -41601,7 +41522,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:00.663Z",
+    "checkedAt": "2026-12-14T18:25:55.815Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:00.663Z"
   },
@@ -41718,7 +41639,7 @@
         "role": "Producer, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:35.792Z"
+    "checkedAt": "2026-12-14T18:26:30.257Z"
   },
   {
     "id": "watchmode:1640582",
@@ -41747,7 +41668,7 @@
           "format": "4K"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fbf03970-02ad-4c3f-acc7-50fa6956121b",
           "price": null,
           "format": "4K"
@@ -41851,7 +41772,7 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:54.087Z"
+    "checkedAt": "2026-12-14T18:23:52.620Z"
   },
   {
     "id": "watchmode:1637782",
@@ -42130,7 +42051,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:06.292Z"
+    "checkedAt": "2026-12-14T18:24:04.171Z"
   },
   {
     "id": "watchmode:1316049",
@@ -42268,7 +42189,7 @@
         "role": "Second Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:36.094Z"
+    "checkedAt": "2026-12-14T18:26:31.238Z"
   },
   {
     "id": "watchmode:1111286",
@@ -42405,7 +42326,7 @@
         "role": "Action Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:00.989Z"
+    "checkedAt": "2026-12-14T18:25:56.090Z"
   },
   {
     "id": "watchmode:1686988",
@@ -42642,7 +42563,7 @@
         "role": "Executive Producer, Presenter"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:39.481Z"
+    "checkedAt": "2026-12-14T18:26:34.365Z"
   },
   {
     "id": "watchmode:1622259",
@@ -42772,7 +42693,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:54.412Z"
+    "checkedAt": "2026-12-14T18:23:52.956Z"
   },
   {
     "id": "watchmode:1495233",
@@ -42806,7 +42727,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab87446-3810-9193-4266-2117447b7dcc",
           "price": null,
           "format": "HD"
@@ -42907,7 +42828,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:31.364Z",
+    "checkedAt": "2026-12-14T18:24:27.198Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:31.364Z"
   },
@@ -43024,7 +42945,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:50.194Z"
+    "checkedAt": "2026-12-14T18:25:46.180Z"
   },
   {
     "id": "watchmode:1146780",
@@ -43167,7 +43088,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:35.195Z",
+    "checkedAt": "2026-12-14T18:26:29.725Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:35.195Z"
   },
@@ -43284,7 +43205,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:24.059Z",
+    "checkedAt": "2026-12-14T18:26:18.884Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:24.059Z"
   },
@@ -43421,7 +43342,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:39.180Z"
+    "checkedAt": "2026-12-14T18:26:34.085Z"
   },
   {
     "id": "watchmode:1650458",
@@ -43722,7 +43643,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.810de46e-a8f1-47a8-8a20-4f3941225a15",
           "price": null,
           "format": "HD"
@@ -43823,7 +43744,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:27.563Z"
+    "checkedAt": "2026-12-14T18:24:23.713Z"
   },
   {
     "id": "watchmode:1624418",
@@ -43851,7 +43772,7 @@
           "format": "4K"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aebb7893-1821-00f4-3077-1e538e6f5278",
           "price": null,
           "format": "4K"
@@ -43948,7 +43869,7 @@
         "role": "Assistant Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:54.997Z"
+    "checkedAt": "2026-12-14T18:23:53.231Z"
   },
   {
     "id": "watchmode:1140390",
@@ -43981,7 +43902,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.17d78777-225d-414d-916a-12213f6e46f0",
           "price": null,
           "format": "HD"
@@ -44088,7 +44009,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:58.123Z"
+    "checkedAt": "2026-12-14T18:25:53.507Z"
   },
   {
     "id": "watchmode:1207019",
@@ -44211,7 +44132,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:37.977Z"
+    "checkedAt": "2026-12-14T18:26:32.960Z"
   },
   {
     "id": "watchmode:1135287",
@@ -44339,7 +44260,7 @@
         "role": "Line Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:35.487Z"
+    "checkedAt": "2026-12-14T18:26:29.987Z"
   },
   {
     "id": "watchmode:1580580",
@@ -44460,7 +44381,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:06.652Z"
+    "checkedAt": "2026-12-14T18:24:04.514Z"
   },
   {
     "id": "watchmode:1584252",
@@ -44588,7 +44509,7 @@
         "role": "Co-Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:07.032Z"
+    "checkedAt": "2026-12-14T18:24:04.810Z"
   },
   {
     "id": "watchmode:1208817",
@@ -44703,7 +44624,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:36.401Z",
+    "checkedAt": "2026-12-14T18:26:31.515Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:36.401Z"
   },
@@ -44725,10 +44646,50 @@
     "provider": "watchmode",
     "sourceId": "1599642",
     "options": {
-      "free": [],
-      "stream": [],
-      "rent": [],
-      "buy": []
+      "free": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/ak-47/1971007878",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Amazon MX Player",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58212609-9dbd-442b-aea3-b6f495d85b2e",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58212609-9dbd-442b-aea3-b6f495d85b2e",
+          "price": null,
+          "format": "HD"
+        }
+      ],
+      "stream": [
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58212609-9dbd-442b-aea3-b6f495d85b2e",
+          "price": null,
+          "format": "HD"
+        }
+      ],
+      "rent": [
+        {
+          "name": "AppleTV",
+          "url": "https://tv.apple.com/in/movie/ak-47-kalashnikov/umc.cmc.nk05d4qm0wuxv31oif6mh7st?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1631848059",
+          "price": 129,
+          "format": "HD"
+        }
+      ],
+      "buy": [
+        {
+          "name": "AppleTV",
+          "url": "https://tv.apple.com/in/movie/ak-47-kalashnikov/umc.cmc.nk05d4qm0wuxv31oif6mh7st?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A1631848059",
+          "price": 199,
+          "format": "SD"
+        }
+      ]
     },
     "updatedAt": "2026-08-30T13:17:28.515Z",
     "titleType": "movie",
@@ -44814,9 +44775,9 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:07.341Z",
-    "leftFreeAt": "2026-10-02T06:50:05.689Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:24:05.093Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:24:05.093Z"
   },
   {
     "id": "watchmode:1378859",
@@ -44835,14 +44796,7 @@
     "provider": "watchmode",
     "sourceId": "1378859",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/movie/watch-the-beauty-inside-movie-online-0beeaf50d941c919e27bbe8001a22263",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -44931,8 +44885,9 @@
         "role": "Director, Title Designer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:19.633Z",
-    "heldAt": "2026-11-16T10:37:01.292Z"
+    "checkedAt": "2026-12-14T18:25:56.343Z",
+    "leftFreeAt": "2026-12-14T18:25:56.343Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:1314717",
@@ -44952,7 +44907,14 @@
     "provider": "watchmode",
     "sourceId": "1314717",
     "options": {
-      "free": [],
+      "free": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/movies/raid/1000212789",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "stream": [],
       "rent": [],
       "buy": []
@@ -45037,9 +44999,9 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:31.651Z",
-    "leftFreeAt": "2026-10-02T06:50:40.447Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:24:27.467Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:24:27.467Z"
   },
   {
     "id": "watchmode:1586710",
@@ -45058,31 +45020,10 @@
     "provider": "watchmode",
     "sourceId": "1586710",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971007834",
-          "price": null,
-          "format": "SD"
-        }
-      ],
+      "free": [],
       "stream": [],
-      "rent": [
-        {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-vigil/umc.cmc.f3yb8jug572ccz9pdlud3jkn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1649036245",
-          "price": 129,
-          "format": "HD"
-        }
-      ],
-      "buy": [
-        {
-          "name": "AppleTV",
-          "url": "https://tv.apple.com/in/movie/the-vigil/umc.cmc.f3yb8jug572ccz9pdlud3jkn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=&playableId=tvs.sbd.9001%3A1649036245",
-          "price": 199,
-          "format": "SD"
-        }
-      ]
+      "rent": [],
+      "buy": []
     },
     "updatedAt": "2026-08-30T13:18:45.663Z",
     "titleType": "movie",
@@ -45168,8 +45109,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:35.775Z",
-    "heldAt": "2026-11-16T10:35:28.090Z"
+    "checkedAt": "2026-12-14T18:24:24.130Z",
+    "leftFreeAt": "2026-12-14T18:24:24.130Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:157776",
@@ -45193,9 +45135,9 @@
       "free": [
         {
           "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1271522304",
+          "url": "https://www.hotstar.com/in/movies/border/1271522304",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "stream": [
@@ -45281,8 +45223,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-10-02T06:52:13.441Z",
-    "heldAt": "2026-11-16T10:37:38.262Z"
+    "checkedAt": "2026-12-14T18:26:33.236Z"
   },
   {
     "id": "watchmode:144994",
@@ -45391,7 +45332,7 @@
         "role": "Director, Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:31.950Z",
+    "checkedAt": "2026-12-14T18:24:27.739Z",
     "leftFreeAt": "2026-10-02T06:50:40.846Z",
     "freeSince": null
   },
@@ -45412,9 +45353,23 @@
     "provider": "watchmode",
     "sourceId": "1163983",
     "options": {
-      "free": [],
+      "free": [
+        {
+          "name": "Zee5",
+          "url": "https://www.zee5.com/movies/details/hero/0-0-hero",
+          "price": null,
+          "format": "SD"
+        }
+      ],
       "stream": [],
-      "rent": [],
+      "rent": [
+        {
+          "name": "Amazon",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87ebb480-8389-48cc-be97-85a7b274190e",
+          "price": 99,
+          "format": "HD"
+        }
+      ],
       "buy": []
     },
     "updatedAt": "2026-08-30T13:40:15.555Z",
@@ -45501,9 +45456,9 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:38.562Z",
-    "leftFreeAt": "2026-10-02T06:52:14.290Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:26:33.524Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:26:33.524Z"
   },
   {
     "id": "watchmode:1596189",
@@ -45522,23 +45477,9 @@
     "provider": "watchmode",
     "sourceId": "1596189",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971314810",
-          "price": null,
-          "format": "SD"
-        }
-      ],
+      "free": [],
       "stream": [],
-      "rent": [
-        {
-          "name": "Amazon",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4990fea2-cefa-4269-888d-90d89b08e4ea",
-          "price": 99,
-          "format": "SD"
-        }
-      ],
+      "rent": [],
       "buy": []
     },
     "updatedAt": "2026-08-30T13:16:35.892Z",
@@ -45625,8 +45566,9 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-10-19T08:27:24.499Z",
-    "heldAt": "2026-11-16T10:34:55.300Z"
+    "checkedAt": "2026-12-14T18:23:53.512Z",
+    "leftFreeAt": "2026-12-14T18:23:53.512Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:178493",
@@ -45751,7 +45693,7 @@
         "role": "Visual Effects Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:30.688Z"
+    "checkedAt": "2026-12-14T18:26:25.497Z"
   },
   {
     "id": "watchmode:11226972",
@@ -71797,7 +71739,7 @@
         "role": "Director, Producer, Writer, Music"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:55.586Z",
+    "checkedAt": "2026-12-14T18:23:53.772Z",
     "leftFreeAt": "2026-10-02T06:49:49.683Z",
     "freeSince": null
   },
@@ -75497,7 +75439,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:55.870Z",
+    "checkedAt": "2026-12-14T18:23:54.032Z",
     "leftFreeAt": "2026-10-02T06:49:51.152Z",
     "freeSince": null
   },
@@ -77887,7 +77829,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:56.157Z",
+    "checkedAt": "2026-12-14T18:23:54.286Z",
     "leftFreeAt": "2026-10-02T06:49:51.539Z",
     "freeSince": null
   },
@@ -94176,7 +94118,7 @@
         "role": "Music Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:49.027Z",
+    "checkedAt": "2026-12-14T18:23:48.371Z",
     "leftFreeAt": "2026-11-16T10:33:49.027Z",
     "freeSince": null
   },
@@ -94314,7 +94256,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:49.386Z"
+    "checkedAt": "2026-12-14T18:23:48.766Z"
   },
   {
     "id": "watchmode:3181989",
@@ -94425,7 +94367,7 @@
         "role": "Sound Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:49.693Z",
+    "checkedAt": "2026-12-14T18:23:49.057Z",
     "leftFreeAt": "2026-10-02T06:49:41.444Z",
     "freeSince": null
   },
@@ -94537,7 +94479,7 @@
         "role": "Casting Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:49.976Z",
+    "checkedAt": "2026-12-14T18:23:49.307Z",
     "leftFreeAt": "2026-10-02T06:49:41.822Z",
     "freeSince": null
   },
@@ -94634,7 +94576,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:50.275Z",
+    "checkedAt": "2026-12-14T18:23:49.575Z",
     "leftFreeAt": "2026-10-02T06:49:42.479Z",
     "freeSince": null
   },
@@ -94663,14 +94605,7 @@
     "sourceId": "3181721",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Lionsgate+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ec41a9a-1824-41e4-b983-014386cdb44f",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -94752,7 +94687,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:50.635Z",
+    "checkedAt": "2026-12-14T18:23:49.936Z",
     "leftFreeAt": "2026-11-16T10:33:50.635Z",
     "freeSince": null
   },
@@ -94844,7 +94779,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:56.444Z",
+    "checkedAt": "2026-12-14T18:23:54.546Z",
     "leftFreeAt": "2026-10-02T06:49:52.004Z",
     "freeSince": null
   },
@@ -94874,34 +94809,8 @@
     "provider": "watchmode",
     "sourceId": "3180749",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22ea5db1-2de5-485e-876a-6591b4b295fb",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/G9DUE7VPQ",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Sony LIV",
-          "url": "https://www.sonyliv.com/shows/the-strongest-sage-with-the-weakest-crest-1790007245/the-strongest-sage-appears-1090518550",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Crunchyroll Premium (Via Prime) Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed866c1f-92a5-4754-af3c-d93f031f1647",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -94951,8 +94860,9 @@
         "role": "Series Composition, Screenplay"
       }
     ],
-    "checkedAt": "2026-10-02T06:49:43.319Z",
-    "heldAt": "2026-11-16T10:33:50.955Z"
+    "checkedAt": "2026-12-14T18:23:50.278Z",
+    "leftFreeAt": "2026-12-14T18:23:50.278Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3180688",
@@ -94979,8 +94889,28 @@
     "provider": "watchmode",
     "sourceId": "3180688",
     "options": {
-      "free": [],
-      "stream": [],
+      "free": [
+        {
+          "name": "Amazon MX Player",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.da7f260c-dd2c-43e9-90d3-9ccf8f2af2a7",
+          "price": null,
+          "format": "4K"
+        },
+        {
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.da7f260c-dd2c-43e9-90d3-9ccf8f2af2a7",
+          "price": null,
+          "format": "4K"
+        }
+      ],
+      "stream": [
+        {
+          "name": "Prime Video",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.da7f260c-dd2c-43e9-90d3-9ccf8f2af2a7",
+          "price": null,
+          "format": "4K"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -95038,9 +94968,9 @@
         "role": "Line Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:33:51.238Z",
-    "leftFreeAt": "2026-10-02T06:49:44.016Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:23:50.538Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:23:50.538Z"
   },
   {
     "id": "watchmode:3221074",
@@ -95081,7 +95011,7 @@
     "trailerId": null,
     "cast": [],
     "crew": [],
-    "checkedAt": "2026-11-16T10:33:51.556Z"
+    "checkedAt": "2026-12-14T18:23:50.828Z"
   },
   {
     "id": "watchmode:3180213",
@@ -95196,7 +95126,7 @@
         "role": "Associate Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:56.748Z"
+    "checkedAt": "2026-12-14T18:23:54.832Z"
   },
   {
     "id": "watchmode:3234413",
@@ -95221,22 +95151,8 @@
     "provider": "watchmode",
     "sourceId": "3234413",
     "options": {
-      "free": [
-        {
-          "name": "Plex",
-          "url": "https://watch.plex.tv/show/sparklers/season/1/episode/1?autoplay=1",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Curiosity Stream",
-          "url": "https://app.curiositystream.com/video/11166",
-          "price": null,
-          "format": "SD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -95254,7 +95170,9 @@
         "role": "Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:57.037Z"
+    "checkedAt": "2026-12-14T18:23:55.078Z",
+    "leftFreeAt": "2026-12-14T18:23:55.078Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3179702",
@@ -95359,7 +95277,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:57.329Z",
+    "checkedAt": "2026-12-14T18:23:55.345Z",
     "leftFreeAt": "2026-10-02T06:49:53.282Z",
     "freeSince": null
   },
@@ -95460,7 +95378,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:57.618Z",
+    "checkedAt": "2026-12-14T18:23:55.603Z",
     "leftFreeAt": "2026-10-02T06:49:53.733Z",
     "freeSince": null
   },
@@ -95573,7 +95491,7 @@
         "role": "Storyboard Artist, Animation Director, Supervising Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:57.968Z",
+    "checkedAt": "2026-12-14T18:23:55.949Z",
     "leftFreeAt": "2026-10-02T06:49:54.167Z",
     "freeSince": null
   },
@@ -95657,7 +95575,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:58.325Z",
+    "checkedAt": "2026-12-14T18:23:56.273Z",
     "leftFreeAt": "2026-10-02T06:49:54.563Z",
     "freeSince": null
   },
@@ -95796,7 +95714,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:58.681Z",
+    "checkedAt": "2026-12-14T18:23:56.647Z",
     "leftFreeAt": "2026-11-16T10:34:58.681Z",
     "freeSince": null
   },
@@ -95904,7 +95822,7 @@
         "role": "Taeyang Bank Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:58.977Z",
+    "checkedAt": "2026-12-14T18:23:56.922Z",
     "leftFreeAt": "2026-10-02T06:49:55.376Z",
     "freeSince": null
   },
@@ -95934,14 +95852,7 @@
     "provider": "watchmode",
     "sourceId": "3174659",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b22036b7-7c06-478b-94db-1d2074981371",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -96024,8 +95935,9 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-10-19T08:27:28.643Z",
-    "heldAt": "2026-11-16T10:34:59.305Z"
+    "checkedAt": "2026-12-14T18:23:57.241Z",
+    "leftFreeAt": "2026-12-14T18:23:57.241Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3176917",
@@ -96130,7 +96042,7 @@
         "role": "Screenplay, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:59.598Z"
+    "checkedAt": "2026-12-14T18:23:57.503Z"
   },
   {
     "id": "watchmode:3176640",
@@ -96170,7 +96082,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.977c8379-d8b7-478f-8daa-cc7d648217eb",
           "price": null,
           "format": "HD"
@@ -96238,7 +96150,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:34:59.890Z"
+    "checkedAt": "2026-12-14T18:23:57.776Z"
   },
   {
     "id": "watchmode:3184550",
@@ -96313,7 +96225,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:00.280Z"
+    "checkedAt": "2026-12-14T18:23:58.161Z"
   },
   {
     "id": "watchmode:3176237",
@@ -96417,7 +96329,7 @@
         "role": "Series Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:00.588Z"
+    "checkedAt": "2026-12-14T18:23:58.457Z"
   },
   {
     "id": "watchmode:3179966",
@@ -96527,7 +96439,7 @@
         "role": "Series Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:00.889Z",
+    "checkedAt": "2026-12-14T18:23:58.742Z",
     "leftFreeAt": "2026-10-02T06:49:57.775Z",
     "freeSince": null
   },
@@ -96678,7 +96590,7 @@
         "role": "Producer, Music Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:01.387Z"
+    "checkedAt": "2026-12-14T18:23:59.273Z"
   },
   {
     "id": "watchmode:3179328",
@@ -96772,7 +96684,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:01.677Z",
+    "checkedAt": "2026-12-14T18:23:59.544Z",
     "leftFreeAt": "2026-10-02T06:49:58.623Z",
     "freeSince": null
   },
@@ -96852,7 +96764,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:01.973Z",
+    "checkedAt": "2026-12-14T18:23:59.796Z",
     "leftFreeAt": "2026-10-02T06:49:59.072Z",
     "freeSince": null
   },
@@ -96881,14 +96793,7 @@
     "provider": "watchmode",
     "sourceId": "3174309",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -96971,8 +96876,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-19T08:27:31.628Z",
-    "heldAt": "2026-11-16T10:35:02.333Z"
+    "checkedAt": "2026-12-14T18:24:00.157Z",
+    "leftFreeAt": "2026-12-14T18:24:00.157Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3272517",
@@ -97072,7 +96978,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:02.659Z"
+    "checkedAt": "2026-12-14T18:24:00.455Z"
   },
   {
     "id": "watchmode:3175995",
@@ -97164,7 +97070,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:02.969Z",
+    "checkedAt": "2026-12-14T18:24:00.703Z",
     "leftFreeAt": "2026-10-02T06:50:00.296Z",
     "freeSince": null
   },
@@ -97227,7 +97133,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:03.268Z",
+    "checkedAt": "2026-12-14T18:24:00.952Z",
     "leftFreeAt": "2026-10-02T06:50:00.670Z",
     "freeSince": null
   },
@@ -97274,7 +97180,7 @@
         },
         {
           "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/G8WU73PN4",
+          "url": "https://www.crunchyroll.com/watch/GE00267521ARSA",
           "price": null,
           "format": "HD"
         },
@@ -97372,7 +97278,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:03.903Z"
+    "checkedAt": "2026-12-14T18:24:01.841Z"
   },
   {
     "id": "watchmode:3179599",
@@ -97397,28 +97303,8 @@
     "provider": "watchmode",
     "sourceId": "3179599",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6fe54af-e375-43ae-a70a-0aeab81f1190",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/ufo-witness/the-shapeshifter?type=EPISODE&seasonId=2",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Discovery+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6fe54af-e375-43ae-a70a-0aeab81f1190",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -97440,8 +97326,9 @@
         "role": "Co-Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:01.711Z",
-    "heldAt": "2026-11-16T10:35:04.213Z"
+    "checkedAt": "2026-12-14T18:24:02.123Z",
+    "leftFreeAt": "2026-12-14T18:24:02.123Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3171390",
@@ -97552,7 +97439,7 @@
         "role": "Supervising Animation Director, Opening/Ending Animation, Animation Director, Key Animation"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:04.602Z",
+    "checkedAt": "2026-12-14T18:24:02.483Z",
     "leftFreeAt": "2026-10-02T06:50:02.113Z",
     "freeSince": null
   },
@@ -97660,7 +97547,7 @@
         "role": "Character Designer, Supervising Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:04.937Z",
+    "checkedAt": "2026-12-14T18:24:02.818Z",
     "leftFreeAt": "2026-10-02T06:50:02.518Z",
     "freeSince": null
   },
@@ -97773,7 +97660,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:05.287Z",
+    "checkedAt": "2026-12-14T18:24:03.159Z",
     "leftFreeAt": "2026-10-02T06:50:02.934Z",
     "freeSince": null
   },
@@ -97848,7 +97735,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:07.632Z"
+    "checkedAt": "2026-12-14T18:24:05.349Z"
   },
   {
     "id": "watchmode:3172023",
@@ -97883,7 +97770,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ff629b90-c6c4-40df-8818-fefc94757df2",
           "price": null,
           "format": "HD"
@@ -97970,7 +97857,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:08.062Z"
+    "checkedAt": "2026-12-14T18:24:05.739Z"
   },
   {
     "id": "watchmode:4142099",
@@ -97999,8 +97886,14 @@
     "options": {
       "free": [
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a65ae7ab-0f4f-4535-bdc5-4178bb0aa297",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Amazon MX Player",
+          "url": "https://www.mxplayer.in/show/watch-your-honor/season-1/your-honor-ep-1-online-9f2eff2b7eadec855d966a238cceb2d5",
           "price": null,
           "format": "HD"
         }
@@ -98100,7 +97993,7 @@
         "role": "Executive Producer, Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:08.472Z"
+    "checkedAt": "2026-12-14T18:24:06.156Z"
   },
   {
     "id": "watchmode:3176075",
@@ -98186,7 +98079,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:08.757Z",
+    "checkedAt": "2026-12-14T18:24:06.408Z",
     "leftFreeAt": "2026-10-02T06:50:07.635Z",
     "freeSince": null
   },
@@ -98224,7 +98117,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bc874765-e45d-4202-998f-b1998b4a98b4",
           "price": null,
           "format": "HD"
@@ -98276,7 +98169,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:09.151Z"
+    "checkedAt": "2026-12-14T18:24:06.786Z"
   },
   {
     "id": "watchmode:3171645",
@@ -98349,7 +98242,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:09.436Z",
+    "checkedAt": "2026-12-14T18:24:07.042Z",
     "leftFreeAt": "2026-10-02T06:50:08.451Z",
     "freeSince": null
   },
@@ -98439,7 +98332,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:09.813Z"
+    "checkedAt": "2026-12-14T18:24:07.300Z"
   },
   {
     "id": "watchmode:3192583",
@@ -98475,7 +98368,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fcc042b1-aaa5-4975-93fe-928de073725f",
           "price": null,
           "format": "HD"
@@ -98560,7 +98453,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:10.256Z"
+    "checkedAt": "2026-12-14T18:24:07.732Z"
   },
   {
     "id": "watchmode:3171569",
@@ -98596,7 +98489,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e59bd22f-8368-4bdc-b6d5-ebe213d84543",
           "price": null,
           "format": "HD"
@@ -98679,7 +98572,7 @@
         "role": "Co-Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:10.750Z"
+    "checkedAt": "2026-12-14T18:24:08.233Z"
   },
   {
     "id": "watchmode:3171005",
@@ -98796,7 +98689,7 @@
         "role": "Series Composition, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:11.263Z"
+    "checkedAt": "2026-12-14T18:24:08.681Z"
   },
   {
     "id": "watchmode:3171410",
@@ -98915,7 +98808,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:11.708Z",
+    "checkedAt": "2026-12-14T18:24:09.109Z",
     "leftFreeAt": "2026-10-02T06:50:10.645Z",
     "freeSince": null
   },
@@ -99041,7 +98934,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:12.006Z"
+    "checkedAt": "2026-12-14T18:24:09.373Z"
   },
   {
     "id": "watchmode:3171215",
@@ -99078,7 +98971,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5a9cdc87-7d04-45b9-895b-156dca6a69bb",
           "price": null,
           "format": "HD"
@@ -99171,7 +99064,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:12.449Z"
+    "checkedAt": "2026-12-14T18:24:09.829Z"
   },
   {
     "id": "watchmode:3171143",
@@ -99236,7 +99129,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:12.777Z",
+    "checkedAt": "2026-12-14T18:24:10.078Z",
     "leftFreeAt": "2026-10-02T06:50:11.856Z",
     "freeSince": null
   },
@@ -99348,7 +99241,7 @@
         "role": "Animation Director, Supervising Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:13.141Z",
+    "checkedAt": "2026-12-14T18:24:10.430Z",
     "leftFreeAt": "2026-10-02T06:50:12.257Z",
     "freeSince": null
   },
@@ -99393,7 +99286,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8eaa8725-6a7a-4099-9a33-b505f7fca0d6",
           "price": null,
           "format": "HD"
@@ -99416,7 +99309,7 @@
           "name": "Crunchyroll Premium (Via Prime) Amazon Channel",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8eaa8725-6a7a-4099-9a33-b505f7fca0d6",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         },
         {
           "name": "Sony LIV",
@@ -99428,13 +99321,13 @@
           "name": "Anime Times Amazon Channel",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.410b2301-78bc-4fa9-a651-94f78137285b",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         },
         {
           "name": "Prime Video",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8eaa8725-6a7a-4099-9a33-b505f7fca0d6",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         }
       ],
       "rent": [],
@@ -99518,7 +99411,7 @@
         "role": "Animation Director, Key Animation"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:14.003Z"
+    "checkedAt": "2026-12-14T18:24:11.351Z"
   },
   {
     "id": "watchmode:3170971",
@@ -99636,7 +99529,7 @@
         "role": "Music Producer, Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:14.333Z"
+    "checkedAt": "2026-12-14T18:24:11.654Z"
   },
   {
     "id": "watchmode:3170968",
@@ -99747,7 +99640,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:14.661Z",
+    "checkedAt": "2026-12-14T18:24:11.987Z",
     "leftFreeAt": "2026-10-02T06:50:13.728Z",
     "freeSince": null
   },
@@ -99867,7 +99760,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:15.478Z"
+    "checkedAt": "2026-12-14T18:24:12.888Z"
   },
   {
     "id": "watchmode:3171586",
@@ -99973,7 +99866,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:15.775Z",
+    "checkedAt": "2026-12-14T18:24:13.158Z",
     "leftFreeAt": "2026-10-02T06:50:15.416Z",
     "freeSince": null
   },
@@ -100100,7 +99993,7 @@
         "role": "JBC Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:16.075Z"
+    "checkedAt": "2026-12-14T18:24:13.439Z"
   },
   {
     "id": "watchmode:540543",
@@ -100141,7 +100034,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.52f36d6d-1d87-4ca6-88e5-9c6e03c7edd1",
           "price": null,
           "format": "HD"
@@ -100229,7 +100122,7 @@
         "role": "Executive Producer, Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:16.392Z"
+    "checkedAt": "2026-12-14T18:24:13.744Z"
   },
   {
     "id": "watchmode:3259440",
@@ -100264,7 +100157,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fdf336ca-38b2-4541-8ef5-644a6a579808",
           "price": null,
           "format": "HD"
@@ -100348,7 +100241,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:16.680Z"
+    "checkedAt": "2026-12-14T18:24:14.007Z"
   },
   {
     "id": "watchmode:3182902",
@@ -100435,7 +100328,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:16.964Z",
+    "checkedAt": "2026-12-14T18:24:14.260Z",
     "leftFreeAt": "2026-10-02T06:50:17.026Z",
     "freeSince": null
   },
@@ -100465,14 +100358,7 @@
     "provider": "watchmode",
     "sourceId": "3171308",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971315237",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -100531,8 +100417,9 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:17.422Z",
-    "heldAt": "2026-11-16T10:35:17.248Z"
+    "checkedAt": "2026-12-14T18:24:14.513Z",
+    "leftFreeAt": "2026-12-14T18:24:14.513Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3170578",
@@ -100644,7 +100531,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:17.583Z"
+    "checkedAt": "2026-12-14T18:24:14.786Z"
   },
   {
     "id": "watchmode:3169609",
@@ -100681,7 +100568,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.850fb617-a54e-4b56-9ac4-ff20e1c872fe",
           "price": null,
           "format": "HD"
@@ -100766,7 +100653,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:17.935Z"
+    "checkedAt": "2026-12-14T18:24:15.154Z"
   },
   {
     "id": "watchmode:3168123",
@@ -100796,13 +100683,13 @@
       "free": [
         {
           "name": "Amazon MX Player",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1bc8246f-1882-4a65-be45-3802f7abdc68",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3e47d3b9-6c0d-49bb-8f1c-2230d70d6d5d",
           "price": null,
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1bc8246f-1882-4a65-be45-3802f7abdc68",
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3e47d3b9-6c0d-49bb-8f1c-2230d70d6d5d",
           "price": null,
           "format": "HD"
         }
@@ -100810,7 +100697,7 @@
       "stream": [
         {
           "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/GE00375117PTBR",
+          "url": "https://www.crunchyroll.com/watch/GE00375117DEDE",
           "price": null,
           "format": "HD"
         },
@@ -100822,13 +100709,7 @@
         },
         {
           "name": "Sony LIV",
-          "url": "https://www.sonyliv.com/shows/rent-a-girlfriend-1790007168/spontaneous-trip-and-girlfriend-1090517240",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Anime Times Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ffbf27bc-1d4a-4506-a2da-b82b9d6102e2",
+          "url": "https://www.sonyliv.com/shows/rent-a-girlfriend-1790007168/dream-and-girlfriend-1090517027",
           "price": null,
           "format": "HD"
         }
@@ -100914,7 +100795,7 @@
         "role": "Series Composition, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:18.489Z"
+    "checkedAt": "2026-12-14T18:24:15.712Z"
   },
   {
     "id": "watchmode:3169790",
@@ -100949,7 +100830,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f93a6e0d-f68d-472b-b639-945f9188b911",
           "price": null,
           "format": "HD"
@@ -101021,7 +100902,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:18.943Z",
+    "checkedAt": "2026-12-14T18:24:16.113Z",
     "leftFreeAt": null,
     "freeSince": "2026-10-19T08:28:47.614Z"
   },
@@ -101161,7 +101042,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:19.346Z"
+    "checkedAt": "2026-12-14T18:24:16.523Z"
   },
   {
     "id": "watchmode:3243374",
@@ -101202,7 +101083,7 @@
     "trailerId": null,
     "cast": [],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:19.633Z"
+    "checkedAt": "2026-12-14T18:24:16.776Z"
   },
   {
     "id": "watchmode:3169454",
@@ -101247,7 +101128,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:19.914Z",
+    "checkedAt": "2026-12-14T18:24:17.028Z",
     "leftFreeAt": "2026-10-02T06:50:21.047Z",
     "freeSince": null
   },
@@ -101373,7 +101254,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:20.198Z"
+    "checkedAt": "2026-12-14T18:24:17.298Z"
   },
   {
     "id": "watchmode:3169544",
@@ -101401,7 +101282,20 @@
     "provider": "watchmode",
     "sourceId": "3169544",
     "options": {
-      "free": [],
+      "free": [
+        {
+          "name": "Amazon MX Player",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78d7cd0f-ddeb-4d71-a141-21bb8acfeb81",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78d7cd0f-ddeb-4d71-a141-21bb8acfeb81",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "stream": [],
       "rent": [],
       "buy": []
@@ -101480,9 +101374,9 @@
         "role": "Supervising Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:20.490Z",
-    "leftFreeAt": "2026-10-02T06:50:21.825Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:24:17.584Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:24:17.584Z"
   },
   {
     "id": "watchmode:546183",
@@ -101507,22 +101401,8 @@
     "provider": "watchmode",
     "sourceId": "546183",
     "options": {
-      "free": [
-        {
-          "name": "Plex",
-          "url": "https://watch.plex.tv/show/the-secret-lives-of-big-cats/season/1/episode/1?autoplay=1",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Curiosity Stream",
-          "url": "https://app.curiositystream.com/video/2537",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -101540,7 +101420,9 @@
         "role": "Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:20.785Z"
+    "checkedAt": "2026-12-14T18:24:17.830Z",
+    "leftFreeAt": "2026-12-14T18:24:17.830Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3170476",
@@ -101655,7 +101537,7 @@
         "role": "Line Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:21.094Z"
+    "checkedAt": "2026-12-14T18:24:18.119Z"
   },
   {
     "id": "watchmode:3177403",
@@ -101682,34 +101564,8 @@
     "provider": "watchmode",
     "sourceId": "3177403",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971229567",
-          "price": null,
-          "format": "SD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/GYDK1Q796",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Crunchyroll Premium (Via Prime) Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.85e9f2b7-d6ec-4aa9-a21f-96945e04699f",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Sony LIV",
-          "url": "https://www.sonyliv.com/shows/my-next-life-as-a-villainess-all-routes-lead-to-doom-1790007538/i-recalled-the-memories-of-my-past-life-1090515842",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -101791,8 +101647,9 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:23.038Z",
-    "heldAt": "2026-11-16T10:35:22.183Z"
+    "checkedAt": "2026-12-14T18:24:18.445Z",
+    "leftFreeAt": "2026-12-14T18:24:18.445Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:539634",
@@ -101894,7 +101751,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:22.470Z",
+    "checkedAt": "2026-12-14T18:24:18.711Z",
     "leftFreeAt": "2026-10-02T06:50:27.348Z",
     "freeSince": null
   },
@@ -102009,7 +101866,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:22.825Z",
+    "checkedAt": "2026-12-14T18:24:19.064Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:22.825Z"
   },
@@ -102089,7 +101946,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:23.164Z"
+    "checkedAt": "2026-12-14T18:24:19.392Z"
   },
   {
     "id": "watchmode:3166548",
@@ -102201,7 +102058,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:23.489Z",
+    "checkedAt": "2026-12-14T18:24:19.816Z",
     "leftFreeAt": "2026-10-02T06:50:29.178Z",
     "freeSince": null
   },
@@ -102312,7 +102169,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:23.816Z",
+    "checkedAt": "2026-12-14T18:24:20.132Z",
     "leftFreeAt": "2026-10-02T06:50:29.583Z",
     "freeSince": null
   },
@@ -102354,7 +102211,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8ab89d12-d0cc-d822-99c5-2db69a5fbb7b",
           "price": null,
           "format": "HD"
@@ -102442,7 +102299,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:24.123Z"
+    "checkedAt": "2026-12-14T18:24:20.418Z"
   },
   {
     "id": "watchmode:3166505",
@@ -102572,7 +102429,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:24.581Z",
+    "checkedAt": "2026-12-14T18:24:20.884Z",
     "leftFreeAt": "2026-11-16T10:35:24.581Z",
     "freeSince": null
   },
@@ -102687,22 +102544,8 @@
     "provider": "watchmode",
     "sourceId": "3174161",
     "options": {
-      "free": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/my-feet-are-killing-me-in/my-thumb-is-a-toe?type=EPISODE&seasonId=2",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Discovery+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.17a2941b-70cf-4963-bb68-be03fedb49f9",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -102723,8 +102566,9 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-10-02T06:50:31.338Z",
-    "heldAt": "2026-11-16T10:35:24.897Z"
+    "checkedAt": "2026-12-14T18:24:21.211Z",
+    "leftFreeAt": "2026-12-14T18:24:21.211Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3166359",
@@ -102759,7 +102603,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1edb3e3-546b-4e1a-83d0-bc89d47a66e6",
           "price": null,
           "format": "HD"
@@ -102853,7 +102697,7 @@
         "role": "Director, Thanks"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:25.228Z"
+    "checkedAt": "2026-12-14T18:24:21.533Z"
   },
   {
     "id": "watchmode:3166282",
@@ -102886,7 +102730,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.347b40f5-4b30-434f-9ac9-0397b27e2aef",
           "price": null,
           "format": "HD"
@@ -102966,7 +102810,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:28.417Z",
+    "checkedAt": "2026-12-14T18:24:24.436Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:28.417Z"
   },
@@ -103015,7 +102859,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:28.746Z"
+    "checkedAt": "2026-12-14T18:24:24.755Z"
   },
   {
     "id": "watchmode:3165978",
@@ -103041,14 +102885,7 @@
     "provider": "watchmode",
     "sourceId": "3165978",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.feba3b77-2ad3-beee-0313-1f493443ca94",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -103087,7 +102924,9 @@
         "role": "Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:29.032Z"
+    "checkedAt": "2026-12-14T18:24:25.009Z",
+    "leftFreeAt": "2026-12-14T18:24:25.009Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3165716",
@@ -103122,7 +102961,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8ebee476-2332-4a41-86a3-1e07e4e53aae",
           "price": null,
           "format": "HD"
@@ -103210,7 +103049,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:29.419Z"
+    "checkedAt": "2026-12-14T18:24:25.371Z"
   },
   {
     "id": "watchmode:3165581",
@@ -103327,7 +103166,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:29.744Z",
+    "checkedAt": "2026-12-14T18:24:25.704Z",
     "leftFreeAt": "2026-10-02T06:50:37.745Z",
     "freeSince": null
   },
@@ -103432,7 +103271,7 @@
         "role": "Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:30.082Z"
+    "checkedAt": "2026-12-14T18:24:26.025Z"
   },
   {
     "id": "watchmode:3201731",
@@ -103459,14 +103298,7 @@
     "provider": "watchmode",
     "sourceId": "3201731",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1971115786",
-          "price": null,
-          "format": "SD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -103513,8 +103345,9 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:05.712Z",
-    "heldAt": "2026-11-16T10:36:50.775Z"
+    "checkedAt": "2026-12-14T18:25:46.466Z",
+    "leftFreeAt": "2026-12-14T18:25:46.466Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3165714",
@@ -103571,7 +103404,7 @@
         "role": "Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:32.228Z",
+    "checkedAt": "2026-12-14T18:24:27.992Z",
     "leftFreeAt": "2026-10-02T06:50:41.246Z",
     "freeSince": null
   },
@@ -103607,7 +103440,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00b217a3-f809-41a9-8be0-6a150929b626",
           "price": null,
           "format": "HD"
@@ -103663,7 +103496,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:32.516Z"
+    "checkedAt": "2026-12-14T18:24:28.248Z"
   },
   {
     "id": "watchmode:3163757",
@@ -103718,7 +103551,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:33.284Z"
+    "checkedAt": "2026-12-14T18:24:28.953Z"
   },
   {
     "id": "watchmode:3156031",
@@ -103747,7 +103580,7 @@
       "free": [
         {
           "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.740d4c93-3339-40d7-b076-6c326b0a33d8",
           "price": null,
           "format": "HD"
         },
@@ -103758,7 +103591,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.740d4c93-3339-40d7-b076-6c326b0a33d8",
           "price": null,
           "format": "HD"
@@ -103767,7 +103600,7 @@
       "stream": [
         {
           "name": "Zee5",
-          "url": "https://www.zee5.com/web-series/details/broken-but-beautiful-season-2/0-6-2211/i-made-you-up-inside-my-head/0-1-manual_1cg9u09nsfe8",
+          "url": "https://www.zee5.com/web-series/details/broken-but-beautiful-season-2/0-6-2588/ep-1-i-made-you-up-inside-my-head/0-1-manual_2aov4ohvb0vg",
           "price": null,
           "format": "SD"
         },
@@ -103843,7 +103676,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:33.583Z"
+    "checkedAt": "2026-12-14T18:24:29.235Z"
   },
   {
     "id": "watchmode:323098",
@@ -103870,8 +103703,28 @@
     "provider": "watchmode",
     "sourceId": "323098",
     "options": {
-      "free": [],
-      "stream": [],
+      "free": [
+        {
+          "name": "Amazon MX Player",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8a4c5c4e-b856-47eb-8009-736620aa3e7c",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8a4c5c4e-b856-47eb-8009-736620aa3e7c",
+          "price": null,
+          "format": "HD"
+        }
+      ],
+      "stream": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81030008",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -103941,9 +103794,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:33.911Z",
-    "leftFreeAt": "2026-10-02T06:50:44.339Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:24:29.568Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:24:29.568Z"
   },
   {
     "id": "watchmode:3176774",
@@ -104015,7 +103868,7 @@
         "role": "Executive Producer, Director, Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:34.200Z"
+    "checkedAt": "2026-12-14T18:24:29.849Z"
   },
   {
     "id": "watchmode:3115960",
@@ -104110,7 +103963,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:34.489Z",
+    "checkedAt": "2026-12-14T18:24:30.112Z",
     "leftFreeAt": "2026-10-02T06:50:45.241Z",
     "freeSince": null
   },
@@ -104139,22 +103992,8 @@
     "provider": "watchmode",
     "sourceId": "3151000",
     "options": {
-      "free": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/crikey-its-the-irwins/roberts-great-gator-challenge?type=EPISODE&seasonId=4",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Discovery+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d21af65-3c8b-4373-a275-788b862ff663",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -104204,8 +104043,9 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:45.767Z",
-    "heldAt": "2026-11-16T10:35:34.896Z"
+    "checkedAt": "2026-12-14T18:24:30.551Z",
+    "leftFreeAt": "2026-12-14T18:24:30.551Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3152118",
@@ -104286,7 +104126,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:35.180Z",
+    "checkedAt": "2026-12-14T18:24:30.803Z",
     "leftFreeAt": "2026-10-02T06:50:46.149Z",
     "freeSince": null
   },
@@ -104329,7 +104169,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eff19469-0a5b-419e-8ce5-3654067dacef",
           "price": null,
           "format": "HD"
@@ -104448,7 +104288,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:35.597Z"
+    "checkedAt": "2026-12-14T18:24:31.231Z"
   },
   {
     "id": "watchmode:3156621",
@@ -104476,7 +104316,14 @@
     "sourceId": "3156621",
     "options": {
       "free": [],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Anime Times Amazon Channel",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.21093817-22bd-4a8e-b3ee-d44a6cbf5330",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -104558,7 +104405,7 @@
         "role": "Background Designer, Assistant Art Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:35.962Z",
+    "checkedAt": "2026-12-14T18:24:31.641Z",
     "leftFreeAt": "2026-10-02T06:50:47.054Z",
     "freeSince": null
   },
@@ -104669,7 +104516,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:36.255Z",
+    "checkedAt": "2026-12-14T18:24:31.909Z",
     "leftFreeAt": "2026-10-02T06:50:47.484Z",
     "freeSince": null
   },
@@ -104713,7 +104560,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cec0dcf-dd3a-462a-a3e4-16e753d4ba02",
           "price": null,
           "format": "HD"
@@ -104722,7 +104569,7 @@
       "stream": [
         {
           "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/GE00374365ZHCN",
+          "url": "https://www.crunchyroll.com/watch/GE00374365VIVN",
           "price": null,
           "format": "HD"
         },
@@ -104733,14 +104580,14 @@
           "format": "HD"
         },
         {
-          "name": "Anime Times Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8505b0ab-72e3-47bd-b298-ceac305ec689",
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81028712",
           "price": null,
           "format": "HD"
         },
         {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/81028712",
+          "name": "Anime Times Amazon Channel",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ecf22701-b28a-44ac-9c4a-d0cbf0c9496d",
           "price": null,
           "format": "HD"
         }
@@ -104826,7 +104673,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:36.907Z"
+    "checkedAt": "2026-12-14T18:24:32.786Z"
   },
   {
     "id": "watchmode:3160482",
@@ -104855,14 +104702,7 @@
     "provider": "watchmode",
     "sourceId": "3160482",
     "options": {
-      "free": [
-        {
-          "name": "Hotstar",
-          "url": "https://www.hotstar.com/in/1100013114",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -104904,8 +104744,9 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-10-02T06:50:48.544Z",
-    "heldAt": "2026-11-16T10:35:37.245Z"
+    "checkedAt": "2026-12-14T18:24:33.169Z",
+    "leftFreeAt": "2026-12-14T18:24:33.169Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3151181",
@@ -104939,7 +104780,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8aae546c-0f05-43a5-abe6-4963ced00ab8",
           "price": null,
           "format": "HD"
@@ -105022,7 +104863,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:37.575Z"
+    "checkedAt": "2026-12-14T18:24:33.487Z"
   },
   {
     "id": "watchmode:3149377",
@@ -105050,22 +104891,8 @@
     "provider": "watchmode",
     "sourceId": "3149377",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/show/watch-beauty-inside/season-1/episode-1-online-e9752599ff152ec9e2a92ef94a3190a4",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/81029990",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -105147,8 +104974,9 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:49.358Z",
-    "heldAt": "2026-11-16T10:35:37.912Z"
+    "checkedAt": "2026-12-14T18:24:33.814Z",
+    "leftFreeAt": "2026-12-14T18:24:33.814Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3155885",
@@ -105253,7 +105081,7 @@
         "role": "Director, Cinematography"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:38.223Z"
+    "checkedAt": "2026-12-14T18:24:34.110Z"
   },
   {
     "id": "watchmode:372909",
@@ -105351,7 +105179,7 @@
         "role": "Director Jo"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:38.525Z"
+    "checkedAt": "2026-12-14T18:24:34.389Z"
   },
   {
     "id": "watchmode:382119",
@@ -105386,7 +105214,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d75d0baf-7f89-45e2-ae84-05a45d03b151",
           "price": null,
           "format": "HD"
@@ -105465,7 +105293,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:38.890Z"
+    "checkedAt": "2026-12-14T18:24:34.762Z"
   },
   {
     "id": "watchmode:3131968",
@@ -105502,7 +105330,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.25ec7584-bc48-47a8-bedf-28c16aad40c5",
           "price": null,
           "format": "HD"
@@ -105585,7 +105413,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:39.243Z",
+    "checkedAt": "2026-12-14T18:24:35.084Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:39.243Z"
   },
@@ -105715,7 +105543,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:39.513Z",
+    "checkedAt": "2026-12-14T18:24:35.559Z",
     "leftFreeAt": "2026-11-16T10:35:39.513Z",
     "freeSince": null
   },
@@ -105752,7 +105580,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f1411db5-c508-4782-9807-d877bf61088b",
           "price": null,
           "format": "HD"
@@ -105840,7 +105668,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:39.804Z"
+    "checkedAt": "2026-12-14T18:24:35.829Z"
   },
   {
     "id": "watchmode:350855",
@@ -105994,7 +105822,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:40.246Z",
+    "checkedAt": "2026-12-14T18:24:36.287Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:40.246Z"
   },
@@ -106124,7 +105952,7 @@
         "role": "Storyboard Artist, Key Animation, Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:40.677Z",
+    "checkedAt": "2026-12-14T18:24:36.739Z",
     "leftFreeAt": "2026-11-16T10:35:40.677Z",
     "freeSince": null
   },
@@ -106162,7 +105990,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d05acf3-1274-4a30-9629-7fc2611fcf09",
           "price": null,
           "format": "HD"
@@ -106250,7 +106078,7 @@
         "role": "Post Production Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:40.991Z"
+    "checkedAt": "2026-12-14T18:24:37.038Z"
   },
   {
     "id": "watchmode:3143348",
@@ -106285,7 +106113,7 @@
           "format": "SD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78523aff-1aee-4305-b06b-25ccb2e3749a",
           "price": null,
           "format": "HD"
@@ -106386,7 +106214,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:41.332Z"
+    "checkedAt": "2026-12-14T18:24:37.378Z"
   },
   {
     "id": "watchmode:38670",
@@ -106415,7 +106243,14 @@
     "sourceId": "38670",
     "options": {
       "free": [],
-      "stream": [],
+      "stream": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81093162",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -106481,7 +106316,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:41.672Z",
+    "checkedAt": "2026-12-14T18:24:37.720Z",
     "leftFreeAt": "2026-10-02T06:50:53.987Z",
     "freeSince": null
   },
@@ -106558,7 +106393,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:41.973Z",
+    "checkedAt": "2026-12-14T18:24:37.990Z",
     "leftFreeAt": "2026-10-02T06:50:54.431Z",
     "freeSince": null
   },
@@ -106654,7 +106489,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:42.276Z",
+    "checkedAt": "2026-12-14T18:24:38.265Z",
     "leftFreeAt": "2026-10-02T06:50:54.830Z",
     "freeSince": null
   },
@@ -106697,7 +106532,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.01789920-dbe3-46cd-8f99-83acdb6dd614",
           "price": null,
           "format": "HD"
@@ -106792,7 +106627,7 @@
         "role": "Executive Producer, Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:42.607Z"
+    "checkedAt": "2026-12-14T18:24:38.571Z"
   },
   {
     "id": "watchmode:368492",
@@ -106820,14 +106655,7 @@
     "provider": "watchmode",
     "sourceId": "368492",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/show/watch-lawless-lawyer/season-1/episode-1-online-321dfe408a70b105b841f0fbb1619413",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -106894,8 +106722,9 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:55.679Z",
-    "heldAt": "2026-11-16T10:35:42.921Z"
+    "checkedAt": "2026-12-14T18:24:38.863Z",
+    "leftFreeAt": "2026-12-14T18:24:38.863Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:389561",
@@ -107008,7 +106837,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:43.229Z"
+    "checkedAt": "2026-12-14T18:24:39.153Z"
   },
   {
     "id": "watchmode:3181391",
@@ -107036,14 +106865,7 @@
     "provider": "watchmode",
     "sourceId": "3181391",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.738c5fbc-4002-4ab0-9190-c1c51ef2cf94",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -107094,8 +106916,9 @@
         "role": "Music Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:50:56.497Z",
-    "heldAt": "2026-11-16T10:35:43.521Z"
+    "checkedAt": "2026-12-14T18:24:39.431Z",
+    "leftFreeAt": "2026-12-14T18:24:39.431Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3114757",
@@ -107230,7 +107053,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:43.949Z",
+    "checkedAt": "2026-12-14T18:24:40.155Z",
     "leftFreeAt": "2026-11-16T10:35:43.949Z",
     "freeSince": null
   },
@@ -107261,22 +107084,8 @@
     "provider": "watchmode",
     "sourceId": "319692",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b500bb79-1e8a-45e8-8a2f-42b5f754c7c3",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Anime Times Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b500bb79-1e8a-45e8-8a2f-42b5f754c7c3",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -107358,8 +107167,9 @@
         "role": "Music Producer"
       }
     ],
-    "checkedAt": "2026-10-19T08:29:13.959Z",
-    "heldAt": "2026-11-16T10:35:44.423Z"
+    "checkedAt": "2026-12-14T18:24:40.609Z",
+    "leftFreeAt": "2026-12-14T18:24:40.609Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3109494",
@@ -107393,7 +107203,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56179329-5f45-414d-a1d9-c14a69998b7d",
           "price": null,
           "format": "HD"
@@ -107476,7 +107286,7 @@
         "role": "Director Nam Ho-gyeon"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:44.803Z",
+    "checkedAt": "2026-12-14T18:24:40.979Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:35:44.803Z"
   },
@@ -107514,7 +107324,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.109b38d8-7eb2-42bf-9ccb-26a1f499aca5",
           "price": null,
           "format": "HD"
@@ -107582,7 +107392,7 @@
         "role": "Scenario Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:45.213Z"
+    "checkedAt": "2026-12-14T18:24:41.286Z"
   },
   {
     "id": "watchmode:3123264",
@@ -107679,7 +107489,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:45.516Z",
+    "checkedAt": "2026-12-14T18:24:41.565Z",
     "leftFreeAt": "2026-10-02T06:50:58.830Z",
     "freeSince": null
   },
@@ -107770,7 +107580,7 @@
         "role": "Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:45.837Z",
+    "checkedAt": "2026-12-14T18:24:41.884Z",
     "leftFreeAt": "2026-11-16T10:35:45.837Z",
     "freeSince": null
   },
@@ -107895,7 +107705,7 @@
         "role": "movie director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:46.215Z"
+    "checkedAt": "2026-12-14T18:24:42.231Z"
   },
   {
     "id": "watchmode:3126613",
@@ -107925,7 +107735,7 @@
     "options": {
       "free": [
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7566ff4f-7bcf-461d-9e3f-2a80d7877b61",
           "price": null,
           "format": "HD"
@@ -108012,7 +107822,7 @@
         "role": "Writer, Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:46.578Z"
+    "checkedAt": "2026-12-14T18:24:42.598Z"
   },
   {
     "id": "watchmode:380544",
@@ -108116,7 +107926,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:46.859Z",
+    "checkedAt": "2026-12-14T18:24:42.855Z",
     "leftFreeAt": "2026-10-02T06:51:00.497Z",
     "freeSince": null
   },
@@ -108147,22 +107957,8 @@
     "provider": "watchmode",
     "sourceId": "347792",
     "options": {
-      "free": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/gold-rush-white-water/fortune-favors-the-bold?type=EPISODE&seasonId=6",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Discovery+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58fca693-992f-476a-be63-d2fde37b983d",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -108187,8 +107983,9 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-10-02T06:51:01.230Z",
-    "heldAt": "2026-11-16T10:35:47.338Z"
+    "checkedAt": "2026-12-14T18:24:43.326Z",
+    "leftFreeAt": "2026-12-14T18:24:43.326Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3116886",
@@ -108305,7 +108102,7 @@
         "role": "Character Designer, Supervising Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:47.679Z"
+    "checkedAt": "2026-12-14T18:24:43.662Z"
   },
   {
     "id": "watchmode:345309",
@@ -108332,8 +108129,34 @@
     "provider": "watchmode",
     "sourceId": "345309",
     "options": {
-      "free": [],
-      "stream": [],
+      "free": [
+        {
+          "name": "Hotstar",
+          "url": "https://www.hotstar.com/in/1971254905",
+          "price": null,
+          "format": "HD"
+        }
+      ],
+      "stream": [
+        {
+          "name": "Sony LIV",
+          "url": "https://www.sonyliv.com/shows/school-babysitters-1790007006/episode-1-1090511022",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Crunchyroll Premium",
+          "url": "https://www.crunchyroll.com/watch/GYWE3DQMY",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Crunchyroll Premium (Via Prime) Amazon Channel",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.95882c58-4de0-4d5b-ac27-e85bb0660138",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "rent": [],
       "buy": []
     },
@@ -108411,9 +108234,9 @@
         "role": "Prop Designer, Key Animation, Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:47.982Z",
-    "leftFreeAt": "2026-10-02T06:51:02.062Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:24:43.966Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:24:43.966Z"
   },
   {
     "id": "watchmode:3186663",
@@ -108440,14 +108263,7 @@
     "provider": "watchmode",
     "sourceId": "3186663",
     "options": {
-      "free": [
-        {
-          "name": "Plex",
-          "url": "https://watch.plex.tv/show/murderous-minds-inside-serial-killers/season/1/episode/1?autoplay=1",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -108456,7 +108272,9 @@
     "trailerId": null,
     "cast": [],
     "crew": [],
-    "checkedAt": "2026-11-16T10:35:48.269Z"
+    "checkedAt": "2026-12-14T18:24:44.213Z",
+    "leftFreeAt": "2026-12-14T18:24:44.213Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:361547",
@@ -108540,7 +108358,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:35:48.586Z",
+    "checkedAt": "2026-12-14T18:24:44.533Z",
     "leftFreeAt": "2026-10-02T06:51:02.869Z",
     "freeSince": null
   },
@@ -108640,7 +108458,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:51.111Z"
+    "checkedAt": "2026-12-14T18:25:46.772Z"
   },
   {
     "id": "watchmode:325462",
@@ -108757,7 +108575,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:51.453Z",
+    "checkedAt": "2026-12-14T18:25:47.095Z",
     "leftFreeAt": "2026-11-16T10:36:51.453Z",
     "freeSince": null
   },
@@ -108801,7 +108619,7 @@
           "format": "SD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.95e5a900-616f-4bf0-95a0-027ed0089df1",
           "price": null,
           "format": "HD"
@@ -108890,7 +108708,7 @@
         "role": "Executive Director Yoon"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:51.821Z"
+    "checkedAt": "2026-12-14T18:25:47.428Z"
   },
   {
     "id": "watchmode:394661",
@@ -108993,7 +108811,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:52.121Z",
+    "checkedAt": "2026-12-14T18:25:47.693Z",
     "leftFreeAt": "2026-10-02T06:51:07.400Z",
     "freeSince": null
   },
@@ -109097,7 +108915,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:52.420Z",
+    "checkedAt": "2026-12-14T18:25:47.963Z",
     "leftFreeAt": "2026-10-02T06:51:07.804Z",
     "freeSince": null
   },
@@ -109214,7 +109032,7 @@
         "role": "Executive Producer, Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:58.465Z",
+    "checkedAt": "2026-12-14T18:25:53.835Z",
     "leftFreeAt": "2026-11-16T10:36:58.465Z",
     "freeSince": null
   },
@@ -109265,7 +109083,7 @@
         },
         {
           "name": "Sony Pictures Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7426c5b2-5b14-45c0-a200-53ea243ae7b1",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1aaf8d2a-b887-463d-8f33-045f3fd91030",
           "price": null,
           "format": "HD"
         }
@@ -109351,7 +109169,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:53.960Z",
+    "checkedAt": "2026-12-14T18:25:49.530Z",
     "leftFreeAt": "2026-11-16T10:36:53.960Z",
     "freeSince": null
   },
@@ -109379,7 +109197,20 @@
     "provider": "watchmode",
     "sourceId": "362112",
     "options": {
-      "free": [],
+      "free": [
+        {
+          "name": "Amazon MX Player",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.95c53914-8056-4466-a660-b33ae67a1cf9",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.95c53914-8056-4466-a660-b33ae67a1cf9",
+          "price": null,
+          "format": "HD"
+        }
+      ],
       "stream": [],
       "rent": [],
       "buy": []
@@ -109446,9 +109277,9 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:54.327Z",
-    "leftFreeAt": "2026-10-02T06:51:09.244Z",
-    "freeSince": null
+    "checkedAt": "2026-12-14T18:25:49.937Z",
+    "leftFreeAt": null,
+    "freeSince": "2026-12-14T18:25:49.937Z"
   },
   {
     "id": "watchmode:3173137",
@@ -109503,7 +109334,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:36:54.678Z",
+    "checkedAt": "2026-12-14T18:25:50.290Z",
     "leftFreeAt": "2026-10-02T06:51:09.667Z",
     "freeSince": null
   },
@@ -109532,14 +109363,7 @@
     "provider": "watchmode",
     "sourceId": "3119901",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ab62b712-b315-417a-b429-02d7ed331090",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -109614,8 +109438,9 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:10.376Z",
-    "heldAt": "2026-11-16T10:36:54.991Z"
+    "checkedAt": "2026-12-14T18:25:50.574Z",
+    "leftFreeAt": "2026-12-14T18:25:50.574Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:314750",
@@ -109650,7 +109475,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b1e4da14-f20b-4275-89f7-9a2675440487",
           "price": null,
           "format": "HD"
@@ -109718,7 +109543,7 @@
         "role": "Director, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:55.284Z"
+    "checkedAt": "2026-12-14T18:25:50.845Z"
   },
   {
     "id": "watchmode:3157434",
@@ -109798,7 +109623,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:36:55.577Z"
+    "checkedAt": "2026-12-14T18:25:51.108Z"
   },
   {
     "id": "watchmode:3176053",
@@ -109860,7 +109685,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:36:58.778Z",
+    "checkedAt": "2026-12-14T18:25:54.125Z",
     "leftFreeAt": "2026-10-02T06:51:15.958Z",
     "freeSince": null
   },
@@ -109898,7 +109723,7 @@
         },
         {
           "name": "Zee5",
-          "url": "https://www.zee5.com/tvshows/details/descendants-of-the-sun/0-6-327/descendants-of-the-sun/0-1-86832",
+          "url": "https://www.zee5.com/tv-shows/details/descendants-of-the-sun/0-6-327/episode-1/0-1-86832",
           "price": null,
           "format": "SD"
         }
@@ -109992,7 +109817,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:59.219Z"
+    "checkedAt": "2026-12-14T18:25:54.451Z"
   },
   {
     "id": "watchmode:364905",
@@ -110024,7 +109849,7 @@
       "stream": [
         {
           "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/G69VEKNVY",
+          "url": "https://www.crunchyroll.com/watch/G4VUQ1G7E",
           "price": null,
           "format": "HD"
         },
@@ -110036,7 +109861,7 @@
         },
         {
           "name": "Anime Times Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8b808c8b-295f-4cf4-936b-5073869d75a5",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3762a29e-2d71-4e95-9a85-b3001c260cfc",
           "price": null,
           "format": "HD"
         },
@@ -110128,7 +109953,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:36:59.674Z",
+    "checkedAt": "2026-12-14T18:25:54.939Z",
     "leftFreeAt": "2026-11-16T10:36:59.674Z",
     "freeSince": null
   },
@@ -110156,14 +109981,7 @@
     "provider": "watchmode",
     "sourceId": "3120893",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5b2a6da3-b46c-4ad0-af00-994d5d22ebe2",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -110246,8 +110064,9 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:20.067Z",
-    "heldAt": "2026-11-16T10:37:01.633Z"
+    "checkedAt": "2026-12-14T18:25:56.646Z",
+    "leftFreeAt": "2026-12-14T18:25:56.646Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:39274",
@@ -110276,14 +110095,7 @@
     "sourceId": "39274",
     "options": {
       "free": [],
-      "stream": [
-        {
-          "name": "Lionsgate+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2e0dcd65-0c20-4d4d-a8c2-f1f10043d0b7",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -110365,7 +110177,7 @@
         "role": "Writer, Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:02.213Z",
+    "checkedAt": "2026-12-14T18:25:57.164Z",
     "leftFreeAt": "2026-11-16T10:37:02.213Z",
     "freeSince": null
   },
@@ -110421,7 +110233,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:02.585Z"
+    "checkedAt": "2026-12-14T18:25:57.471Z"
   },
   {
     "id": "watchmode:383319",
@@ -110529,7 +110341,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:02.950Z"
+    "checkedAt": "2026-12-14T18:25:57.798Z"
   },
   {
     "id": "watchmode:362636",
@@ -110563,7 +110375,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1fac87a5-8aa4-4b3f-b342-5cda1aa531f7",
           "price": null,
           "format": "HD"
@@ -110647,7 +110459,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:03.302Z",
+    "checkedAt": "2026-12-14T18:25:58.131Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:03.302Z"
   },
@@ -110685,7 +110497,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80b9e9df-1268-426b-9bed-128e92a74544",
           "price": null,
           "format": "HD"
@@ -110798,7 +110610,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:03.887Z"
+    "checkedAt": "2026-12-14T18:25:58.695Z"
   },
   {
     "id": "watchmode:312319",
@@ -110827,14 +110639,7 @@
     "provider": "watchmode",
     "sourceId": "312319",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9d2639ee-429c-4da4-b410-b0e6b88e13f8",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -110897,8 +110702,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:23.061Z",
-    "heldAt": "2026-11-16T10:37:04.258Z"
+    "checkedAt": "2026-12-14T18:25:59.039Z",
+    "leftFreeAt": "2026-12-14T18:25:59.039Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:39814",
@@ -111016,7 +110822,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:04.583Z",
+    "checkedAt": "2026-12-14T18:25:59.370Z",
     "leftFreeAt": "2026-11-16T10:37:04.583Z",
     "freeSince": null
   },
@@ -111053,7 +110859,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b388479d-a033-4a4a-a31a-d34d8efc0cfe",
           "price": null,
           "format": "HD"
@@ -111138,7 +110944,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:04.946Z"
+    "checkedAt": "2026-12-14T18:25:59.730Z"
   },
   {
     "id": "watchmode:3165657",
@@ -111202,7 +111008,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:05.527Z"
+    "checkedAt": "2026-12-14T18:26:00.057Z"
   },
   {
     "id": "watchmode:3165745",
@@ -111228,22 +111034,8 @@
     "provider": "watchmode",
     "sourceId": "3165745",
     "options": {
-      "free": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/dr-jeff-rocky-mountain-vet/nine-lives?type=EPISODE&seasonId=2",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Discovery+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a714f485-6f04-4f68-8f0f-e11a15e3b0a3",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -111256,8 +111048,9 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-10-02T06:51:25.392Z",
-    "heldAt": "2026-11-16T10:37:06.035Z"
+    "checkedAt": "2026-12-14T18:26:00.538Z",
+    "leftFreeAt": "2026-12-14T18:26:00.538Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3104141",
@@ -111344,7 +111137,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:06.331Z",
+    "checkedAt": "2026-12-14T18:26:00.804Z",
     "leftFreeAt": "2026-10-02T06:51:26.009Z",
     "freeSince": null
   },
@@ -111387,7 +111180,7 @@
           "format": "SD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93636c79-d3e3-4fef-a3b6-c9c41d69fa81",
           "price": null,
           "format": "HD"
@@ -111506,7 +111299,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:07.045Z"
+    "checkedAt": "2026-12-14T18:26:01.534Z"
   },
   {
     "id": "watchmode:387728",
@@ -111543,7 +111336,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb04fec-32c1-3606-256c-d31844c720df",
           "price": null,
           "format": "HD"
@@ -111619,7 +111412,7 @@
         "role": "Screenplay"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:07.351Z"
+    "checkedAt": "2026-12-14T18:26:01.857Z"
   },
   {
     "id": "watchmode:543166",
@@ -111742,7 +111535,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:07.647Z"
+    "checkedAt": "2026-12-14T18:26:02.139Z"
   },
   {
     "id": "watchmode:3127690",
@@ -111840,7 +111633,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:07.946Z",
+    "checkedAt": "2026-12-14T18:26:02.444Z",
     "leftFreeAt": "2026-10-02T06:51:28.391Z",
     "freeSince": null
   },
@@ -111869,22 +111662,8 @@
     "provider": "watchmode",
     "sourceId": "3143724",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.da6b6971-06f1-4224-8c9a-6ecd083899b0",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/80188348",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -111962,8 +111741,9 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:28.824Z",
-    "heldAt": "2026-11-16T10:37:08.261Z"
+    "checkedAt": "2026-12-14T18:26:02.770Z",
+    "leftFreeAt": "2026-12-14T18:26:02.770Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:342965",
@@ -112005,7 +111785,7 @@
           "format": "SD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1fed6c73-e34e-48d8-8144-baf07a34e56e",
           "price": null,
           "format": "HD"
@@ -112118,7 +111898,7 @@
         "role": "Assistant Director, Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:08.895Z"
+    "checkedAt": "2026-12-14T18:26:03.616Z"
   },
   {
     "id": "watchmode:313832",
@@ -112225,7 +112005,7 @@
         "role": "Producer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:09.296Z",
+    "checkedAt": "2026-12-14T18:26:04.309Z",
     "leftFreeAt": "2026-10-02T06:51:30.053Z",
     "freeSince": null
   },
@@ -112291,7 +112071,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:09.593Z",
+    "checkedAt": "2026-12-14T18:26:04.586Z",
     "leftFreeAt": "2026-10-02T06:51:30.534Z",
     "freeSince": null
   },
@@ -112359,7 +112139,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:10.079Z"
+    "checkedAt": "2026-12-14T18:26:05.025Z"
   },
   {
     "id": "watchmode:3104048",
@@ -112384,14 +112164,7 @@
     "provider": "watchmode",
     "sourceId": "3104048",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e6c1c843-83e9-4735-865e-e54432433b4f",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -112474,8 +112247,9 @@
         "role": "Executive Producer, Writer, Creator"
       }
     ],
-    "checkedAt": "2026-10-19T08:29:39.216Z",
-    "heldAt": "2026-11-16T10:37:10.688Z"
+    "checkedAt": "2026-12-14T18:26:05.631Z",
+    "leftFreeAt": "2026-12-14T18:26:05.631Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:39478",
@@ -112507,7 +112281,7 @@
       "free": [
         {
           "name": "Amazon MX Player",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ab61ee1d-2c4d-43c6-98fc-f5f176242056",
+          "url": "https://www.mxplayer.in/show/watch-assassination-classroom/season-1/assassination-classroom-ep-1-online-736613b1ffdc4748686847b8a35ce93b",
           "price": null,
           "format": "HD"
         },
@@ -112518,7 +112292,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64287774-8d57-454a-8efa-84859a39617d",
           "price": null,
           "format": "HD"
@@ -112529,23 +112303,17 @@
           "name": "Netflix",
           "url": "https://www.netflix.com/title/80045948",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         },
         {
           "name": "Crunchyroll Premium",
           "url": "https://www.crunchyroll.com/watch/G14UVQ40K",
           "price": null,
-          "format": "SD"
+          "format": "HD"
         },
         {
           "name": "Crunchyroll Premium (Via Prime) Amazon Channel",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd41bf1f-3148-41f6-b11e-e9af24f5074a",
-          "price": null,
-          "format": "SD"
-        },
-        {
-          "name": "Sony LIV",
-          "url": "https://www.sonyliv.com/shows/assassination-classroom-1790007468/summer-festival-time-1090510637",
           "price": null,
           "format": "HD"
         }
@@ -112631,7 +112399,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:24.650Z"
+    "checkedAt": "2026-12-14T18:26:19.567Z"
   },
   {
     "id": "watchmode:339432",
@@ -112660,21 +112428,8 @@
     "provider": "watchmode",
     "sourceId": "339432",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1138058b-6e7d-4e79-9d93-7e5a748b506f",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/expedition-unknown/mystery-ruins-of-the-stone-age?type=EPISODE&seasonId=10",
-          "price": null,
-          "format": "HD"
-        },
         {
           "name": "Discovery+ (Via Amazon Prime)",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a3a9eaae-f024-4fd2-b1a3-37bbeadff454",
@@ -112731,7 +112486,9 @@
         "role": "Co-Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:11.275Z"
+    "checkedAt": "2026-12-14T18:26:06.404Z",
+    "leftFreeAt": "2026-12-14T18:26:06.404Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:363794",
@@ -112773,7 +112530,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bd58e176-1386-431f-aa71-282609fd5458",
           "price": null,
           "format": "HD"
@@ -112860,7 +112617,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:11.594Z"
+    "checkedAt": "2026-12-14T18:26:06.693Z"
   },
   {
     "id": "watchmode:3180142",
@@ -112899,7 +112656,7 @@
     "trailerId": null,
     "cast": [],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:11.963Z"
+    "checkedAt": "2026-12-14T18:26:07.032Z"
   },
   {
     "id": "watchmode:351194",
@@ -113019,7 +112776,7 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:13.680Z"
+    "checkedAt": "2026-12-14T18:26:08.697Z"
   },
   {
     "id": "watchmode:3186178",
@@ -113078,7 +112835,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:14.009Z"
+    "checkedAt": "2026-12-14T18:26:09.000Z"
   },
   {
     "id": "watchmode:514574",
@@ -113109,13 +112866,13 @@
     "options": {
       "free": [
         {
-          "name": "Amazon Freevee",
+          "name": "Amazon MX Player",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f68e7e5-20ea-4408-b79f-798ca12cc377",
           "price": null,
           "format": "HD"
         },
         {
-          "name": "Amazon MX Player",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f68e7e5-20ea-4408-b79f-798ca12cc377",
           "price": null,
           "format": "HD"
@@ -113208,7 +112965,7 @@
         "role": "Broadcasting writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:14.387Z",
+    "checkedAt": "2026-12-14T18:26:09.384Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:14.387Z"
   },
@@ -113346,7 +113103,7 @@
         "role": "Compositing Artist, 3D Animator, Assistant Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:14.699Z",
+    "checkedAt": "2026-12-14T18:26:09.704Z",
     "leftFreeAt": "2026-11-16T10:37:14.699Z",
     "freeSince": null
   },
@@ -113385,19 +113142,13 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f75748b-eca8-40ec-87f7-e98f49e4e67b",
           "price": null,
           "format": "HD"
         }
       ],
       "stream": [
-        {
-          "name": "Sony LIV",
-          "url": "https://www.sonyliv.com/shows/your-lie-in-april-1790007188/monotone-colorful-1090519582",
-          "price": null,
-          "format": "HD"
-        },
         {
           "name": "Crunchyroll Premium",
           "url": "https://www.crunchyroll.com/watch/GR2P14JJR",
@@ -113492,7 +113243,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:15.111Z"
+    "checkedAt": "2026-12-14T18:26:10.137Z"
   },
   {
     "id": "watchmode:391079",
@@ -113617,7 +113368,7 @@
         "role": "Director, Storyboard Artist"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:15.509Z",
+    "checkedAt": "2026-12-14T18:26:10.584Z",
     "leftFreeAt": "2026-11-16T10:37:15.509Z",
     "freeSince": null
   },
@@ -113666,7 +113417,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:15.845Z"
+    "checkedAt": "2026-12-14T18:26:10.898Z"
   },
   {
     "id": "watchmode:346685",
@@ -113693,28 +113444,8 @@
     "provider": "watchmode",
     "sourceId": "346685",
     "options": {
-      "free": [
-        {
-          "name": "Prime Video",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.146f80bc-5c90-4c74-b554-7dab552b47eb",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Discovery+",
-          "url": "https://www.discoveryplus.in/videos/ghost-asylum/peoria-state-hospital?type=EPISODE&seasonId=3",
-          "price": null,
-          "format": "HD"
-        },
-        {
-          "name": "Discovery+ (Via Amazon Prime)",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cc37571-7ee5-4722-a27a-a2ede6d84722",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -113764,8 +113495,9 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:40.900Z",
-    "heldAt": "2026-11-16T10:37:16.150Z"
+    "checkedAt": "2026-12-14T18:26:11.169Z",
+    "leftFreeAt": "2026-12-14T18:26:11.169Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3153983",
@@ -113859,7 +113591,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:16.519Z",
+    "checkedAt": "2026-12-14T18:26:11.431Z",
     "leftFreeAt": "2026-10-02T06:51:41.418Z",
     "freeSince": null
   },
@@ -113945,7 +113677,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:16.829Z"
+    "checkedAt": "2026-12-14T18:26:11.722Z"
   },
   {
     "id": "watchmode:3117705",
@@ -114062,7 +113794,7 @@
         "role": "Director of Photography"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:17.165Z",
+    "checkedAt": "2026-12-14T18:26:12.050Z",
     "leftFreeAt": "2026-10-02T06:51:42.347Z",
     "freeSince": null
   },
@@ -114195,7 +113927,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:17.625Z",
+    "checkedAt": "2026-12-14T18:26:12.481Z",
     "leftFreeAt": "2026-11-16T10:37:17.625Z",
     "freeSince": null
   },
@@ -114224,22 +113956,8 @@
     "provider": "watchmode",
     "sourceId": "341114",
     "options": {
-      "free": [
-        {
-          "name": "Amazon MX Player",
-          "url": "https://www.mxplayer.in/show/watch-you-are-my-destiny/season-1/you-are-my-destiny-ep-1-online-02f2392d20aeb1e96c20d6e0a52c1cd8",
-          "price": null,
-          "format": "HD"
-        }
-      ],
-      "stream": [
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/title/80029197",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
+      "stream": [],
       "rent": [],
       "buy": []
     },
@@ -114305,8 +114023,9 @@
         "role": "Writer, Creator"
       }
     ],
-    "checkedAt": "2026-10-02T06:51:43.313Z",
-    "heldAt": "2026-11-16T10:37:17.954Z"
+    "checkedAt": "2026-12-14T18:26:12.788Z",
+    "leftFreeAt": "2026-12-14T18:26:12.788Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:3292485",
@@ -114398,7 +114117,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:18.281Z"
+    "checkedAt": "2026-12-14T18:26:13.101Z"
   },
   {
     "id": "watchmode:3167868",
@@ -114468,7 +114187,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:18.572Z"
+    "checkedAt": "2026-12-14T18:26:13.862Z"
   },
   {
     "id": "watchmode:3130164",
@@ -114587,7 +114306,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:32.598Z",
+    "checkedAt": "2026-12-14T18:26:27.306Z",
     "leftFreeAt": "2026-11-16T10:37:32.598Z",
     "freeSince": null
   },
@@ -114720,7 +114439,7 @@
         "role": "Animation Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:19.150Z",
+    "checkedAt": "2026-12-14T18:26:14.454Z",
     "leftFreeAt": "2026-10-02T06:51:44.526Z",
     "freeSince": null
   },
@@ -114752,12 +114471,6 @@
     "options": {
       "free": [
         {
-          "name": "Amazon Freevee",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98ac18a6-217c-2b3a-acfd-02b346b1e5d8",
-          "price": null,
-          "format": "HD"
-        },
-        {
           "name": "Hotstar",
           "url": "https://www.hotstar.com/in/1271498330",
           "price": null,
@@ -114768,15 +114481,15 @@
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98ac18a6-217c-2b3a-acfd-02b346b1e5d8",
           "price": null,
           "format": "HD"
+        },
+        {
+          "name": "Prime Video Free with Ads",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98ac18a6-217c-2b3a-acfd-02b346b1e5d8",
+          "price": null,
+          "format": "HD"
         }
       ],
       "stream": [
-        {
-          "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/GE00111979THTH",
-          "price": null,
-          "format": "HD"
-        },
         {
           "name": "Netflix",
           "url": "https://www.netflix.com/title/80090673",
@@ -114784,14 +114497,20 @@
           "format": "HD"
         },
         {
-          "name": "Sony LIV",
-          "url": "https://www.sonyliv.com/shows/haikyu-1790007041/the-end-and-the-beginning-1090513697",
+          "name": "Crunchyroll Premium",
+          "url": "https://www.crunchyroll.com/watch/GE00112711THTH",
           "price": null,
           "format": "HD"
         },
         {
           "name": "Crunchyroll Premium (Via Prime) Amazon Channel",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b624d503-15cf-4572-8b0a-759825c3c322",
+          "price": null,
+          "format": "HD"
+        },
+        {
+          "name": "Sony LIV",
+          "url": "https://www.sonyliv.com/shows/haikyu-1790007041/the-end-and-the-beginning-1090513697",
           "price": null,
           "format": "HD"
         },
@@ -114883,7 +114602,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:20.248Z"
+    "checkedAt": "2026-12-14T18:26:15.286Z"
   },
   {
     "id": "watchmode:316904",
@@ -114984,7 +114703,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:20.541Z"
+    "checkedAt": "2026-12-14T18:26:15.554Z"
   },
   {
     "id": "watchmode:337415",
@@ -115073,7 +114792,7 @@
         "role": "Writer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:20.842Z"
+    "checkedAt": "2026-12-14T18:26:15.830Z"
   },
   {
     "id": "watchmode:51243",
@@ -115099,14 +114818,7 @@
     "provider": "watchmode",
     "sourceId": "51243",
     "options": {
-      "free": [
-        {
-          "name": "Plex",
-          "url": "https://watch.plex.tv/show/amber/season/1/episode/1?autoplay=1",
-          "price": null,
-          "format": "HD"
-        }
-      ],
+      "free": [],
       "stream": [],
       "rent": [],
       "buy": []
@@ -115177,7 +114889,9 @@
         "role": "Consulting Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:21.135Z"
+    "checkedAt": "2026-12-14T18:26:16.082Z",
+    "leftFreeAt": "2026-12-14T18:26:16.082Z",
+    "freeSince": null
   },
   {
     "id": "watchmode:32009",
@@ -115270,7 +114984,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:22.349Z"
+    "checkedAt": "2026-12-14T18:26:17.268Z"
   },
   {
     "id": "watchmode:385980",
@@ -115314,13 +115028,13 @@
         },
         {
           "name": "Crunchyroll Premium",
-          "url": "https://www.crunchyroll.com/watch/G50UZ4X2J",
+          "url": "https://www.crunchyroll.com/watch/G2XU0345E",
           "price": null,
           "format": "HD"
         },
         {
           "name": "Anime Times Amazon Channel",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56508acb-7326-4a65-bd38-c64625b68764",
+          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6a9f75f-41ff-bc3d-e443-c89d81cc9eba",
           "price": null,
           "format": "HD"
         }
@@ -115406,7 +115120,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:22.718Z",
+    "checkedAt": "2026-12-14T18:26:17.618Z",
     "leftFreeAt": "2026-10-02T06:51:48.139Z",
     "freeSince": null
   },
@@ -115449,7 +115163,7 @@
           "format": "HD"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e1d1b6c3-00bd-4528-b930-61bb86938326",
           "price": null,
           "format": "HD"
@@ -115550,7 +115264,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:25.036Z"
+    "checkedAt": "2026-12-14T18:26:19.959Z"
   },
   {
     "id": "watchmode:33923",
@@ -115667,7 +115381,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:25.770Z"
+    "checkedAt": "2026-12-14T18:26:20.753Z"
   },
   {
     "id": "watchmode:374420",
@@ -115765,7 +115479,7 @@
       }
     ],
     "crew": [],
-    "checkedAt": "2026-11-16T10:37:26.115Z"
+    "checkedAt": "2026-12-14T18:26:21.065Z"
   },
   {
     "id": "watchmode:326845",
@@ -115851,7 +115565,7 @@
         "role": "Casting Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:26.421Z",
+    "checkedAt": "2026-12-14T18:26:21.392Z",
     "leftFreeAt": "2026-10-02T06:51:52.898Z",
     "freeSince": null
   },
@@ -115983,7 +115697,7 @@
         "role": "Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:27.524Z"
+    "checkedAt": "2026-12-14T18:26:22.469Z"
   },
   {
     "id": "watchmode:327731",
@@ -116091,7 +115805,7 @@
         "role": "Director"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:27.864Z",
+    "checkedAt": "2026-12-14T18:26:22.812Z",
     "leftFreeAt": "2026-10-02T06:51:54.639Z",
     "freeSince": null
   },
@@ -116203,7 +115917,7 @@
         "role": "Executive Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:29.074Z",
+    "checkedAt": "2026-12-14T18:26:24.060Z",
     "leftFreeAt": "2026-11-16T10:37:29.074Z",
     "freeSince": null
   },
@@ -116323,7 +116037,7 @@
         "role": "Co-Producer, Producer, Post Producer"
       }
     ],
-    "checkedAt": "2026-11-16T10:37:29.416Z",
+    "checkedAt": "2026-12-14T18:26:24.374Z",
     "leftFreeAt": null,
     "freeSince": "2026-11-16T10:37:29.416Z"
   },
@@ -120784,7 +120498,7 @@
     },
     "updatedAt": "2026-10-02T07:30:32.765Z",
     "trailerId": "5Z8oBbmkgXo",
-    "checkedAt": "2026-11-23T11:42:07.337Z"
+    "checkedAt": "2026-12-14T18:28:27.829Z"
   },
   {
     "id": "watchmode:3316898",
@@ -120824,7 +120538,7 @@
     },
     "updatedAt": "2026-10-02T07:30:33.687Z",
     "trailerId": "k_P_O1zAVug",
-    "checkedAt": "2026-11-23T11:42:07.650Z"
+    "checkedAt": "2026-12-14T18:28:28.536Z"
   },
   {
     "id": "watchmode:11027644",
@@ -120864,7 +120578,7 @@
     },
     "updatedAt": "2026-10-02T07:30:35.226Z",
     "trailerId": "lmRdcdz7WjU",
-    "checkedAt": "2026-11-23T11:42:07.938Z"
+    "checkedAt": "2026-12-14T18:28:28.805Z"
   },
   {
     "id": "watchmode:11001943",
@@ -120905,7 +120619,7 @@
     },
     "updatedAt": "2026-10-02T07:30:36.153Z",
     "trailerId": "B3tR6qQjbgI",
-    "checkedAt": "2026-11-23T11:42:08.230Z"
+    "checkedAt": "2026-12-14T18:28:29.076Z"
   },
   {
     "id": "watchmode:3284517",
@@ -120945,7 +120659,7 @@
     },
     "updatedAt": "2026-10-02T07:30:37.865Z",
     "trailerId": "W8jMEXwErvk",
-    "checkedAt": "2026-11-23T11:42:08.542Z"
+    "checkedAt": "2026-12-14T18:28:29.404Z"
   },
   {
     "id": "watchmode:3260198",
@@ -120987,7 +120701,7 @@
     },
     "updatedAt": "2026-10-02T07:30:38.603Z",
     "trailerId": "WPPcfRd-JzE",
-    "checkedAt": "2026-11-23T11:42:08.848Z"
+    "checkedAt": "2026-12-14T18:28:29.698Z"
   },
   {
     "id": "watchmode:3263663",
@@ -121027,7 +120741,7 @@
     },
     "updatedAt": "2026-10-02T07:30:39.995Z",
     "trailerId": "kGVuOT6h11c",
-    "checkedAt": "2026-11-23T11:42:09.151Z"
+    "checkedAt": "2026-12-14T18:28:30.007Z"
   },
   {
     "id": "watchmode:11042837",
@@ -121067,7 +120781,7 @@
     },
     "updatedAt": "2026-10-02T07:30:40.753Z",
     "trailerId": "xwdamnfS6IM",
-    "checkedAt": "2026-11-23T11:42:09.434Z"
+    "checkedAt": "2026-12-14T18:28:30.276Z"
   },
   {
     "id": "watchmode:3222167",
@@ -121112,7 +120826,7 @@
     },
     "updatedAt": "2026-10-02T07:30:41.980Z",
     "trailerId": "fIKFnzIcfcA",
-    "checkedAt": "2026-11-23T11:42:09.782Z"
+    "checkedAt": "2026-12-14T18:28:30.653Z"
   },
   {
     "id": "watchmode:3312118",
@@ -121151,7 +120865,7 @@
     },
     "updatedAt": "2026-10-02T07:30:42.906Z",
     "trailerId": "xEMniH7jzs4",
-    "checkedAt": "2026-11-23T11:42:10.080Z"
+    "checkedAt": "2026-12-14T18:28:30.914Z"
   },
   {
     "id": "watchmode:11018528",
@@ -121190,7 +120904,7 @@
     },
     "updatedAt": "2026-10-02T07:30:44.305Z",
     "trailerId": "PuNATO-6a9U",
-    "checkedAt": "2026-11-23T11:42:10.366Z"
+    "checkedAt": "2026-12-14T18:28:31.178Z"
   },
   {
     "id": "watchmode:1988486",
@@ -121230,7 +120944,7 @@
     },
     "updatedAt": "2026-10-02T07:30:44.806Z",
     "trailerId": "w7kGLfBUYzw",
-    "checkedAt": "2026-11-23T11:42:10.648Z"
+    "checkedAt": "2026-12-14T18:28:31.512Z"
   },
   {
     "id": "watchmode:3278782",
@@ -121271,7 +120985,7 @@
     },
     "updatedAt": "2026-10-02T07:30:45.976Z",
     "trailerId": "gYTzF1vna40",
-    "checkedAt": "2026-11-23T11:42:10.957Z"
+    "checkedAt": "2026-12-14T18:28:31.827Z"
   },
   {
     "id": "watchmode:3317324",
@@ -121306,7 +121020,7 @@
           "format": "4K"
         },
         {
-          "name": "Amazon Freevee",
+          "name": "Prime Video Free with Ads",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.41024f6d-5db3-40f6-b623-b1167c3b49d1",
           "price": null,
           "format": "4K"
@@ -121325,7 +121039,7 @@
     },
     "updatedAt": "2026-10-02T07:30:47.375Z",
     "trailerId": "0o1BC2Cavxc",
-    "checkedAt": "2026-11-23T11:42:11.245Z"
+    "checkedAt": "2026-12-14T18:28:32.081Z"
   },
   {
     "id": "watchmode:3238586",
@@ -121368,7 +121082,7 @@
     },
     "updatedAt": "2026-10-02T07:31:14.564Z",
     "trailerId": "e4R4guZS0WU",
-    "checkedAt": "2026-11-23T11:42:11.565Z"
+    "checkedAt": "2026-12-14T18:28:32.404Z"
   },
   {
     "id": "watchmode:3316437",
@@ -121407,7 +121121,7 @@
     },
     "updatedAt": "2026-10-02T07:31:15.355Z",
     "trailerId": "JgAzXJo-q6g",
-    "checkedAt": "2026-11-23T11:42:11.849Z",
+    "checkedAt": "2026-12-14T18:28:32.666Z",
     "freeSince": "2026-10-26T08:27:32.601Z",
     "leftFreeAt": null
   },
@@ -121448,7 +121162,7 @@
     },
     "updatedAt": "2026-10-02T07:31:16.695Z",
     "trailerId": "5HkDfG5BhCU",
-    "checkedAt": "2026-11-23T11:42:12.167Z"
+    "checkedAt": "2026-12-14T18:28:32.981Z"
   },
   {
     "id": "watchmode:555809",
@@ -121488,7 +121202,7 @@
     },
     "updatedAt": "2026-10-02T07:31:17.892Z",
     "trailerId": "GIIu90DJQ1c",
-    "checkedAt": "2026-11-23T11:42:12.455Z"
+    "checkedAt": "2026-12-14T18:28:33.255Z"
   },
   {
     "id": "watchmode:3292502",
@@ -121527,7 +121241,7 @@
     },
     "updatedAt": "2026-10-02T07:31:19.013Z",
     "trailerId": "69auJ1F1EsE",
-    "checkedAt": "2026-11-23T11:42:12.763Z"
+    "checkedAt": "2026-12-14T18:28:33.595Z"
   },
   {
     "id": "watchmode:3279397",
@@ -121567,7 +121281,7 @@
     },
     "updatedAt": "2026-10-02T07:31:19.533Z",
     "trailerId": "Xs5qsfqp-tA",
-    "checkedAt": "2026-11-23T11:42:13.081Z"
+    "checkedAt": "2026-12-14T18:28:33.909Z"
   },
   {
     "id": "watchmode:3317470",
@@ -121605,7 +121319,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:31:20.383Z",
-    "checkedAt": "2026-11-23T11:42:13.358Z"
+    "checkedAt": "2026-12-14T18:28:34.158Z"
   },
   {
     "id": "watchmode:3230085",
@@ -121653,7 +121367,7 @@
     },
     "updatedAt": "2026-10-02T07:31:20.911Z",
     "trailerId": "M8nHySkLb64",
-    "checkedAt": "2026-11-23T11:42:13.677Z"
+    "checkedAt": "2026-12-14T18:28:34.521Z"
   },
   {
     "id": "watchmode:3293799",
@@ -121693,7 +121407,7 @@
     },
     "updatedAt": "2026-10-02T07:31:21.743Z",
     "trailerId": "utE1mDVY0cA",
-    "checkedAt": "2026-11-23T11:42:13.995Z"
+    "checkedAt": "2026-12-14T18:28:34.826Z"
   },
   {
     "id": "watchmode:11229377",
@@ -121732,7 +121446,7 @@
     },
     "updatedAt": "2026-10-02T07:31:22.487Z",
     "trailerId": "Txk5C-452ak",
-    "checkedAt": "2026-11-23T11:42:14.299Z"
+    "checkedAt": "2026-12-14T18:28:35.093Z"
   },
   {
     "id": "watchmode:11023491",
@@ -121773,7 +121487,7 @@
     },
     "updatedAt": "2026-10-02T07:31:23.147Z",
     "trailerId": "VylsOZBYxQA",
-    "checkedAt": "2026-11-23T11:42:14.584Z"
+    "checkedAt": "2026-12-14T18:28:35.354Z"
   },
   {
     "id": "watchmode:11229381",
@@ -121813,7 +121527,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:31:23.672Z",
-    "checkedAt": "2026-11-23T11:42:14.856Z"
+    "checkedAt": "2026-12-14T18:28:35.599Z"
   },
   {
     "id": "watchmode:3316982",
@@ -121854,7 +121568,7 @@
     },
     "updatedAt": "2026-10-02T07:31:24.171Z",
     "trailerId": "YjDjaZ5-Ie4",
-    "checkedAt": "2026-11-23T11:42:15.154Z"
+    "checkedAt": "2026-12-14T18:28:35.881Z"
   },
   {
     "id": "watchmode:3315956",
@@ -121893,7 +121607,7 @@
     },
     "updatedAt": "2026-10-02T07:31:24.914Z",
     "trailerId": "OaOYc2J_E_U",
-    "checkedAt": "2026-11-23T11:42:15.460Z"
+    "checkedAt": "2026-12-14T18:28:36.178Z"
   },
   {
     "id": "watchmode:1882684",
@@ -121933,7 +121647,7 @@
     },
     "updatedAt": "2026-10-02T07:31:26.524Z",
     "trailerId": "zz4rsZLcauY",
-    "checkedAt": "2026-11-23T11:42:15.751Z"
+    "checkedAt": "2026-12-14T18:28:36.449Z"
   },
   {
     "id": "watchmode:1860481",
@@ -121973,7 +121687,7 @@
       "buy": []
     },
     "updatedAt": "2026-10-02T07:31:27.328Z",
-    "checkedAt": "2026-11-23T11:42:16.035Z"
+    "checkedAt": "2026-12-14T18:28:36.707Z"
   },
   {
     "id": "watchmode:1718191",
@@ -122019,7 +121733,7 @@
     },
     "updatedAt": "2026-10-02T07:31:27.844Z",
     "trailerId": "om5Un9X720M",
-    "checkedAt": "2026-11-23T11:42:16.330Z"
+    "checkedAt": "2026-12-14T18:28:36.974Z"
   },
   {
     "id": "watchmode:3316481",
@@ -122058,7 +121772,7 @@
     },
     "updatedAt": "2026-10-02T07:31:28.348Z",
     "trailerId": "1epklvnxATo",
-    "checkedAt": "2026-11-23T11:42:16.613Z"
+    "checkedAt": "2026-12-14T18:28:37.230Z"
   },
   {
     "id": "watchmode:555829",
@@ -122098,7 +121812,7 @@
     },
     "updatedAt": "2026-10-02T07:31:29.284Z",
     "trailerId": "XUePlCSexlE",
-    "checkedAt": "2026-11-23T11:42:16.906Z"
+    "checkedAt": "2026-12-14T18:28:37.502Z"
   },
   {
     "id": "watchmode:11228054",
@@ -122137,7 +121851,7 @@
     },
     "updatedAt": "2026-10-02T07:31:29.906Z",
     "trailerId": "OCZg5l9BfRg",
-    "checkedAt": "2026-11-23T11:42:17.214Z"
+    "checkedAt": "2026-12-14T18:28:37.769Z"
   },
   {
     "id": "watchmode:11114740",
@@ -122177,7 +121891,7 @@
     },
     "updatedAt": "2026-10-02T07:31:32.533Z",
     "trailerId": "XXzW4rjidqg",
-    "checkedAt": "2026-11-23T11:42:17.496Z"
+    "checkedAt": "2026-12-14T18:28:38.023Z"
   },
   {
     "id": "watchmode:3316685",
@@ -122217,7 +121931,7 @@
     },
     "updatedAt": "2026-10-02T07:31:33.986Z",
     "trailerId": "8wgC1XVGolE",
-    "checkedAt": "2026-11-23T11:42:17.790Z"
+    "checkedAt": "2026-12-14T18:28:38.298Z"
   },
   {
     "id": "watchmode:3312633",
@@ -122256,7 +121970,7 @@
     },
     "updatedAt": "2026-10-02T07:31:35.742Z",
     "trailerId": "8nSAV8097Vg",
-    "checkedAt": "2026-11-23T11:42:18.090Z"
+    "checkedAt": "2026-12-14T18:28:38.593Z"
   },
   {
     "id": "watchmode:11228395",
@@ -122295,7 +122009,7 @@
     },
     "updatedAt": "2026-10-02T07:31:36.830Z",
     "trailerId": "exfVgH7WJtE",
-    "checkedAt": "2026-11-23T11:42:18.371Z"
+    "checkedAt": "2026-12-14T18:28:38.843Z"
   },
   {
     "id": "watchmode:11230395",
@@ -122334,7 +122048,7 @@
     },
     "updatedAt": "2026-10-02T07:31:37.588Z",
     "trailerId": "aVXvS3XzzHI",
-    "checkedAt": "2026-11-23T11:42:18.657Z"
+    "checkedAt": "2026-12-14T18:28:39.103Z"
   },
   {
     "id": "watchmode:4171850",
@@ -122373,7 +122087,7 @@
     },
     "updatedAt": "2026-10-02T07:31:38.108Z",
     "trailerId": "d5ZOdheCRXw",
-    "checkedAt": "2026-11-23T11:42:18.956Z"
+    "checkedAt": "2026-12-14T18:28:39.384Z"
   },
   {
     "id": "watchmode:3316523",
@@ -122421,7 +122135,7 @@
     },
     "updatedAt": "2026-10-02T07:31:38.657Z",
     "trailerId": "llpl-JJPEAI",
-    "checkedAt": "2026-11-23T11:42:19.234Z"
+    "checkedAt": "2026-12-14T18:28:39.640Z"
   },
   {
     "id": "watchmode:3315985",
@@ -122460,7 +122174,7 @@
     },
     "updatedAt": "2026-10-02T07:31:39.178Z",
     "trailerId": "jqKWEW-qU-Y",
-    "checkedAt": "2026-11-23T11:42:20.855Z"
+    "checkedAt": "2026-12-14T18:28:39.926Z"
   },
   {
     "id": "watchmode:3272120",
@@ -122499,7 +122213,7 @@
     },
     "updatedAt": "2026-10-02T07:31:40.850Z",
     "trailerId": "qygK7CQUe_o",
-    "checkedAt": "2026-11-23T11:42:21.166Z"
+    "checkedAt": "2026-12-14T18:28:40.221Z"
   },
   {
     "id": "watchmode:11096117",
